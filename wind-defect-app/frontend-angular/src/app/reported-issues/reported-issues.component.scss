@@ -1,0 +1,129 @@
+.reports-container {
+  padding: 30px 40px;
+  background: #f9fafc;
+  min-height: 100vh;
+}
+
+.reports-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f1f1f;
+  margin-bottom: 25px;
+}
+
+/* ---- TABLE ---- */
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.reports-table th,
+.reports-table td {
+  padding: 14px 12px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+  vertical-align: middle;
+}
+
+.reports-table th {
+  background: #3949ab;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.reports-table tr:hover {
+  background: #f4f6fb;
+  transition: 0.2s ease;
+}
+
+/* ---- IMAGE ---- */
+.issue-image {
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.issue-image:hover {
+  transform: scale(1.05);
+}
+
+/* ---- REASON ---- */
+.reason-cell {
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #333;
+  background: #f8faff;
+  border-left: 4px solid #3949ab;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+/* ---- BUTTONS ---- */
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+  color: white;
+  transition: all 0.25s ease;
+}
+
+.btn-success {
+  background: #2e7d32;
+}
+
+.btn-success:hover {
+  background: #1b5e20;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(46, 125, 50, 0.25);
+}
+
+.btn-danger {
+  background: #e53935;
+}
+
+.btn-danger:hover {
+  background: #b71c1c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(229, 57, 53, 0.25);
+}
+
+/* ---- EMPTY STATE ---- */
+.no-data {
+  text-align: center;
+  padding: 60px 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+  margin: 50px auto;
+}
+
+.no-data p {
+  font-size: 18px;
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+.no-data small {
+  font-size: 14px;
+  color: #777;
+}

@@ -1,0 +1,121 @@
+<div class="results-container">
+  <h2 class="results-title">Advanced Wind Turbine Analysis Results</h2>
+
+  <table class="results-table" *ngIf="hasData; else noData">
+    <thead>
+      <tr>
+        <th>Image ID</th>
+        <th>Inference Output</th>
+        <th>Summary</th>
+        <th>Detected Components</th>
+        <th>Detected Anomalies</th>
+        <th>Associations</th>
+        <th>Actions</th>
+        <th>Supervisors</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let res of allResults">
+        <td>{{ res.session_id }}</td>
+
+        <td>
+          <img
+            [src]="getImageUrl(res.output_paths.annotated_image_rel)"
+            alt="Annotated image"
+            class="result-image"
+          />
+        </td>
+
+        <td>
+          <div *ngIf="res.summary" class="summary-box">
+            <p><strong>Total Components:</strong> {{ res.summary.total_components }}</p>
+            <p><strong>Total Anomalies:</strong> {{ res.summary.total_anomalies }}</p>
+          </div>
+        </td>
+
+        <td>
+          <ul>
+            <li *ngFor="let c of res.components">
+              <span class="tag component-tag">{{ c.class }}</span>
+              <small>{{ (c.confidence * 100) | number: '1.0-0' }}%</small>
+            </li>
+          </ul>
+        </td>
+
+        <td>
+          <ul>
+            <li *ngFor="let a of res.anomalies">
+              <span class="tag anomaly-tag">{{ a.class }}</span>
+              <small>{{ (a.confidence * 100) | number: '1.0-0' }}%</small>
+            </li>
+          </ul>
+        </td>
+
+        <td>
+          <ul>
+            <li *ngFor="let assoc of res.associations">
+              <strong>{{ assoc.anomaly.class }}</strong> →
+              <span>{{ assoc.component?.class || 'Unassociated' }}</span>
+              <em>({{ assoc.method }})</em>
+            </li>
+          </ul>
+        </td>
+
+        <td class="action-buttons">
+          <button class="btn btn-primary" (click)="downloadPDF(res.session_id)">📄 View PDF</button>
+          <button class="btn btn-warning" (click)="openReportModal(res.session_id)">⚠️ Report Issue</button>
+          <button class="btn btn-secondary" (click)="openSupervisorModal(res.session_id)">👤 Tag Supervisor</button>
+        </td>
+
+        <td>
+          <div *ngIf="getSupervisorsForSession(res.session_id).length > 0; else noSupervisor">
+            <ul class="supervisor-list">
+              <li *ngFor="let s of getSupervisorsForSession(res.session_id)">
+                <strong>{{ s.supervisor }}</strong>
+                <br />
+                <em>{{ s.comment }}</em>
+                <br />
+                <small>{{ s.timestamp }}</small>
+              </li>
+            </ul>
+          </div>
+          <ng-template #noSupervisor>
+            <em class="no-data-text">No supervisor tagged</em>
+          </ng-template>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ng-template #noData>
+    <p class="no-data-text">No analysis results available yet. Please upload images to process.</p>
+  </ng-template>
+
+  <!-- Report Issue Modal -->
+  <div class="modal" *ngIf="showReportModal">
+    <div class="modal-content">
+      <h3>Report Issue</h3>
+      <p><strong>Session ID:</strong> {{ selectedSession }}</p>
+      <textarea [(ngModel)]="reportReason" placeholder="Describe the issue..." rows="4"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-success" (click)="submitReport()">Submit</button>
+        <button class="btn btn-secondary" (click)="closeReportModal()">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tag Supervisor Modal -->
+  <div class="modal" *ngIf="showSupervisorModal">
+    <div class="modal-content">
+      <h3>Tag Supervisor</h3>
+      <p><strong>Session ID:</strong> {{ selectedSession }}</p>
+      <input type="text" placeholder="Supervisor name" [(ngModel)]="supervisorName" />
+      <textarea [(ngModel)]="supervisorComment" placeholder="Add a comment..." rows="3"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-success" (click)="submitSupervisor()">Tag</button>
+        <button class="btn btn-secondary" (click)="closeSupervisorModal()">Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>

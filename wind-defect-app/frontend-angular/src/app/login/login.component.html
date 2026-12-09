@@ -1,0 +1,29 @@
+<div class="login-container">
+  <div class="login-card">
+    <div class="logo-section">
+      <img src="assets/accenture-white.png" alt="Accenture Logo" class="logo accenture-logo" />
+      <img src="assets/suzlon-logo.png" alt="Suzlon Logo" class="logo suzlon-logo" />
+    </div>
+
+    <h2 class="login-title">WTG Image Analysis</h2>
+    <p class="subtitle">Secure access to turbine analytics</p>
+
+    <form (ngSubmit)="login()" class="login-form">
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Username</mat-label>
+        <input matInput [(ngModel)]="username" name="username" required>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Password</mat-label>
+        <input matInput [(ngModel)]="password" name="password" type="password" required>
+      </mat-form-field>
+
+      <button mat-raised-button color="primary" type="submit" class="login-btn full-width">
+        Login
+      </button>
+    </form>
+
+    <p class="footer-text">Powered by <strong>Accenture</strong> in collaboration with <strong>Suzlon Energy</strong></p>
+  </div>
+</div>

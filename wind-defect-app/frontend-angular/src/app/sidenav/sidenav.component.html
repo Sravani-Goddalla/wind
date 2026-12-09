@@ -1,0 +1,34 @@
+<mat-sidenav-container class="main-container">
+  <mat-sidenav mode="side" opened class="sidenav">
+    <div class="brand-header">
+      <img src="assets/Accenture-logo-white.png" alt="Accenture Logo" class="accenture-logo" />
+      <h2 class="logo-text">WTG Image Analysis</h2>
+    </div>
+
+    <mat-nav-list class="nav-links">
+      <a mat-list-item routerLink="/dashboard" routerLinkActive="active-link">🏠 Dashboard</a>
+      <a mat-list-item routerLink="/results" routerLinkActive="active-link">📊 Results</a>
+      <a mat-list-item routerLink="/reports" routerLinkActive="active-link">📝 Reported Issues</a>
+      <a mat-list-item routerLink="/bulk-upload" routerLinkActive="active-link">📂 Bulk Upload</a>
+      <a mat-list-item routerLink="/fmea" routerLinkActive="active-link">⚙️ FMEA</a>
+      <a mat-list-item routerLink="/about" routerLinkActive="active-link">ℹ️ About</a>
+      <a mat-list-item routerLink="/login" routerLinkActive="active-link">🚪 Logout</a>
+    </mat-nav-list>
+
+    <div class="footer-note">
+      <p>© 2025 Accenture x Suzlon</p>
+    </div>
+  </mat-sidenav>
+
+  <mat-sidenav-content class="main-content">
+    <mat-toolbar color="primary" class="toolbar">
+      <span class="title">WTG Image Analysis</span>
+      <span class="spacer"></span>
+      <img src="assets/suzlon-logo.png" alt="Suzlon Logo" class="logo-img" />
+    </mat-toolbar>
+
+    <div class="content">
+      <router-outlet></router-outlet>
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>

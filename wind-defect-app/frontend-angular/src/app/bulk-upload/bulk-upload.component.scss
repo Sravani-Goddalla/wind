@@ -1,0 +1,138 @@
+.bulk-upload-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: linear-gradient(180deg, #f8faff 0%, #eef1f8 100%);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Upload Card */
+.upload-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 50px 60px;
+  text-align: center;
+  width: 420px;
+  transition: all 0.3s ease;
+  border-top: 5px solid #009688;
+}
+
+.upload-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Header */
+.upload-header h2 {
+  color: #1a1a1a;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.upload-header p {
+  color: #616161;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* File Section */
+.file-input {
+  margin-bottom: 20px;
+}
+
+.choose-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #5c6bc0, #009688);
+  color: white;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.choose-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.file-count {
+  font-size: 14px;
+  color: #555;
+  margin-top: 10px;
+}
+
+/* Upload Button */
+.upload-btn {
+  background: linear-gradient(135deg, #3949ab, #283593);
+  color: #fff;
+  padding: 12px 38px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(57, 73, 171, 0.3);
+}
+
+.upload-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background: #a9a9a9;
+}
+
+.upload-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(57, 73, 171, 0.4);
+}
+
+/* Circular Progress */
+.progress-wrapper {
+  position: relative;
+  margin-top: 40px;
+  width: 150px;
+  height: 150px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.progress-ring-bg {
+  fill: none;
+  stroke: #e6e6e6;
+  stroke-width: 10;
+}
+
+.progress-ring-circle {
+  fill: none;
+  stroke: #00a9e0;
+  stroke-width: 10;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+  transition: stroke-dashoffset 0.3s ease;
+}
+
+.progress-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.progress-label .percentage {
+  font-size: 24px;
+  font-weight: 700;
+  color: #009688;
+}
+
+.progress-label p {
+  margin: 5px 0 0 0;
+  font-size: 13px;
+  color: #555;
+}

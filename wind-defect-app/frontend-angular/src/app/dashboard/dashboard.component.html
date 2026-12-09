@@ -1,0 +1,31 @@
+<div class="dashboard-container">
+  <div class="upload-card">
+    <div class="upload-header">
+      <h2>Upload Drone Image</h2>
+      <p>Analyze turbine defects using AI-powered insights</p>
+    </div>
+
+    <div class="upload-area">
+      <!-- File Input -->
+      <input type="file" (change)="onFileSelected($event)" id="fileUpload" />
+      <label for="fileUpload" class="file-label">
+        <span>☁️ Choose File</span>
+      </label>
+
+      <!-- File Name Preview -->
+      <div *ngIf="selectedFileName" class="file-preview">
+        <span class="file-icon">📄</span>
+        <span class="file-name">{{ selectedFileName }}</span>
+      </div>
+
+      <!-- Upload Button -->
+      <button class="upload-btn" (click)="upload()" [disabled]="loading">
+        <div class="spinner" *ngIf="loading"></div>
+        <span *ngIf="!loading">Upload</span>
+      </button>
+
+      <!-- Subtle Info -->
+      <p class="helper-text">Supported formats: JPG, PNG, JPEG</p>
+    </div>
+  </div>
+</div>

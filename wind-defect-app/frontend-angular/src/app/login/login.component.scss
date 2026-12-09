@@ -1,0 +1,102 @@
+/* 🌄 Background Gradient */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #4E54C8, #00A79D);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🧩 Login Card */
+.login-card {
+  background-color: #ffffff;
+  padding: 35px 30px;
+  width: 360px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeInUp 0.8s ease;
+}
+
+/* 🏢 Logos */
+.logo-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.logo {
+  height: 35px;
+}
+
+.accenture-logo {
+  filter: brightness(0) invert(1); /* White logo on dark background */
+  height: 30px;
+}
+
+.suzlon-logo {
+  height: 32px;
+}
+
+/* ✳️ Title & Subtitle */
+.login-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 8px;
+  margin-bottom: 4px;
+  color: #222;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* ✏️ Input Fields */
+mat-form-field {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.mat-mdc-form-field-flex {
+  border-radius: 10px !important;
+}
+
+/* 🔘 Login Button */
+.login-btn {
+  background: linear-gradient(90deg, #4E54C8, #00A79D);
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  padding: 10px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  background: linear-gradient(90deg, #00A79D, #4E54C8);
+  transform: translateY(-1px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 💬 Footer */
+.footer-text {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #777;
+}
+
+/* ✨ Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

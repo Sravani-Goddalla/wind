@@ -1,0 +1,45 @@
+<div class="reports-container">
+  <h2 class="reports-title">Reported Issues</h2>
+
+  <table class="reports-table" *ngIf="hasReports; else noReports">
+    <thead>
+      <tr>
+        <th>Image ID</th>
+        <th>Reason</th>
+        <th>Inference Output</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let rep of reports">
+        <td>{{ rep.session_id }}</td>
+        <td class="reason-cell">{{ rep.reason }}</td>
+
+        <td>
+          <img
+            [src]="getImageUrl(rep.output_paths.annotated_image_rel)"
+            alt="Annotated"
+            class="issue-image"
+          />
+        </td>
+
+        <td class="action-buttons">
+          <button class="btn btn-success" (click)="restoreIssue(rep.session_id)">
+            ♻️ Restore
+          </button>
+          <button class="btn btn-danger" (click)="deleteIssue(rep.session_id)">
+            🗑️ Delete
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ng-template #noReports>
+    <div class="no-data">
+      <p>🚫 No reported issues found.</p>
+      <small>All turbine inspections are currently in good condition.</small>
+    </div>
+  </ng-template>
+</div>

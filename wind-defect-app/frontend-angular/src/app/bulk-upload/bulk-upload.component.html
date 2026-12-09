@@ -1,0 +1,46 @@
+<div class="bulk-upload-container">
+  <div class="upload-card">
+    <div class="upload-header">
+      <h2>Bulk Image Upload</h2>
+      <p>Process multiple turbine images simultaneously with AI-based insights</p>
+    </div>
+
+    <div class="file-input">
+      <label class="choose-btn">
+        📁 Choose Files
+        <input type="file" (change)="onFilesSelected($event)" multiple hidden />
+      </label>
+      <p *ngIf="selectedFiles.length > 0" class="file-count">
+        {{ selectedFiles.length }} file(s) selected
+      </p>
+    </div>
+
+    <button
+      class="upload-btn"
+      [disabled]="!selectedFiles.length || uploading"
+      (click)="startBulkUpload()"
+    >
+      {{ uploading ? 'Processing...' : 'Start Processing' }}
+    </button>
+
+    <!-- Animated Circular Progress -->
+    <div class="progress-wrapper" *ngIf="uploading">
+      <svg class="progress-ring" width="150" height="150">
+        <circle class="progress-ring-bg" cx="75" cy="75" r="60"></circle>
+        <circle
+          class="progress-ring-circle"
+          cx="75"
+          cy="75"
+          r="60"
+          [attr.stroke-dasharray]="circumference"
+          [attr.stroke-dashoffset]="circumference - (progress.percentage / 100) * circumference"
+        ></circle>
+      </svg>
+
+      <div class="progress-label">
+        <div class="percentage">{{ progress.percentage | number:'1.0-0' }}%</div>
+        <p>Uploading...</p>
+      </div>
+    </div>
+  </div>
+</div>
