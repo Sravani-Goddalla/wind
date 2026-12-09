@@ -1,0 +1,73 @@
+{
+  "id": "CRP-79aa146738d60d87__cyclegan_demo_fakeB",
+  "kind": "gan_poc",
+  "image": "gan_review/images/output/CRP-79aa146738d60d87__cyclegan_demo_fakeB.png",
+  "image_size": [
+    256,
+    256
+  ],
+  "image_sha256": "b5ce0eca281f5c509c176aaa7fc350f6514e7f5d2908f0f8ffe65f093b58b63e",
+  "label": "gan_labels_final/CRP-79aa146738d60d87__cyclegan_demo_fakeB.txt",
+  "label_sha256": "a3fbd5ed4ab46b52b0c74347a010a17c5fe090bcf7485473a16c115e09d508e1",
+  "label_status": "POC_HUMAN_REVIEWED",
+  "markers": [
+    "POC_HUMAN_REVIEWED",
+    "POC_DEMO_NOT_GROUND_TRUTH"
+  ],
+  "class": "erosion",
+  "class_id": 2,
+  "boxes_px_256": [
+    {
+      "x1": 154.03,
+      "y1": 9.85,
+      "x2": 251.88,
+      "y2": 248.62
+    }
+  ],
+  "notes": "Image is unclear",
+  "qc": {
+    "status": "QC_REVIEW_REQUIRED",
+    "flags": [
+      "LARGE_BOX",
+      "NOTE_SAYS_UNCLEAR"
+    ],
+    "large_boxes": [
+      {
+        "box_index": 0,
+        "area_fraction": 0.357,
+        "width_fraction": 0.382,
+        "height_fraction": 0.933
+      }
+    ],
+    "thresholds": {
+      "large_area_frac": 0.2,
+      "large_side_frac": 0.6,
+      "unclear_note_pattern": "unclear|not clear|blur|cannot tell"
+    },
+    "decision": "ACCEPTED_BY_HUMAN",
+    "decided_by": "sravani",
+    "note": "a named human reviewed the image and boxes (heuristic flags kept for the record)",
+    "decided_at": "2026-11-28T16:38:33+00:00",
+    "decision_basis": "ACCEPT_LABELS"
+  },
+  "training_use": "ALLOWED_IN_MODEL_B_ONLY",
+  "provenance": {
+    "source": "human box drawn on a COPY of a CycleGAN PoC output (Healthy->Erosion, G_A)",
+    "created_by": "sravani",
+    "created_at": "2026-11-28T11:30:29.108Z",
+    "reason": "controlled REAL_ONLY vs REAL_PLUS_GAN POC_DEMO comparison",
+    "qc_reviewed_by": "sravani",
+    "qc_reviewed_at": "2026-11-28T16:38:33+00:00"
+  },
+  "label_validation": {
+    "validator": "gan.synthetic_labels.validate_yolo_text",
+    "status": "PASSED",
+    "validated_at": "2026-11-28T16:38:33+00:00"
+  },
+  "source_output_sha256": "b5ce0eca281f5c509c176aaa7fc350f6514e7f5d2908f0f8ffe65f093b58b63e",
+  "synthetic": true,
+  "evaluation_eligible": false,
+  "scope": "AB_POC_MODEL_B_TRAINING_ONLY",
+  "production_use_allowed": false,
+  "authoritative": false
+}

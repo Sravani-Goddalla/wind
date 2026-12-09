@@ -1,0 +1,25 @@
+﻿PASS guard flag is set in this process  -> POC_BLOCK_NETWORK=1
+PASS outbound socket.connect fails  -> network blocked in CycleGAN PoC sandbox (POC_BLOCK_NETWORK=1)
+PASS socket.create_connection fails  -> network blocked in CycleGAN PoC sandbox (POC_BLOCK_NETWORK=1)
+PASS DNS lookup (getaddrinfo) fails  -> network blocked in CycleGAN PoC sandbox (POC_BLOCK_NETWORK=1)
+PASS DNS lookup (gethostbyname) fails  -> network blocked in CycleGAN PoC sandbox (POC_BLOCK_NETWORK=1)
+PASS UDP sendto fails  -> network blocked in CycleGAN PoC sandbox (POC_BLOCK_NETWORK=1)
+PASS child python process inherits the block (connect)  -> BLOCKED network blocked in CycleGAN PoC sandbox (POC_BLOCK_NETWORK=1)
+PASS child python process inherits the block (DNS)  -> BLOCKED network blocked in CycleGAN PoC sandbox (POC_BLOCK_NETWORK=1)
+PASS control: loopback works when the guard is disabled (guard is the blocker)  -> CONNECTED
+PASS loopback is also blocked when the guard is on  -> Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+  File "C:\Users\sravani.goddalla\gan_envs\stubs\sitecustomize.py", line 17, in _block
+PASS wandb is the local stand-in  -> C:\Users\sravani.goddalla\gan_envs\stubs\wandb\__init__.py
+PASS wandb.init fails  -> wandb is disabled in this PoC (attempted wandb.init); do not pass --use_wandb
+PASS wandb.run fails  -> wandb is disabled in this PoC (attempted wandb.run); do not pass --use_wandb
+PASS wandb.Image fails  -> wandb is disabled in this PoC (attempted wandb.Image); do not pass --use_wandb
+PASS wandb.log fails  -> wandb is disabled in this PoC (attempted wandb.log); do not pass --use_wandb
+PASS dominate is the local stand-in and the repo's import line works  -> C:\Users\sravani.goddalla\gan_envs\stubs\dominate\__init__.py
+PASS dominate.document(...) fails  -> dominate is not installed in this PoC (attempted dominate.document); use --no_html and do not run the official test.py
+PASS dominate.tags.meta(...) fails  -> dominate.tags.meta is not available in this PoC (dominate is not installed); use --no_html and do not run the official test.py
+PASS real package wandb is NOT installed
+PASS real package dominate is NOT installed
+PASS real package visdom is NOT installed
+PASS real package PyYAML is NOT installed
+{"all_ok": true, "checks": 22, "failed": []}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "package_id": "pkg_cset_6ec0b49164e3_adj_52a0e0b3",
+  "set_id": "cset_6ec0b49164e3",
+  "created_at": "2026-11-14T10:40:22+00:00",
+  "review_round": 3,
+  "adjudication": true,
+  "candidate_manifest_sha256": "3bde18632a8aaab77459661a61e726670301ddb8663d24503899e1bbf3992e24",
+  "crop_count": 1,
+  "allowed_verdicts": [
+    "healthy_blade_verified",
+    "erosion_blade_verified",
+    "other_defect",
+    "uncertain_unusable",
+    "not_blade"
+  ],
+  "notes_required_for": [
+    "healthy_blade_verified",
+    "erosion_blade_verified",
+    "other_defect",
+    "uncertain_unusable",
+    "not_blade"
+  ],
+  "min_note_length": 10,
+  "blinded": true,
+  "other_reviewers_decisions_in_package": false,
+  "defect_predictions_in_package": false,
+  "blade_hint_confidence_in_package": false,
+  "group_frame_coordinates_in_package": false,
+  "default_verdict": null,
+  "preselected_verdicts": 0,
+  "automatically_classified_crops": 0,
+  "items": [
+    {
+      "crop_id": "CRP-52a0e0b31f0b4848",
+      "crop_image": "crops/CRP-52a0e0b31f0b4848.png",
+      "context_image": "context/CRP-52a0e0b31f0b4848.jpg",
+      "crop_size": 512
+    }
+  ]
+}

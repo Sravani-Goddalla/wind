@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "id": "SYN_V2P1_004",
+  "markers": [
+    "SYNTHETIC",
+    "POC_DEMO_NOT_PRODUCTION",
+    "NOT_GROUND_TRUTH"
+  ],
+  "synthetic": true,
+  "label_source": "generation_mask",
+  "purpose": "POC_DEMO_NOT_PRODUCTION",
+  "training_eligible": false,
+  "evaluation_eligible": false,
+  "ground_truth": false,
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "accepted": false,
+  "method": "OpenCV Poisson seamless cloning restricted to an explicit mask + hard composite",
+  "source": {
+    "crop_id": "CRP-21f5ee96f9596122",
+    "frame": "vlcsnap-2025-09-30-16h40m07s920.png",
+    "frame_sha256": "a746e12ec14048c5ea219f30861b5b271c36853276662f31b643df08217a9caa",
+    "crop_xyxy": [
+      828,
+      70,
+      1340,
+      582
+    ],
+    "source_crop_sha256_png": "09e35dfa3be4ebd44d56a4d3f83276555fa3512e7e0d68a5564a0e2d4d1c9ccb",
+    "source_crop_pixels_sha256": "d8f8468576a5002977bdafdfa248dec79579f0289284feaa3f846e6c53a40020",
+    "healthy_evidence": "two-reviewer consensus healthy_blade_verified (Ram, Sravani Goddalla) under BLADE_EROSION_REVIEW_V1 (PROJECT_REVIEW_REQUIRED, so not formally verified)",
+    "training_side": true,
+    "is_evaluation_frame": false
+  },
+  "erosion_patch": {
+    "frame": "vlcsnap-2025-09-30-16h40m34s496.png",
+    "frame_sha256": "7b9e6ee66743dadab9ca1d2dda7465afd9f141e1b8a84c142d5e304e34612ef1",
+    "human_box_index": 3,
+    "patch_xyxy_in_frame": [
+      2969,
+      8,
+      2988,
+      63
+    ],
+    "patch_sha256_png": "09d4c5f7bf288920d85e61555e7baab2b78d77bd0fe83dbcb0d72799e4b28382",
+    "donor_mask_sha256_png": "231f20d4b814a55f5eb6613bc2ee019b8ed0327bc4a286cf06dcb741b407e142",
+    "label_basis": "human POC_HUMAN_LABEL erosion box (training frame)",
+    "donor_mask_rule": "pixel-contrast (Lab) inside the human box, dilated 5 px",
+    "is_evaluation_frame": false
+  },
+  "mask": {
+    "file": "mask.png",
+    "sha256_png": "7c0fbcdf3a1f351c862f844e35fe3bffbc8806240f764b5a9b10ad06a74311bd",
+    "pixels": 719,
+    "offset_xy_in_crop": [
+      59,
+      203
+    ],
+    "size_class": "small",
+    "blade_position": "mid-left",
+    "region_box": [
+      59,
+      203,
+      78,
+      258
+    ],
+    "dropped_small_components": []
+  },
+  "blend": {
+    "function": "cv2.seamlessClone",
+    "flag": "MIXED_CLONE",
+    "center_xy": [
+      68,
+      230
+    ],
+    "composite": "out = source outside mask, blend inside mask (byte-identical outside)",
+    "opencv": "4.13.0"
+  },
+  "seed": {
+    "value": 20261201,
+    "use": "numpy default_rng: placement offset inside the chosen blade zone",
+    "slot": 3
+  },
+  "output": {
+    "file": "synthetic.png",
+    "sha256_png": "6c4456c141529f3ace32a509fd2eb4f4ea7182988ef586162d5c2b5151123abe",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "yolo": {
+    "class": "erosion",
+    "class_id": 2,
+    "tight": {
+      "file": "labels_tight.txt",
+      "boxes_px": [
+        [
+          59,
+          203,
+          78,
+          258
+        ]
+      ],
+      "validation": "PASSED"
+    },
+    "region": {
+      "file": "labels_region.txt",
+      "boxes_px": [
+        [
+          59,
+          203,
+          78,
+          258
+        ]
+      ],
+      "validation": "PASSED"
+    },
+    "validator": "gan.synthetic_labels.validate_yolo_text (US-GAN-03)",
+    "convention_note": "both conventions are written because BLADE_DEFECT_LABEL_GUIDELINE_V2_DRAFT is PROJECT_REVIEW_REQUIRED"
+  },
+  "qc": {
+    "outside_mask_identical": true,
+    "mean_abs_L_change_in_mask": 6.55,
+    "seam_gradient_ratio": 1.156,
+    "mean_chroma_in_mask": 4.72,
+    "mask_on_blade_fraction": 1.0,
+    "flags": [],
+    "note": "automatic QC flags only; a named human decides"
+  },
+  "created_at": "2026-12-01T09:11:23+00:00"
+}

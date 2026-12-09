@@ -1,0 +1,92 @@
+{
+  "frame": "vlcsnap-2025-09-30-16h40m38s052.png",
+  "partition": "train",
+  "status": "HAS_LABELS",
+  "boxes_px": [
+    {
+      "class": "erosion",
+      "x1": 1328.65,
+      "y1": 8.62,
+      "x2": 1398.83,
+      "y2": 123.18
+    },
+    {
+      "class": "erosion",
+      "x1": 1277.61,
+      "y1": 167.74,
+      "x2": 1379.69,
+      "y2": 358.68
+    },
+    {
+      "class": "erosion",
+      "x1": 1245.71,
+      "y1": 479.6,
+      "x2": 1309.51,
+      "y2": 632.35
+    },
+    {
+      "class": "erosion",
+      "x1": 1201.05,
+      "y1": 670.54,
+      "x2": 1290.37,
+      "y2": 829.66
+    },
+    {
+      "class": "erosion",
+      "x1": 1150.01,
+      "y1": 886.94,
+      "x2": 1252.09,
+      "y2": 1122.43
+    },
+    {
+      "class": "erosion",
+      "x1": 1111.73,
+      "y1": 1160.62,
+      "x2": 1213.81,
+      "y2": 1383.38
+    },
+    {
+      "class": "erosion",
+      "x1": 1073.45,
+      "y1": 1447.03,
+      "x2": 1162.77,
+      "y2": 1637.97
+    },
+    {
+      "class": "erosion",
+      "x1": 1035.17,
+      "y1": 1727.07,
+      "x2": 1111.73,
+      "y2": 1943.47
+    },
+    {
+      "class": "erosion",
+      "x1": 971.36,
+      "y1": 1962.56,
+      "x2": 1086.21,
+      "y2": 2128.04
+    },
+    {
+      "class": "erosion",
+      "x1": 3358.85,
+      "y1": 1766.86,
+      "x2": 3413.75,
+      "y2": 1903.78
+    }
+  ],
+  "frame_sha256": "ca7969861362dac962b7bff4dd9cc8fed9f509e7fe3de8048e0afea911dd96b5",
+  "label_sha256": "2e08b1769976b4e9786ccc479e05139325d7938532e5717eed2059083865e2c2",
+  "label_status": "POC_HUMAN_LABEL",
+  "markers": [
+    "POC_HUMAN_LABEL",
+    "POC_DEMO_NOT_PRODUCTION"
+  ],
+  "reviewer": "sravani",
+  "label_validation": {
+    "validator": "gan.synthetic_labels.validate_yolo_text",
+    "status": "PASSED"
+  },
+  "authoritative": false,
+  "production_use_allowed": false,
+  "empty_label_means": "a human confirmed no defect (NOT verified-clean ground truth)"
+}

@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "experiment_id": "20261126T054254Z",
+  "created_at": "2026-11-26T05:42:54+00:00",
+  "experiment": "AB_POC_REAL_ONLY_VS_REAL_PLUS_GAN",
+  "purpose": "POC_DEMO_NOT_PRODUCTION",
+  "production_validated": false,
+  "production_use_allowed": false,
+  "authoritative": false,
+  "ground_truth": false,
+  "synthetic_in_evaluation": false,
+  "count": 13,
+  "items": [
+    {
+      "output_id": "CRP-cdcc15ae4953c66a__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-cdcc15ae4953c66a",
+      "direction": "G_A healthy->erosion style",
+      "output_rel": "images/output/CRP-cdcc15ae4953c66a__cyclegan_demo_fakeB.png",
+      "output_sha256": "ea02f60cee617e59713a15beef0fc4e6abfc3780cd0a0846d7f51598fff40c77",
+      "source_rel": "images/source/CRP-cdcc15ae4953c66a.png",
+      "source_sha256": "e4e0cbeab6f24e856a1d9c92e84183847ddb724c9c4c864242b01250889b55a2",
+      "source_frame": "vlcsnap-2025-09-30-16h41m10s832.png",
+      "similarity_warning": false,
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "COLOUR_SHIFT"
+      ],
+      "checkpoint_sha256": "ec820c1e984abce101db6932227015ee5bdb4d28b8988facbbe4bac272c675af",
+      "run_id": "demo_infer_cgdemo_20261115T144909Z"
+    },
+    {
+      "output_id": "CRP-3a128ea68329caf2__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-3a128ea68329caf2",
+      "direction": "G_A healthy->erosion style",
+      "output_rel": "images/output/CRP-3a128ea68329caf2__cyclegan_demo_fakeB.png",
+      "output_sha256": "6f7dc91f96ad11fe0914f552127231bc362613466dfb15a8e9b36ce3959d998b",
+      "source_rel": "images/source/CRP-3a128ea68329caf2.png",
+      "source_sha256": "2b179f1c3b52e3ce0b3c40b77f8486d6d66c9788bc6db48caa563ae54d671907",
+      "source_frame": "vlcsnap-2025-09-30-16h41m10s832.png",
+      "similarity_warning": false,
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "COLOUR_SHIFT",
+        "RUN_OUTLIER"
+      ],
+      "checkpoint_sha256": "ec820c1e984abce101db6932227015ee5bdb4d28b8988facbbe4bac272c675af",
+      "run_id": "demo_infer_cgdemo_20261115T144909Z"
+    },
+    {
+      "output_id": "CRP-ad901263ef1f5827__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-ad901263ef1f5827",
+      "direction": "G_A healthy->erosion style",
+      "output_rel": "images/output/CRP-ad901263ef1f5827__cyclegan_demo_fakeB.png",
+      "output_sha256": "cba5519708a70e5815bc2d26148e906ab6dd5ae683019deaf96932bc580c52a3",
+      "source_rel": "images/source/CRP-ad901263ef1f5827.png",
+      "source_sha256": "3a0fd377d3f8a0d3c0c422165a4250017ea46cde71da952e76ca5a6e4850731d",
+      "source_frame": "vlcsnap-2025-09-30-16h41m10s832.png",
+      "similarity_warning": false,
+      "attention_flags": [
+        "LOW_VARIATION_OUTPUT",
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS"
+      ],
+      "checkpoint_sha256": "ec820c1e984abce101db6932227015ee5bdb4d28b8988facbbe4bac272c675af",
+      "run_id": "demo_infer_cgdemo_20261115T144909Z"
+    },
+    {
+      "output_id": "CRP-8f1d5b04e76bba5b__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-8f1d5b04e76bba5b",
+      "direction": "G_A healthy->erosion style",
+      "output_rel": "images/output/CRP-8f1d5b04e76bba5b__cyclegan_demo_fakeB.png",
+      "output_sha256": "6674add9ec49fd3d2d94cf5196e74ab5fd83dc03b74282dca9225fe6daf4fa56",
+      "source_rel": "images/source/CRP-8f1d5b04e76bba5b.png",
+      "source_sha256": "f82c9772ccbc951784f0ae78049277dc597f4af6a8c13dd1111327162f59811f",
+      "source_frame": "vlcsnap-2025-09-30-16h41m10s832.png",
+      "similarity_warning": false,
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS"
+      ],
+      "checkpoint_sha256": "ec820c1e984abce101db6932227015ee5bdb4d28b8988facbbe4bac272c675af",
+      "run_id": "demo_infer_cgdemo_20261115T144909Z"
+    },
+    {
+      "output_id": "CRP-a4f79ffcd0a06f0c__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-a4f79ffcd0a06f0c",
+      "direction": "G_A healthy->erosion style",
+      "output_rel": "images/output/CRP-a4f79ffcd0a06f0c__cyclegan_demo_fakeB.png",
+      "output_sha256": "02e2de7aea30f8d0bd262a29faeeadb4e389c4b38824d5a0c87a1a66889bc527",
+      "source_rel": "images/source/CRP-a4f79ffcd0a06f0c.png",
+      "source_sha256": "13e9f585284992535905f772283223b82798515b17e112de658bc05a45ae44da",
+      "source_frame": "vlcsnap-2025-09-30-16h41m27s683.png",
+      "similarity_warning": false,
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "BRIGHTNESS_SHIFT"
+      ],
+      "checkpoint_sha256": "ec820c1e984abce101db6932227015ee5bdb4d28b8988facbbe4bac272c675af",
+      "run_id": "demo_infer_cgdemo_20261115T144909Z"
+    },
+    {
+      "output_id": "CRP-fe9a88d8a2be5b89__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-fe9a88d8a2be5b89",
+      "direction": "G_A healthy->erosion style",
+      "output_rel": "images/output/CRP-fe9a88d8a2be5b89__cyclegan_demo_fakeB.png",
+      "output_sha256": "2a616cf94f803ac927c573f6e1d6e86d32c2e59f883ef6f2bec64ee3fa2fbb3c",
+      "source_rel": "images/source/CRP-fe9a88d8a2be5b89.png",
+      "source_sha256": "ddf025ad363eebcd7b9020562af9620a462d170058b880ccae6e3715c81e0731",
+      "source_frame": "vlcsnap-2025-09-30-16h41m12s533.png",
+      "similarity_warning": false,
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "COLOUR_SHIFT"
+      ],
+      "checkpoint_sha256": "ec820c1e984abce101db6932227015ee5bdb4d28b8988facbbe4bac272c675af",
+      "run_id": "demo_infer_cgdemo_20261115T144909Z"
+    },
+    {
+      "output_id": "CRP-a78d71a52a4e28a5__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-a78d71a52a4e28a5",
+      "direction": "G_A healthy->erosion style",
+      "output_rel": "images/output/CRP-a78d71a52a4e28a5__cyclegan_demo_fakeB.png",
+      "output_sha256": "aa7d34c8ce7bedca259f5495ef18e1909afc1c01aecfc27c9b70d7372188edfc",
+      "source_rel": "images/source/CRP-a78d71a52a4e28a5.png",
+      "source_sha256": "b4d5cb98fff310339319e11004e877d71b380c2c9d8b6f23be3f85110569c03b",
+      "source_frame": "vlcsnap-2025-09-30-16h41m34s706.png",
+      "similarity_warning": false,
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS"
+      ],
+      "checkpoint_sha256": "ec820c1e984abce101db6932227015ee5bdb4d28b8988facbbe4bac272c675af",
+      "run_id": "demo_infer_cgdemo_20261115T144909Z"
+    },
+    {
+      "output_id": "CRP-f37e4af0079c5011__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-f37e4af0079c5011",
+      "direction": "G_A healthy->erosion style",
+      "output_rel": "images/output/CRP-f37e4af0079c5011__cyclegan_demo_fakeB.png",
+      "output_sha256": "c46aa195a01e46f1ddcbf351bd22bef69036d2a8d9832615ebe256ed550b7663",
+      "source_rel": "images/source/CRP-f37e4af0079c5011.png",
+      "source_sha256": "d5fc973b220654c253ea7e1111b4f9379428bedb88d123221be30e979c2ae660",
+      "source_frame": "vlcsnap-2025-09-30-16h41m26s047.png",
+      "similarity_warning": false,
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS"
+      ],
+      "checkpoint_sha256": "ec820c1e984abce101db6932227015ee5bdb4d28b8988facbbe4bac272c675af",
+      "run_id": "demo_infer_cgdemo_20261115T144909Z"
+    },
+    {
+      "output_id": "CRP-921be7a63734e41a__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-921be7a63734e41a",
+      "direction": "G_A healthy->erosion style",
+      "output_rel": "images/output/CRP-921be7a63734e41a__cyclegan_demo_fakeB.png",
+      "output_sha256": "773755cd1586cb3b85fa1e7a5c634a95b4f39f57ccc5e57423446802aeec6009",
+      "source_rel": "images/source/CRP-921be7a63734e41a.png",
+      "source_sha256": "9dd6770b90c85c171b25f9f8be86915659fea682ee03fb2009f8bbc9322f5024",
+      "source_frame": "vlcsnap-2025-09-30-16h41m38s400.png",
+      "similarity_warning": false,
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "BRIGHTNESS_SHIFT"
+      ],
+      "checkpoint_sha256": "ec820c1e984abce101db6932227015ee5bdb4d28b8988facbbe4bac272c675af",
+      "run_id": "demo_infer_cgdemo_20261115T144909Z"
+    },
+    {
+      "output_id": "CRP-365fd66caedd7ee5__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-365fd66caedd7ee5",
+      "direction": "G_A healthy->erosion style",
+      "output_rel": "images/output/CRP-365fd66caedd7ee5__cyclegan_demo_fakeB.png",
+      "output_sha256": "7a53e58dc66269d179d292b5754c17fbc4c421e4ef57136fd294e018874fc672",
+      "source_rel": "images/source/CRP-365fd66caedd7ee5.png",
+      "source_sha256": "7ec60871b4b8f9580d3ec59dc2d77a6955ef8204783491ba4a50ef1249aea9b9",
+      "source_frame": "vlcsnap-2025-09-30-16h41m39s801.png",
+      "similarity_warning": false,
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS"
+      ],
+      "checkpoint_sha256": "ec820c1e984abce101db6932227015ee5bdb4d28b8988facbbe4bac272c675af",
+      "run_id": "demo_infer_cgdemo_20261115T144909Z"
+    },
+    {
+      "output_id": "CRP-79aa146738d60d87__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-79aa146738d60d87",
+      "direction": "G_A healthy->erosion style",
+      "output_rel": "images/output/CRP-79aa146738d60d87__cyclegan_demo_fakeB.png",
+      "output_sha256": "b5ce0eca281f5c509c176aaa7fc350f6514e7f5d2908f0f8ffe65f093b58b63e",
+      "source_rel": "images/source/CRP-79aa146738d60d87.png",
+      "source_sha256": "5b7b4a07ae5980509b563897225bfc60c9b7743826cc60c91d898f5a0d939cc2",
+      "source_frame": "vlcsnap-2025-09-30-16h41m37s124.png",
+      "similarity_warning": true,
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS"
+      ],
+      "checkpoint_sha256": "ec820c1e984abce101db6932227015ee5bdb4d28b8988facbbe4bac272c675af",
+      "run_id": "demo_infer_cgdemo_20261115T144909Z"
+    },
+    {
+      "output_id": "CRP-8b7a40eeefa9c671__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-8b7a40eeefa9c671",
+      "direction": "G_A healthy->erosion style",
+      "output_rel": "images/output/CRP-8b7a40eeefa9c671__cyclegan_demo_fakeB.png",
+      "output_sha256": "5ab2796d14e1f92fb101179dad937457b18a778b866aae7755697374658e0674",
+      "source_rel": "images/source/CRP-8b7a40eeefa9c671.png",
+      "source_sha256": "088553a2dd5a3f871caa3ba46af3428aa9597d9a6c674acea247bcc4914f344c",
+      "source_frame": "vlcsnap-2025-09-30-16h41m37s124.png",
+      "similarity_warning": false,
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "BRIGHTNESS_SHIFT"
+      ],
+      "checkpoint_sha256": "ec820c1e984abce101db6932227015ee5bdb4d28b8988facbbe4bac272c675af",
+      "run_id": "demo_infer_cgdemo_20261115T144909Z"
+    },
+    {
+      "output_id": "CRP-b6d2769ee2a12f2f__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-b6d2769ee2a12f2f",
+      "direction": "G_A healthy->erosion style",
+      "output_rel": "images/output/CRP-b6d2769ee2a12f2f__cyclegan_demo_fakeB.png",
+      "output_sha256": "d8a7a8b5e6cfc1abceb83074f19ce61d31910712cfd265e4c6ed0ce3046ae003",
+      "source_rel": "images/source/CRP-b6d2769ee2a12f2f.png",
+      "source_sha256": "e3c3a9787383e638419049aeac2f366e846bd5dd3a069f705fce6aeb2ed540dd",
+      "source_frame": "vlcsnap-2025-09-30-16h41m38s400.png",
+      "similarity_warning": false,
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "COLOUR_SHIFT"
+      ],
+      "checkpoint_sha256": "ec820c1e984abce101db6932227015ee5bdb4d28b8988facbbe4bac272c675af",
+      "run_id": "demo_infer_cgdemo_20261115T144909Z"
+    }
+  ],
+  "copies_of": "demo_infer_cgdemo_20261115T144909Z",
+  "originals": "unchanged; their training_eligible=false / evaluation_eligible=false / DEMO_EXPERIMENT_ONLY metadata is untouched",
+  "allowed_decisions": [
+    "USE_FOR_AB_POC",
+    "REJECT_ARTIFACT",
+    "REJECT_COLLAPSE",
+    "REJECT_CONTENT_LOSS",
+    "REJECT_UNCLEAR"
+  ],
+  "manifest_sha256": "8bd72c155c6ceb8ce27a33f2fe8a72d6cce01b9f3e9337947295a6e2bc235e15"
+}

@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "id": "SYN_V2P1_011",
+  "markers": [
+    "SYNTHETIC",
+    "POC_DEMO_NOT_PRODUCTION",
+    "NOT_GROUND_TRUTH"
+  ],
+  "synthetic": true,
+  "label_source": "generation_mask",
+  "purpose": "POC_DEMO_NOT_PRODUCTION",
+  "training_eligible": false,
+  "evaluation_eligible": false,
+  "ground_truth": false,
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "accepted": false,
+  "method": "OpenCV Poisson seamless cloning restricted to an explicit mask + hard composite",
+  "source": {
+    "crop_id": "CRP-f3df30e197247fd3",
+    "frame": "vlcsnap-2025-09-30-16h39m59s924.png",
+    "frame_sha256": "06dadd1b8ed6167de5ab0bac85316392638c6613a50e2a2c3cb0fb42100db7f2",
+    "crop_xyxy": [
+      1064,
+      1096,
+      1576,
+      1608
+    ],
+    "source_crop_sha256_png": "8ce4f834f641e8c66920f0fccc15470a1636c69d04beaa0a2f2ccf7bc9448939",
+    "source_crop_pixels_sha256": "370b631d98e391bc1b644a13639fbecdcfec3cc05ef9639f295ce61a019111fc",
+    "healthy_evidence": "two-reviewer consensus healthy_blade_verified (Ram, Sravani Goddalla) under BLADE_EROSION_REVIEW_V1 (PROJECT_REVIEW_REQUIRED, so not formally verified)",
+    "training_side": true,
+    "is_evaluation_frame": false
+  },
+  "erosion_patch": {
+    "frame": "vlcsnap-2025-09-30-16h40m34s496.png",
+    "frame_sha256": "7b9e6ee66743dadab9ca1d2dda7465afd9f141e1b8a84c142d5e304e34612ef1",
+    "human_box_index": 8,
+    "patch_xyxy_in_frame": [
+      2541,
+      950,
+      2573,
+      1296
+    ],
+    "patch_sha256_png": "0fed19e00b514836c0fb648017f0b2bedd5d86168280ed4ffa1c5e3100d38149",
+    "donor_mask_sha256_png": "8a160ec51f231a42a83dd2bfa5258f731665365f6fed80b30567586f2820c18c",
+    "label_basis": "human POC_HUMAN_LABEL erosion box (training frame)",
+    "donor_mask_rule": "pixel-contrast (Lab) inside the human box, dilated 5 px",
+    "is_evaluation_frame": false
+  },
+  "mask": {
+    "file": "mask.png",
+    "sha256_png": "58e570600abcc1a1d0c54ed47127a5cc2f0b50c4613eddfd3c6df35a52de4dc9",
+    "pixels": 3473,
+    "offset_xy_in_crop": [
+      159,
+      43
+    ],
+    "size_class": "medium",
+    "blade_position": "centre",
+    "region_box": [
+      159,
+      43,
+      191,
+      389
+    ],
+    "dropped_small_components": []
+  },
+  "blend": {
+    "function": "cv2.seamlessClone",
+    "flag": "NORMAL_CLONE",
+    "center_xy": [
+      175,
+      216
+    ],
+    "composite": "out = source outside mask, blend inside mask (byte-identical outside)",
+    "opencv": "4.13.0"
+  },
+  "seed": {
+    "value": 20261201,
+    "use": "numpy default_rng: placement offset inside the chosen blade zone",
+    "slot": 10
+  },
+  "output": {
+    "file": "synthetic.png",
+    "sha256_png": "75bf9b1f1a26a5a361ea84bdfb0c963b9cfb0d85c0d91355acd70e62ee5efd9d",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "yolo": {
+    "class": "erosion",
+    "class_id": 2,
+    "tight": {
+      "file": "labels_tight.txt",
+      "boxes_px": [
+        [
+          167,
+          43,
+          181,
+          112
+        ],
+        [
+          165,
+          115,
+          181,
+          145
+        ],
+        [
+          159,
+          157,
+          180,
+          222
+        ],
+        [
+          161,
+          263,
+          177,
+          302
+        ],
+        [
+          161,
+          323,
+          191,
+          389
+        ]
+      ],
+      "validation": "PASSED"
+    },
+    "region": {
+      "file": "labels_region.txt",
+      "boxes_px": [
+        [
+          159,
+          43,
+          191,
+          389
+        ]
+      ],
+      "validation": "PASSED"
+    },
+    "validator": "gan.synthetic_labels.validate_yolo_text (US-GAN-03)",
+    "convention_note": "both conventions are written because BLADE_DEFECT_LABEL_GUIDELINE_V2_DRAFT is PROJECT_REVIEW_REQUIRED"
+  },
+  "qc": {
+    "outside_mask_identical": true,
+    "mean_abs_L_change_in_mask": 8.37,
+    "seam_gradient_ratio": 4.322,
+    "mean_chroma_in_mask": 6.56,
+    "mask_on_blade_fraction": 1.0,
+    "flags": [
+      "SEAM_GRADIENT_HIGH"
+    ],
+    "note": "automatic QC flags only; a named human decides"
+  },
+  "created_at": "2026-12-01T09:11:30+00:00"
+}

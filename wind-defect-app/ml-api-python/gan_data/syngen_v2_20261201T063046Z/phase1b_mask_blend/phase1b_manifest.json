@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "created_at": "2026-12-01T09:11:39+00:00",
+  "purpose": "POC_DEMO_NOT_PRODUCTION",
+  "markers": [
+    "SYNTHETIC",
+    "POC_DEMO_NOT_PRODUCTION",
+    "NOT_GROUND_TRUTH"
+  ],
+  "seed": 20261201,
+  "candidates": [
+    "SYN_V2P1_001",
+    "SYN_V2P1_002",
+    "SYN_V2P1_003",
+    "SYN_V2P1_004",
+    "SYN_V2P1_005",
+    "SYN_V2P1_006",
+    "SYN_V2P1_008",
+    "SYN_V2P1_009",
+    "SYN_V2P1_011",
+    "SYN_V2P1_012",
+    "SYN_V2P1_013",
+    "SYN_V2P1_014"
+  ],
+  "skipped": [
+    {
+      "slot": 6,
+      "size": "small",
+      "source": "CRP-69128701687679b3",
+      "reason": "mask does not fit on the blade region"
+    },
+    {
+      "slot": 9,
+      "size": "small",
+      "source": "CRP-ba4588baebaf41d3",
+      "reason": "mask does not fit on the blade region"
+    },
+    {
+      "slot": 14,
+      "size": "large",
+      "source": "CRP-21f5ee96f9596122",
+      "reason": "mask does not fit on the blade region"
+    }
+  ],
+  "accepted": [],
+  "added_to_training": false,
+  "sources_used": [
+    "CRP-066fc14ac6cf2ab3",
+    "CRP-09f924f5768338b9",
+    "CRP-1e4070af61b65f8c",
+    "CRP-21f5ee96f9596122",
+    "CRP-3329a8910200a166",
+    "CRP-601e5507947e9d8e",
+    "CRP-79b646c15e8dfd02",
+    "CRP-b5cf9d8047e64274",
+    "CRP-f3df30e197247fd3"
+  ],
+  "donors_used": [
+    "vlcsnap-2025-09-30-16h39m55s375.png#0",
+    "vlcsnap-2025-09-30-16h39m55s375.png#1",
+    "vlcsnap-2025-09-30-16h39m56s681.png#0",
+    "vlcsnap-2025-09-30-16h39m58s783.png#0",
+    "vlcsnap-2025-09-30-16h40m01s080.png#1",
+    "vlcsnap-2025-09-30-16h40m17s160.png#0",
+    "vlcsnap-2025-09-30-16h40m34s496.png#2",
+    "vlcsnap-2025-09-30-16h40m34s496.png#3",
+    "vlcsnap-2025-09-30-16h40m34s496.png#6",
+    "vlcsnap-2025-09-30-16h40m34s496.png#7",
+    "vlcsnap-2025-09-30-16h40m34s496.png#8",
+    "vlcsnap-2025-09-30-16h40m34s496.png#9"
+  ],
+  "size_classes": {
+    "small": 3,
+    "medium": 5,
+    "large": 4
+  },
+  "blade_positions": [
+    "centre",
+    "lower-centre",
+    "mid-left",
+    "upper-left"
+  ],
+  "validation": {
+    "tight_passed": 12,
+    "region_passed": 12
+  },
+  "outside_mask_identical": 12,
+  "qc_flags": {
+    "SYN_V2P1_001": [
+      "SEAM_GRADIENT_HIGH"
+    ],
+    "SYN_V2P1_002": [
+      "SEAM_GRADIENT_HIGH"
+    ],
+    "SYN_V2P1_003": [
+      "SEAM_GRADIENT_HIGH"
+    ],
+    "SYN_V2P1_004": [],
+    "SYN_V2P1_005": [],
+    "SYN_V2P1_006": [
+      "SEAM_GRADIENT_HIGH"
+    ],
+    "SYN_V2P1_008": [
+      "SEAM_GRADIENT_HIGH"
+    ],
+    "SYN_V2P1_009": [
+      "SEAM_GRADIENT_HIGH"
+    ],
+    "SYN_V2P1_011": [
+      "SEAM_GRADIENT_HIGH"
+    ],
+    "SYN_V2P1_012": [
+      "LOW_VISIBLE_CHANGE"
+    ],
+    "SYN_V2P1_013": [],
+    "SYN_V2P1_014": [
+      "SEAM_GRADIENT_HIGH"
+    ]
+  },
+  "review_sheets": [
+    "review_sheet_01.png",
+    "review_sheet_02.png",
+    "review_sheet_03.png"
+  ],
+  "donor_pool": {
+    "small": 17,
+    "medium": 78,
+    "large": 20
+  },
+  "healthy_sources_available": 11
+}

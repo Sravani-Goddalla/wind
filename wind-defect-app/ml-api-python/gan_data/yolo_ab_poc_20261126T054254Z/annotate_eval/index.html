@@ -1,0 +1,84 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><title>A/B POC - EVALUATION frames - annotate these FIRST</title><style>body{font-family:sans-serif;margin:8px}h1{color:#b00;font-size:20px;margin:4px 0}.wm{position:fixed;top:45%;left:20%;font-size:54px;color:rgba(200,0,0,.07);transform:rotate(-15deg);pointer-events:none}#main{display:flex;gap:8px}#list{width:300px;height:720px;overflow:auto;border:1px solid #bbb;font-size:13px}.li{padding:3px 6px;cursor:pointer;border-bottom:1px solid #eee}.li.cur{background:#e3f2fd}#cv{border:2px solid #0b2a4a;background:#222;width:1280px;height:720px}#info{font-weight:bold;margin:4px 0}button{margin:2px}#problems{color:#b00;white-space:pre-line}textarea{width:600px}</style></head><body><div class='wm'>POC_DEMO_NOT_PRODUCTION</div><h1>POC_DEMO_NOT_PRODUCTION - POC HUMAN LABELS, NOT GROUND TRUTH<br>EVALUATION frames - annotate these FIRST</h1><p>Draw a box around EVERY clearly visible defect (class from the list, default erosion). Boxes are stored in full-resolution pixels. Defects you leave unboxed count as false positives if the model finds them. &#x27;No defect visible&#x27; = you looked at the whole frame (use Tile grid and zoom). &#x27;Unusable&#x27; frames are replaced by RESERVE frames. No model prediction or suggestion is shown or used.</p><div id='info'></div><div id='main'><div id='list'></div><canvas id='cv' width='1280' height='720'></canvas></div><div><label>Class <select id='cls'><option value='crack'>crack</option><option value='damage'>damage</option><option value='erosion' selected>erosion</option><option value='corrosion'>corrosion</option><option value='shoe mark'>shoe mark</option></select></label> <button id='prev'>&lt; Prev</button><button id='next'>Next &gt;</button><button id='nextu'>Next unreviewed</button><button id='fit'>Fit</button><button id='grid'>Tile grid (1024 px)</button><button id='clear'>Delete all boxes</button><button id='nodef'>No defect visible in this frame</button><button id='unusable' title='No usable blade view, blurred or otherwise unfit: this frame will be replaced by a reserve frame'>Unusable frame</button></div><div><label>Notes for this item<br><textarea id='notes' rows='2'></textarea></label></div><div><label>Reviewer (full name) <input id='reviewer' size='30'></label> <button id='export'>Export JSON</button></div><div id='problems'></div><script>const CFG={"title": "A/B POC - EVALUATION frames - annotate these FIRST", "kind": "AB_POC_REAL_ANNOTATION", "partition": "eval", "experiment_id": "20261126T054254Z", "manifest_sha256": "79b689b3bdd5a457caf6853541281348510c888222a455fcf3285c12957290dd", "classes": ["crack", "damage", "erosion", "corrosion", "shoe mark"], "default_class": "erosion", "items": [{"id": "vlcsnap-2025-09-30-16h39m25s311.png", "label": "   0.0s  2025-09-30-16h39m25s311", "src": "../real_previews/vlcsnap-2025-09-30-16h39m25s311.jpg", "w": 3840, "h": 2160, "flag": null}, {"id": "vlcsnap-2025-09-30-16h39m31s264.png", "label": "   6.0s  2025-09-30-16h39m31s264", "src": "../real_previews/vlcsnap-2025-09-30-16h39m31s264.jpg", "w": 3840, "h": 2160, "flag": null}, {"id": "vlcsnap-2025-09-30-16h39m37s036.png", "label": "  11.7s  2025-09-30-16h39m37s036", "src": "../real_previews/vlcsnap-2025-09-30-16h39m37s036.jpg", "w": 3840, "h": 2160, "flag": null}, {"id": "vlcsnap-2025-09-30-16h39m41s006.png", "label": "  15.7s  2025-09-30-16h39m41s006", "src": "../real_previews/vlcsnap-2025-09-30-16h39m41s006.jpg", "w": 3840, "h": 2160, "flag": null}, {"id": "vlcsnap-2025-09-30-16h39m43s493.png", "label": "  18.2s  2025-09-30-16h39m43s493", "src": "../real_previews/vlcsnap-2025-09-30-16h39m43s493.jpg", "w": 3840, "h": 2160, "flag": null}, {"id": "vlcsnap-2025-09-30-16h39m45s545.png", "label": "  20.2s  2025-09-30-16h39m45s545", "src": "../real_previews/vlcsnap-2025-09-30-16h39m45s545.jpg", "w": 3840, "h": 2160, "flag": null}, {"id": "vlcsnap-2025-09-30-16h39m49s936.png", "label": "  24.6s  2025-09-30-16h39m49s936", "src": "../real_previews/vlcsnap-2025-09-30-16h39m49s936.jpg", "w": 3840, "h": 2160, "flag": null}, {"id": "vlcsnap-2025-09-30-16h40m22s700.png", "label": "  57.4s  2025-09-30-16h40m22s700", "src": "../real_previews/vlcsnap-2025-09-30-16h40m22s700.jpg", "w": 3840, "h": 2160, "flag": null}, {"id": "vlcsnap-2025-09-30-16h40m24s812.png", "label": "  59.5s  2025-09-30-16h40m24s812", "src": "../real_previews/vlcsnap-2025-09-30-16h40m24s812.jpg", "w": 3840, "h": 2160, "flag": null}, {"id": "vlcsnap-2025-09-30-16h40m27s139.png", "label": "  61.8s  2025-09-30-16h40m27s139", "src": "../real_previews/vlcsnap-2025-09-30-16h40m27s139.jpg", "w": 3840, "h": 2160, "flag": null}, {"id": "vlcsnap-2025-09-30-16h40m28s370.png", "label": "  63.1s  2025-09-30-16h40m28s370", "src": "../real_previews/vlcsnap-2025-09-30-16h40m28s370.jpg", "w": 3840, "h": 2160, "flag": null}, {"id": "vlcsnap-2025-09-30-16h41m20s850.png", "label": " 115.5s  2025-09-30-16h41m20s850", "src": "../real_previews/vlcsnap-2025-09-30-16h41m20s850.jpg", "w": 3840, "h": 2160, "flag": null}, {"id": "vlcsnap-2025-09-30-16h39m39s164.png", "label": "  13.9s  2025-09-30-16h39m39s164", "src": "../real_previews/vlcsnap-2025-09-30-16h39m39s164.jpg", "w": 3840, "h": 2160, "flag": "RESERVE"}, {"id": "vlcsnap-2025-09-30-16h39m42s262.png", "label": "  17.0s  2025-09-30-16h39m42s262", "src": "../real_previews/vlcsnap-2025-09-30-16h39m42s262.jpg", "w": 3840, "h": 2160, "flag": "RESERVE"}, {"id": "vlcsnap-2025-09-30-16h39m44s414.png", "label": "  19.1s  2025-09-30-16h39m44s414", "src": "../real_previews/vlcsnap-2025-09-30-16h39m44s414.jpg", "w": 3840, "h": 2160, "flag": "RESERVE"}, {"id": "vlcsnap-2025-09-30-16h39m47s392.png", "label": "  22.1s  2025-09-30-16h39m47s392", "src": "../real_previews/vlcsnap-2025-09-30-16h39m47s392.jpg", "w": 3840, "h": 2160, "flag": "RESERVE"}, {"id": "vlcsnap-2025-09-30-16h40m23s746.png", "label": "  58.4s  2025-09-30-16h40m23s746", "src": "../real_previews/vlcsnap-2025-09-30-16h40m23s746.jpg", "w": 3840, "h": 2160, "flag": "RESERVE"}, {"id": "vlcsnap-2025-09-30-16h40m25s913.png", "label": "  60.6s  2025-09-30-16h40m25s913", "src": "../real_previews/vlcsnap-2025-09-30-16h40m25s913.jpg", "w": 3840, "h": 2160, "flag": "RESERVE"}, {"id": "vlcsnap-2025-09-30-16h41m19s363.png", "label": " 114.1s  2025-09-30-16h41m19s363", "src": "../real_previews/vlcsnap-2025-09-30-16h41m19s363.jpg", "w": 3840, "h": 2160, "flag": "RESERVE"}], "tile": 1024, "min_box_px": 12, "pixelated": false, "require_all": false, "allow_unusable": true, "none_status": "NO_DEFECT_VISIBLE", "none_label": "No defect visible in this frame", "reserved": ["ai", "auto", "automatic", "bot", "model", "script", "system", "yolo"], "export_prefix": "ab_poc_real_eval", "banner": ["POC_DEMO_NOT_PRODUCTION - POC HUMAN LABELS, NOT GROUND TRUTH", "EVALUATION frames - annotate these FIRST"], "help": "Draw a box around EVERY clearly visible defect (class from the list, default erosion). Boxes are stored in full-resolution pixels. Defects you leave unboxed count as false positives if the model finds them. 'No defect visible' = you looked at the whole frame (use Tile grid and zoom). 'Unusable' frames are replaced by RESERVE frames. No model prediction or suggestion is shown or used."};
+/*CORE_START*/
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function r2(v){return Math.round(v*100)/100;}
+function normBox(x1,y1,x2,y2,W,H){var a=clamp(Math.min(x1,x2),0,W),b=clamp(Math.min(y1,y2),0,H),c=clamp(Math.max(x1,x2),0,W),d=clamp(Math.max(y1,y2),0,H);return {x1:r2(a),y1:r2(b),x2:r2(c),y2:r2(d)};}
+function boxOk(b,minPx){return (b.x2-b.x1)>=minPx&&(b.y2-b.y1)>=minPx;}
+function isReviewed(a){return !!a&&a.status!==null&&a.status!==undefined;}
+function syncStatus(a){if(a.boxes.length>0){a.status='HAS_LABELS';}else if(a.status==='HAS_LABELS'){a.status=null;}}
+function exportProblems(cfg,ann,reviewer){var p=[];var rv=(reviewer||'').trim();
+ if(rv.length<2||!/[A-Za-z]/.test(rv)||cfg.reserved.indexOf(rv.toLowerCase())>=0){p.push('Enter your full name as reviewer.');}
+ cfg.items.forEach(function(it){var a=ann[it.id];
+  if(cfg.require_all&&!isReviewed(a)){p.push('Not reviewed: '+it.id);}
+  if(a&&a.status==='HAS_LABELS'&&a.boxes.length===0){p.push('No boxes: '+it.id);}
+  if(a&&a.status!=='HAS_LABELS'&&a.boxes.length>0){p.push('Boxes on an item not marked HAS_LABELS: '+it.id);}});
+ return p;}
+function buildExport(cfg,ann,reviewer,nowIso){
+ var complete=cfg.items.every(function(it){return isReviewed(ann[it.id]);});
+ return {schema:1,kind:cfg.kind,experiment_id:cfg.experiment_id,partition:cfg.partition,manifest_sha256:cfg.manifest_sha256,
+  reviewer:(reviewer||'').trim(),exported_at:nowIso,complete:complete,
+  items:cfg.items.filter(function(it){return isReviewed(ann[it.id]);}).map(function(it){var a=ann[it.id];
+   return {id:it.id,status:a.status,boxes:a.boxes.map(function(b){return {class:b.cls,x1:b.x1,y1:b.y1,x2:b.x2,y2:b.y2};}),notes:(a.notes||'')};})};}
+/*CORE_END*/
+
+(function(){
+var cv=document.getElementById('cv'),ctx=cv.getContext('2d'),img=new Image();
+var ann={},cur=0,sel=-1,k=1,ox=0,oy=0,drag=null,pan=null,space=false,grid=false;
+var KEY='abpoc:'+CFG.manifest_sha256+':'+CFG.kind+':'+CFG.partition;
+CFG.items.forEach(function(it){ann[it.id]={status:null,boxes:[],notes:''};});
+try{var s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.ann){CFG.items.forEach(function(it){if(s.ann[it.id]){ann[it.id]=s.ann[it.id];}});document.getElementById('reviewer').value=s.reviewer||'';}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({ann:ann,reviewer:document.getElementById('reviewer').value}));}catch(e){}}
+function fit(){var it=CFG.items[cur];k=Math.min(cv.width/it.w,cv.height/it.h);ox=(cv.width-it.w*k)/2;oy=(cv.height-it.h*k)/2;}
+function load(i){cur=i;sel=-1;img=new Image();img.onload=function(){fit();draw();};img.src=CFG.items[cur].src;
+ document.getElementById('notes').value=ann[CFG.items[cur].id].notes||'';info();list();draw();}
+function info(){var it=CFG.items[cur],a=ann[it.id];document.getElementById('info').textContent=(cur+1)+' / '+CFG.items.length+'   '+it.label+(it.flag?'   ['+it.flag+']':'')+'   status: '+(a.status||'NOT REVIEWED')+'   boxes: '+a.boxes.length;}
+function list(){var h='';CFG.items.forEach(function(it,i){var a=ann[it.id];var c=a.status==='HAS_LABELS'?'#2e7d32':(a.status?'#1565c0':'#9e9e9e');
+ h+='<div class="li'+(i===cur?' cur':'')+'" data-i="'+i+'"><span style="color:'+c+'">&#9679;</span> '+it.label+(it.flag?' <i>('+it.flag+')</i>':'')+' <small>'+(a.status||'')+(a.boxes.length?' x'+a.boxes.length:'')+'</small></div>';});
+ document.getElementById('list').innerHTML=h;}
+function draw(){ctx.fillStyle='#222';ctx.fillRect(0,0,cv.width,cv.height);var it=CFG.items[cur];
+ if(img.complete&&img.naturalWidth){ctx.imageSmoothingEnabled=!CFG.pixelated;ctx.drawImage(img,ox,oy,it.w*k,it.h*k);}
+ if(grid&&CFG.tile){ctx.strokeStyle='rgba(255,255,255,.45)';ctx.lineWidth=1;for(var x=0;x<=it.w;x+=CFG.tile){ctx.beginPath();ctx.moveTo(ox+x*k,oy);ctx.lineTo(ox+x*k,oy+it.h*k);ctx.stroke();}
+  for(var y=0;y<=it.h;y+=CFG.tile){ctx.beginPath();ctx.moveTo(ox,oy+y*k);ctx.lineTo(ox+it.w*k,oy+y*k);ctx.stroke();}}
+ ann[it.id].boxes.forEach(function(b,i){ctx.strokeStyle=i===sel?'#ffea00':'#00e5ff';ctx.lineWidth=2;ctx.strokeRect(ox+b.x1*k,oy+b.y1*k,(b.x2-b.x1)*k,(b.y2-b.y1)*k);
+  ctx.fillStyle=ctx.strokeStyle;ctx.font='13px sans-serif';ctx.fillText(b.cls+' #'+(i+1),ox+b.x1*k+2,oy+b.y1*k-3);});
+ if(drag){ctx.strokeStyle='#ff4081';ctx.setLineDash([5,3]);ctx.strokeRect(drag.sx,drag.sy,drag.cx-drag.sx,drag.cy-drag.sy);ctx.setLineDash([]);}
+ ctx.fillStyle='rgba(255,255,255,.8)';ctx.font='12px sans-serif';ctx.fillText('zoom '+(k*100).toFixed(0)+'%  |  wheel=zoom  Space+drag or right-drag=pan  drag=draw box  click box=select  Del=delete',8,cv.height-8);}
+function pos(e){var r=cv.getBoundingClientRect();return {x:(e.clientX-r.left)*cv.width/r.width,y:(e.clientY-r.top)*cv.height/r.height};}
+cv.addEventListener('contextmenu',function(e){e.preventDefault();});
+cv.addEventListener('mousedown',function(e){var p=pos(e);if(e.button===2||e.button===1||space){pan={x:p.x,y:p.y,ox:ox,oy:oy};return;}
+ if(e.button===0){drag={sx:p.x,sy:p.y,cx:p.x,cy:p.y};}});
+cv.addEventListener('mousemove',function(e){var p=pos(e);if(pan){ox=pan.ox+p.x-pan.x;oy=pan.oy+p.y-pan.y;draw();return;}if(drag){drag.cx=p.x;drag.cy=p.y;draw();}});
+window.addEventListener('mouseup',function(e){if(pan){pan=null;return;}if(!drag){return;}var it=CFG.items[cur],a=ann[it.id];
+ var moved=Math.abs(drag.cx-drag.sx)+Math.abs(drag.cy-drag.sy);
+ if(moved<5){var fx=(drag.sx-ox)/k,fy=(drag.sy-oy)/k;sel=-1;a.boxes.forEach(function(b,i){if(fx>=b.x1&&fx<=b.x2&&fy>=b.y1&&fy<=b.y2){sel=i;}});}
+ else{var b=normBox((drag.sx-ox)/k,(drag.sy-oy)/k,(drag.cx-ox)/k,(drag.cy-oy)/k,it.w,it.h);
+  if(boxOk(b,CFG.min_box_px)){b.cls=document.getElementById('cls').value;a.boxes.push(b);sel=a.boxes.length-1;syncStatus(a);}
+  else{alert('Box too small (minimum '+CFG.min_box_px+' px in the original image). Zoom in and draw again.');}}
+ drag=null;save();info();list();draw();});
+cv.addEventListener('wheel',function(e){e.preventDefault();var p=pos(e);var nk=clamp(k*Math.pow(1.15,-e.deltaY/100),0.05,40);ox=p.x-(p.x-ox)*(nk/k);oy=p.y-(p.y-oy)*(nk/k);k=nk;draw();},{passive:false});
+window.addEventListener('keydown',function(e){if(e.target&&(e.target.tagName==='TEXTAREA'||e.target.tagName==='INPUT')){return;}
+ if(e.code==='Space'){space=true;e.preventDefault();}
+ if((e.key==='Delete'||e.key==='Backspace')&&sel>=0){var a=ann[CFG.items[cur].id];a.boxes.splice(sel,1);sel=-1;syncStatus(a);save();info();list();draw();e.preventDefault();}
+ if(e.key==='n'&&cur<CFG.items.length-1){load(cur+1);} if(e.key==='p'&&cur>0){load(cur-1);}});
+window.addEventListener('keyup',function(e){if(e.code==='Space'){space=false;}});
+document.getElementById('list').addEventListener('click',function(e){var d=e.target.closest('.li');if(d){load(parseInt(d.getAttribute('data-i'),10));}});
+document.getElementById('prev').onclick=function(){if(cur>0){load(cur-1);}};
+document.getElementById('next').onclick=function(){if(cur<CFG.items.length-1){load(cur+1);}};
+document.getElementById('nextu').onclick=function(){for(var i=1;i<=CFG.items.length;i++){var j=(cur+i)%CFG.items.length;if(!isReviewed(ann[CFG.items[j].id])){load(j);return;}}alert('Every item has been reviewed.');};
+document.getElementById('fit').onclick=function(){fit();draw();};
+document.getElementById('grid').onclick=function(){grid=!grid;draw();};
+document.getElementById('clear').onclick=function(){var a=ann[CFG.items[cur].id];if(a.boxes.length&&!confirm('Delete all boxes of this item?')){return;}a.boxes=[];sel=-1;syncStatus(a);save();info();list();draw();};
+function mark(st){var a=ann[CFG.items[cur].id];if(a.boxes.length){alert('Delete the boxes first: this item has '+a.boxes.length+' box(es).');return;}a.status=st;save();info();list();}
+document.getElementById('nodef').onclick=function(){mark(CFG.none_status);};
+var un=document.getElementById('unusable');if(un){un.onclick=function(){mark('UNUSABLE');};}
+document.getElementById('notes').addEventListener('input',function(){ann[CFG.items[cur].id].notes=this.value;save();});
+document.getElementById('reviewer').addEventListener('input',save);
+document.getElementById('export').onclick=function(){var rv=document.getElementById('reviewer').value;var p=exportProblems(CFG,ann,rv);
+ var box=document.getElementById('problems');if(p.length){box.textContent=p.join('\n');return;}box.textContent='';
+ var now=new Date().toISOString();var out=buildExport(CFG,ann,rv,now);
+ if(!out.complete&&!confirm('Not every item is reviewed. Export a PARTIAL file (complete=false)?')){return;}
+ var blob=new Blob([JSON.stringify(out,null,2)],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+ a.download=CFG.export_prefix+'_'+now.replace(/[:.]/g,'-')+'.json';a.click();};
+load(0);
+})();
+</script></body></html>

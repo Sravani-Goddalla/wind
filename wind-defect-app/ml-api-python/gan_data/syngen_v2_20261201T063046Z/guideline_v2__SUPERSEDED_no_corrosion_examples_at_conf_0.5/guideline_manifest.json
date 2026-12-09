@@ -1,0 +1,625 @@
+{
+  "schema": 1,
+  "guideline": "BLADE_DEFECT_LABEL_GUIDELINE_V2_DRAFT",
+  "status": "PROJECT_REVIEW_REQUIRED",
+  "created_at": "2026-12-01T09:19:12+00:00",
+  "purpose": "POC_DEMO_NOT_PRODUCTION",
+  "sources": "training-side frames of the frozen A/B experiment only; no evaluation frame is shown",
+  "existing_labels_changed": false,
+  "examples": [
+    {
+      "category": "LIKELY_EROSION",
+      "frame": "vlcsnap-2025-09-30-16h40m15s669.png",
+      "xy": [
+        1358,
+        1096
+      ],
+      "region_boxes": [
+        [
+          225.51999999999998,
+          0,
+          494.9200000000001,
+          512
+        ]
+      ],
+      "region_source": "existing human PoC erosion boxes",
+      "evidence": "two reviewers (Ram, Sravani Goddalla) both chose erosion_blade_verified for crop CRP-0e223efa7e0631dc (guideline V1, PROJECT_REVIEW_REQUIRED)",
+      "model_view": [
+        "corrosion 0.53",
+        "corrosion 0.48",
+        "corrosion 0.29"
+      ],
+      "tight_boxes": [
+        [
+          303,
+          0,
+          384,
+          512
+        ],
+        [
+          475,
+          53,
+          495,
+          153
+        ],
+        [
+          465,
+          201,
+          495,
+          250
+        ],
+        [
+          390,
+          213,
+          406,
+          382
+        ],
+        [
+          474,
+          236,
+          495,
+          512
+        ],
+        [
+          370,
+          446,
+          388,
+          512
+        ],
+        [
+          427,
+          482,
+          439,
+          495
+        ]
+      ],
+      "tight_source": "pixel-contrast components inside the region (automatic illustration, NOT a label)",
+      "id": "EX01",
+      "image": "examples/EX01_LIKELY_EROSION.png"
+    },
+    {
+      "category": "LIKELY_EROSION",
+      "frame": "vlcsnap-2025-09-30-16h40m58s931.png",
+      "xy": [
+        2238,
+        546
+      ],
+      "region_boxes": [
+        [
+          0,
+          0,
+          20.940000000000055,
+          115.33000000000004
+        ],
+        [
+          98.69999999999982,
+          46.710000000000036,
+          409.73,
+          398.75
+        ],
+        [
+          0,
+          410.69000000000005,
+          137.57999999999993,
+          512
+        ]
+      ],
+      "region_source": "existing human PoC erosion boxes",
+      "evidence": "two reviewers (Ram, Sravani Goddalla) both chose erosion_blade_verified for crop CRP-a42240972107f970 (guideline V1, PROJECT_REVIEW_REQUIRED)",
+      "model_view": [
+        "erosion 0.59"
+      ],
+      "tight_boxes": [
+        [
+          389,
+          77,
+          410,
+          96
+        ],
+        [
+          360,
+          129,
+          410,
+          183
+        ],
+        [
+          315,
+          170,
+          374,
+          248
+        ],
+        [
+          368,
+          183,
+          394,
+          235
+        ],
+        [
+          393,
+          190,
+          410,
+          203
+        ],
+        [
+          388,
+          214,
+          410,
+          268
+        ],
+        [
+          223,
+          223,
+          410,
+          399
+        ],
+        [
+          290,
+          243,
+          309,
+          261
+        ],
+        [
+          373,
+          271,
+          409,
+          290
+        ],
+        [
+          175,
+          348,
+          253,
+          399
+        ],
+        [
+          351,
+          380,
+          392,
+          399
+        ],
+        [
+          67,
+          439,
+          138,
+          512
+        ],
+        [
+          115,
+          497,
+          137,
+          512
+        ]
+      ],
+      "tight_source": "pixel-contrast components inside the region (automatic illustration, NOT a label)",
+      "id": "EX02",
+      "image": "examples/EX02_LIKELY_EROSION.png"
+    },
+    {
+      "category": "LIKELY_EROSION",
+      "frame": "vlcsnap-2025-09-30-16h40m14s922.png",
+      "xy": [
+        1346,
+        1606
+      ],
+      "region_boxes": [
+        [
+          214.5999999999999,
+          0,
+          439.80999999999995,
+          512
+        ]
+      ],
+      "region_source": "existing human PoC erosion boxes",
+      "evidence": "two reviewers (Ram, Sravani Goddalla) both chose erosion_blade_verified for crop CRP-fdacbb7087b1ee48 (guideline V1, PROJECT_REVIEW_REQUIRED)",
+      "model_view": [
+        "corrosion 0.36",
+        "corrosion 0.35",
+        "corrosion 0.34"
+      ],
+      "tight_boxes": [
+        [
+          332,
+          0,
+          348,
+          112
+        ],
+        [
+          419,
+          0,
+          440,
+          347
+        ],
+        [
+          215,
+          41,
+          270,
+          392
+        ],
+        [
+          312,
+          180,
+          337,
+          504
+        ],
+        [
+          276,
+          288,
+          290,
+          439
+        ],
+        [
+          422,
+          357,
+          440,
+          512
+        ],
+        [
+          268,
+          447,
+          289,
+          512
+        ]
+      ],
+      "tight_source": "pixel-contrast components inside the region (automatic illustration, NOT a label)",
+      "id": "EX03",
+      "image": "examples/EX03_LIKELY_EROSION.png"
+    },
+    {
+      "category": "LIKELY_EROSION",
+      "frame": "vlcsnap-2025-09-30-16h41m01s384.png",
+      "xy": [
+        1054,
+        207
+      ],
+      "region_boxes": [
+        [
+          241.95000000000005,
+          117.19999999999999,
+          512,
+          430.46000000000004
+        ],
+        [
+          137.27999999999997,
+          442.39,
+          319.71000000000004,
+          512
+        ]
+      ],
+      "region_source": "existing human PoC erosion boxes",
+      "evidence": "two reviewers (Ram, Sravani Goddalla) both chose erosion_blade_verified for crop CRP-ad4671560a30c687 (guideline V1, PROJECT_REVIEW_REQUIRED)",
+      "model_view": [
+        "erosion 0.84",
+        "erosion 0.62",
+        "erosion 0.56",
+        "erosion 0.43",
+        "erosion 0.36",
+        "erosion 0.35"
+      ],
+      "tight_boxes": [
+        [
+          495,
+          218,
+          512,
+          242
+        ],
+        [
+          493,
+          330,
+          506,
+          342
+        ],
+        [
+          429,
+          347,
+          512,
+          386
+        ],
+        [
+          406,
+          367,
+          435,
+          387
+        ],
+        [
+          450,
+          383,
+          466,
+          416
+        ],
+        [
+          473,
+          385,
+          512,
+          407
+        ],
+        [
+          388,
+          391,
+          422,
+          430
+        ],
+        [
+          416,
+          396,
+          438,
+          417
+        ],
+        [
+          468,
+          415,
+          502,
+          430
+        ],
+        [
+          363,
+          417,
+          377,
+          430
+        ]
+      ],
+      "tight_source": "pixel-contrast components inside the region (automatic illustration, NOT a label)",
+      "id": "EX04",
+      "image": "examples/EX04_LIKELY_EROSION.png"
+    },
+    {
+      "category": "AMBIGUOUS_EROSION_VS_CORROSION",
+      "frame": "vlcsnap-2025-09-30-16h40m14s922.png",
+      "xy": [
+        678,
+        539
+      ],
+      "region_boxes": [
+        [
+          140.71000000000004,
+          0,
+          372.54999999999995,
+          512
+        ]
+      ],
+      "region_source": "existing human PoC erosion boxes",
+      "evidence": "human PoC label says erosion; the production model says corrosion (0.89) on the same pixels",
+      "model_view": [
+        "corrosion 0.89"
+      ],
+      "tight_boxes": [
+        [
+          141,
+          33,
+          157,
+          154
+        ],
+        [
+          254,
+          56,
+          280,
+          68
+        ],
+        [
+          177,
+          164,
+          193,
+          512
+        ],
+        [
+          141,
+          180,
+          158,
+          229
+        ],
+        [
+          147,
+          273,
+          159,
+          290
+        ],
+        [
+          141,
+          297,
+          160,
+          313
+        ],
+        [
+          141,
+          325,
+          162,
+          411
+        ]
+      ],
+      "tight_source": "pixel-contrast components inside the region (automatic illustration, NOT a label)",
+      "id": "EX05",
+      "image": "examples/EX05_AMBIGUOUS_EROSION_VS_CORROSION.png"
+    },
+    {
+      "category": "AMBIGUOUS_EROSION_VS_CORROSION",
+      "frame": "vlcsnap-2025-09-30-16h40m15s669.png",
+      "xy": [
+        693,
+        470
+      ],
+      "region_boxes": [
+        [
+          157.34000000000003,
+          0,
+          354.73,
+          512
+        ]
+      ],
+      "region_source": "existing human PoC erosion boxes",
+      "evidence": "human PoC label says erosion; the production model says corrosion (0.78) on the same pixels",
+      "model_view": [
+        "corrosion 0.78",
+        "corrosion 0.48"
+      ],
+      "tight_boxes": [
+        [
+          164,
+          0,
+          186,
+          16
+        ],
+        [
+          207,
+          0,
+          237,
+          512
+        ],
+        [
+          171,
+          115,
+          189,
+          174
+        ],
+        [
+          174,
+          186,
+          190,
+          222
+        ],
+        [
+          158,
+          261,
+          191,
+          301
+        ],
+        [
+          277,
+          316,
+          308,
+          476
+        ],
+        [
+          157,
+          329,
+          201,
+          451
+        ],
+        [
+          157,
+          432,
+          178,
+          452
+        ],
+        [
+          169,
+          460,
+          195,
+          512
+        ]
+      ],
+      "tight_source": "pixel-contrast components inside the region (automatic illustration, NOT a label)",
+      "id": "EX06",
+      "image": "examples/EX06_AMBIGUOUS_EROSION_VS_CORROSION.png"
+    },
+    {
+      "category": "AMBIGUOUS_EROSION_VS_CORROSION",
+      "frame": "vlcsnap-2025-09-30-16h40m34s496.png",
+      "xy": [
+        2498,
+        110
+      ],
+      "region_boxes": [
+        [
+          158.07000000000016,
+          197.08999999999997,
+          355.1700000000001,
+          315.06
+        ]
+      ],
+      "region_source": "existing human PoC erosion boxes",
+      "evidence": "human PoC label says erosion; the production model says corrosion (0.67) on the same pixels",
+      "model_view": [
+        "corrosion 0.67",
+        "corrosion 0.43"
+      ],
+      "tight_boxes": [
+        [
+          261,
+          197,
+          275,
+          210
+        ],
+        [
+          263,
+          214,
+          289,
+          244
+        ],
+        [
+          234,
+          229,
+          262,
+          263
+        ]
+      ],
+      "tight_source": "pixel-contrast components inside the region (automatic illustration, NOT a label)",
+      "id": "EX07",
+      "image": "examples/EX07_AMBIGUOUS_EROSION_VS_CORROSION.png"
+    },
+    {
+      "category": "AMBIGUOUS_EROSION_VS_CORROSION",
+      "frame": "vlcsnap-2025-09-30-16h40m36s929.png",
+      "xy": [
+        2742,
+        0
+      ],
+      "region_boxes": [
+        [
+          180.7800000000002,
+          0.0,
+          332.0500000000002,
+          285.25
+        ],
+        [
+          0,
+          13.63,
+          47.659999999999854,
+          285.25
+        ]
+      ],
+      "region_source": "existing human PoC erosion boxes",
+      "evidence": "human PoC label says erosion; the production model says corrosion (0.66) on the same pixels",
+      "model_view": [
+        "corrosion 0.66"
+      ],
+      "tight_boxes": [
+        [
+          238,
+          0,
+          258,
+          211
+        ],
+        [
+          193,
+          204,
+          219,
+          241
+        ],
+        [
+          224,
+          225,
+          247,
+          249
+        ],
+        [
+          271,
+          244,
+          286,
+          261
+        ],
+        [
+          297,
+          245,
+          310,
+          273
+        ]
+      ],
+      "tight_source": "pixel-contrast components inside the region (automatic illustration, NOT a label)",
+      "id": "EX08",
+      "image": "examples/EX08_AMBIGUOUS_EROSION_VS_CORROSION.png"
+    }
+  ],
+  "counts": {
+    "LIKELY_EROSION": 4,
+    "LIKELY_CORROSION_OR_STAINING": 0,
+    "AMBIGUOUS_EROSION_VS_CORROSION": 4
+  }
+}

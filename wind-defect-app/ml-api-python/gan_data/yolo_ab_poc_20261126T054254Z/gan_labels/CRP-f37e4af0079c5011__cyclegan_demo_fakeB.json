@@ -1,0 +1,75 @@
+{
+  "id": "CRP-f37e4af0079c5011__cyclegan_demo_fakeB",
+  "kind": "gan_poc",
+  "image": "gan_review/images/output/CRP-f37e4af0079c5011__cyclegan_demo_fakeB.png",
+  "image_size": [
+    256,
+    256
+  ],
+  "image_sha256": "c46aa195a01e46f1ddcbf351bd22bef69036d2a8d9832615ebe256ed550b7663",
+  "label": "gan_labels/CRP-f37e4af0079c5011__cyclegan_demo_fakeB.txt",
+  "label_sha256": "773c4f17eb6ce73d403cacea59924b74e826eb903eb7edffe87026aecdf78cf7",
+  "label_status": "POC_HUMAN_REVIEWED",
+  "markers": [
+    "POC_HUMAN_REVIEWED",
+    "POC_DEMO_NOT_GROUND_TRUTH"
+  ],
+  "class": "erosion",
+  "class_id": 2,
+  "boxes_px_256": [
+    {
+      "x1": 0.01,
+      "y1": 0.0,
+      "x2": 136.27,
+      "y2": 206.76
+    },
+    {
+      "x1": 178.96,
+      "y1": 0.0,
+      "x2": 235.28,
+      "y2": 114.33
+    }
+  ],
+  "notes": "Image is unclear",
+  "qc": {
+    "status": "QC_REVIEW_REQUIRED",
+    "flags": [
+      "LARGE_BOX",
+      "NOTE_SAYS_UNCLEAR"
+    ],
+    "large_boxes": [
+      {
+        "box_index": 0,
+        "area_fraction": 0.43,
+        "width_fraction": 0.532,
+        "height_fraction": 0.808
+      }
+    ],
+    "thresholds": {
+      "large_area_frac": 0.2,
+      "large_side_frac": 0.6,
+      "unclear_note_pattern": "unclear|not clear|blur|cannot tell"
+    },
+    "decision": null,
+    "decided_by": null,
+    "note": "heuristic flags only; a named human must record ACCEPTED_BY_HUMAN before training use"
+  },
+  "training_use": "BLOCKED_UNTIL_HUMAN_QC_DECISION",
+  "provenance": {
+    "source": "human box drawn on a COPY of a CycleGAN PoC output (Healthy->Erosion, G_A)",
+    "created_by": "sravani",
+    "created_at": "2026-11-28T11:30:29.108Z",
+    "reason": "controlled REAL_ONLY vs REAL_PLUS_GAN POC_DEMO comparison"
+  },
+  "label_validation": {
+    "validator": "gan.synthetic_labels.validate_yolo_text",
+    "status": "PASSED",
+    "validated_at": "2026-11-28T12:32:03+00:00"
+  },
+  "source_output_sha256": "c46aa195a01e46f1ddcbf351bd22bef69036d2a8d9832615ebe256ed550b7663",
+  "synthetic": true,
+  "evaluation_eligible": false,
+  "scope": "AB_POC_MODEL_B_TRAINING_ONLY",
+  "production_use_allowed": false,
+  "authoritative": false
+}

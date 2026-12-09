@@ -1,0 +1,1345 @@
+{
+  "summary": {
+    "images": 79,
+    "clean_frames": 0,
+    "frames_with_defects": 79,
+    "blurry_frames": 0,
+    "detections_per_class": {
+      "corrosion": 513,
+      "erosion": 328,
+      "damage": 63,
+      "crack": 25
+    }
+  },
+  "images": [
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m25s311.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 8,
+        "erosion": 5,
+        "damage": 1
+      },
+      "max_anomaly_conf": 0.87,
+      "blur_score": 325.9,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m29s298.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 4,
+        "erosion": 12
+      },
+      "max_anomaly_conf": 0.74,
+      "blur_score": 315.8,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m30s176.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 3,
+        "erosion": 10
+      },
+      "max_anomaly_conf": 0.8,
+      "blur_score": 305.8,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m31s264.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 8,
+        "corrosion": 4
+      },
+      "max_anomaly_conf": 0.82,
+      "blur_score": 286.8,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m32s581.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "damage": 5,
+        "corrosion": 6,
+        "erosion": 9
+      },
+      "max_anomaly_conf": 0.82,
+      "blur_score": 216.1,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m34s823.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 1,
+        "damage": 1,
+        "erosion": 8
+      },
+      "max_anomaly_conf": 0.78,
+      "blur_score": 151.9,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m37s036.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "damage": 3,
+        "corrosion": 1,
+        "erosion": 8,
+        "crack": 1
+      },
+      "max_anomaly_conf": 0.74,
+      "blur_score": 197.6,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m39s164.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "damage": 7,
+        "corrosion": 2,
+        "erosion": 6,
+        "crack": 1
+      },
+      "max_anomaly_conf": 0.72,
+      "blur_score": 202.5,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m41s006.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 2,
+        "damage": 3,
+        "erosion": 7
+      },
+      "max_anomaly_conf": 0.61,
+      "blur_score": 233.5,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m42s262.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 2,
+        "damage": 2,
+        "erosion": 4
+      },
+      "max_anomaly_conf": 0.8,
+      "blur_score": 252.5,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m43s493.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 6,
+        "damage": 2,
+        "erosion": 2
+      },
+      "max_anomaly_conf": 0.73,
+      "blur_score": 233.2,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m44s414.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 8,
+        "damage": 3
+      },
+      "max_anomaly_conf": 0.82,
+      "blur_score": 229.3,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m45s545.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 5,
+        "damage": 2,
+        "crack": 1
+      },
+      "max_anomaly_conf": 0.75,
+      "blur_score": 199.3,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m47s392.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 9,
+        "damage": 3,
+        "crack": 1
+      },
+      "max_anomaly_conf": 0.75,
+      "blur_score": 177.0,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m48s555.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 13,
+        "crack": 1,
+        "damage": 1
+      },
+      "max_anomaly_conf": 0.71,
+      "blur_score": 168.7,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m49s936.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 14
+      },
+      "max_anomaly_conf": 0.69,
+      "blur_score": 177.9,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m51s187.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "crack": 1,
+        "corrosion": 13
+      },
+      "max_anomaly_conf": 0.73,
+      "blur_score": 208.3,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m52s478.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "crack": 1,
+        "corrosion": 14
+      },
+      "max_anomaly_conf": 0.66,
+      "blur_score": 222.0,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m54s069.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 12,
+        "crack": 1
+      },
+      "max_anomaly_conf": 0.7,
+      "blur_score": 240.9,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m55s375.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 9,
+        "crack": 1
+      },
+      "max_anomaly_conf": 0.68,
+      "blur_score": 254.1,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m56s681.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "erosion": 1,
+        "corrosion": 12
+      },
+      "max_anomaly_conf": 0.66,
+      "blur_score": 276.3,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m58s783.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 10,
+        "erosion": 1
+      },
+      "max_anomaly_conf": 0.53,
+      "blur_score": 217.0,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m59s924.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 4,
+        "erosion": 1
+      },
+      "max_anomaly_conf": 0.51,
+      "blur_score": 221.8,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m01s080.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 2,
+        "tower": 1,
+        "nacelle": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 2,
+        "erosion": 1
+      },
+      "max_anomaly_conf": 0.58,
+      "blur_score": 222.3,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m02s446.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 1,
+        "hub": 2,
+        "nacelle": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 2,
+        "erosion": 2
+      },
+      "max_anomaly_conf": 0.45,
+      "blur_score": 245.4,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m07s920.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "nacelle": 1,
+        "blade": 1,
+        "hub": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 6
+      },
+      "max_anomaly_conf": 0.51,
+      "blur_score": 224.8,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m11s615.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "hub": 1,
+        "blade": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 6
+      },
+      "max_anomaly_conf": 0.41,
+      "blur_score": 199.7,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m14s922.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 12
+      },
+      "max_anomaly_conf": 0.89,
+      "blur_score": 192.0,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m15s669.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 2
+      },
+      "anomaly_counts": {
+        "corrosion": 11
+      },
+      "max_anomaly_conf": 0.78,
+      "blur_score": 188.9,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m17s160.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 7
+      },
+      "max_anomaly_conf": 0.55,
+      "blur_score": 190.4,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m20s914.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 18
+      },
+      "max_anomaly_conf": 0.57,
+      "blur_score": 174.6,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m21s674.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 18
+      },
+      "max_anomaly_conf": 0.69,
+      "blur_score": 173.2,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m22s700.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 15
+      },
+      "max_anomaly_conf": 0.76,
+      "blur_score": 170.5,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m23s746.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 2,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 21
+      },
+      "max_anomaly_conf": 0.69,
+      "blur_score": 160.7,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m24s812.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 2
+      },
+      "anomaly_counts": {
+        "corrosion": 17
+      },
+      "max_anomaly_conf": 0.55,
+      "blur_score": 161.1,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m25s913.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 2
+      },
+      "anomaly_counts": {
+        "corrosion": 18
+      },
+      "max_anomaly_conf": 0.63,
+      "blur_score": 166.4,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m27s139.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 2,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 18
+      },
+      "max_anomaly_conf": 0.67,
+      "blur_score": 148.1,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m28s370.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 16
+      },
+      "max_anomaly_conf": 0.68,
+      "blur_score": 149.3,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m29s507.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 2,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 13,
+        "crack": 1,
+        "erosion": 1
+      },
+      "max_anomaly_conf": 0.95,
+      "blur_score": 138.2,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m30s948.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 17,
+        "crack": 1,
+        "damage": 1
+      },
+      "max_anomaly_conf": 0.93,
+      "blur_score": 167.9,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m32s344.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 2,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "crack": 1,
+        "corrosion": 16,
+        "erosion": 4,
+        "damage": 1
+      },
+      "max_anomaly_conf": 0.95,
+      "blur_score": 153.6,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m33s415.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 5,
+        "crack": 1,
+        "corrosion": 14,
+        "damage": 2
+      },
+      "max_anomaly_conf": 0.91,
+      "blur_score": 162.6,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m34s496.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 7,
+        "corrosion": 13,
+        "damage": 3
+      },
+      "max_anomaly_conf": 0.91,
+      "blur_score": 164.6,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m35s528.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 11,
+        "damage": 4,
+        "corrosion": 10
+      },
+      "max_anomaly_conf": 0.88,
+      "blur_score": 165.3,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m36s929.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 14,
+        "damage": 4,
+        "corrosion": 5
+      },
+      "max_anomaly_conf": 0.82,
+      "blur_score": 168.2,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m38s052.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 12,
+        "damage": 3,
+        "corrosion": 1
+      },
+      "max_anomaly_conf": 0.81,
+      "blur_score": 164.5,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m39s064.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 16,
+        "damage": 8,
+        "corrosion": 1
+      },
+      "max_anomaly_conf": 0.74,
+      "blur_score": 170.6,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m39s940.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 11,
+        "corrosion": 1,
+        "damage": 2
+      },
+      "max_anomaly_conf": 0.81,
+      "blur_score": 170.8,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m40s967.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 12,
+        "damage": 1,
+        "corrosion": 1
+      },
+      "max_anomaly_conf": 0.84,
+      "blur_score": 201.7,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m42s018.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 15,
+        "damage": 1,
+        "corrosion": 4
+      },
+      "max_anomaly_conf": 0.88,
+      "blur_score": 209.6,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m44s036.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "erosion": 9
+      },
+      "max_anomaly_conf": 0.63,
+      "blur_score": 147.7,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m45s564.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 7,
+        "corrosion": 1
+      },
+      "max_anomaly_conf": 0.72,
+      "blur_score": 164.7,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m47s126.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 13,
+        "corrosion": 3
+      },
+      "max_anomaly_conf": 0.84,
+      "blur_score": 199.0,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m48s437.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 13,
+        "corrosion": 1
+      },
+      "max_anomaly_conf": 0.84,
+      "blur_score": 231.9,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m55s067.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 8,
+        "corrosion": 7
+      },
+      "max_anomaly_conf": 0.91,
+      "blur_score": 237.5,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m58s931.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 8
+      },
+      "max_anomaly_conf": 0.64,
+      "blur_score": 906.9,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m01s384.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "nacelle": 1
+      },
+      "anomaly_counts": {
+        "erosion": 13
+      },
+      "max_anomaly_conf": 0.84,
+      "blur_score": 454.7,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m04s017.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 3
+      },
+      "max_anomaly_conf": 0.85,
+      "blur_score": 1133.4,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m05s628.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 10
+      },
+      "max_anomaly_conf": 0.89,
+      "blur_score": 1026.2,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m08s241.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "erosion": 7
+      },
+      "max_anomaly_conf": 0.67,
+      "blur_score": 920.0,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m10s832.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 2
+      },
+      "anomaly_counts": {
+        "erosion": 5
+      },
+      "max_anomaly_conf": 0.75,
+      "blur_score": 849.6,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m12s533.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 2
+      },
+      "anomaly_counts": {
+        "corrosion": 1,
+        "erosion": 5
+      },
+      "max_anomaly_conf": 0.86,
+      "blur_score": 790.4,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m14s521.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 8,
+        "corrosion": 1
+      },
+      "max_anomaly_conf": 0.9,
+      "blur_score": 698.5,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m15s948.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 7
+      },
+      "max_anomaly_conf": 0.72,
+      "blur_score": 664.9,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m17s244.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 5
+      },
+      "max_anomaly_conf": 0.59,
+      "blur_score": 660.6,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m19s363.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 8
+      },
+      "max_anomaly_conf": 0.75,
+      "blur_score": 721.0,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m20s850.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "erosion": 4
+      },
+      "max_anomaly_conf": 0.9,
+      "blur_score": 729.4,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m22s532.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 2
+      },
+      "anomaly_counts": {
+        "erosion": 2,
+        "crack": 1
+      },
+      "max_anomaly_conf": 0.77,
+      "blur_score": 687.4,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m24s514.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 2
+      },
+      "anomaly_counts": {
+        "crack": 2
+      },
+      "max_anomaly_conf": 0.61,
+      "blur_score": 663.8,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m26s047.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 2
+      },
+      "anomaly_counts": {
+        "crack": 3
+      },
+      "max_anomaly_conf": 0.7,
+      "blur_score": 635.8,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m27s683.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 2
+      },
+      "anomaly_counts": {
+        "crack": 2
+      },
+      "max_anomaly_conf": 0.7,
+      "blur_score": 566.1,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m28s954.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 2,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "crack": 2,
+        "corrosion": 1
+      },
+      "max_anomaly_conf": 0.7,
+      "blur_score": 516.3,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m30s721.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "blade": 2,
+        "tower": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 1
+      },
+      "max_anomaly_conf": 0.42,
+      "blur_score": 377.4,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m32s322.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 2
+      },
+      "anomaly_counts": {
+        "crack": 1,
+        "corrosion": 9
+      },
+      "max_anomaly_conf": 0.85,
+      "blur_score": 298.4,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m34s706.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 12,
+        "crack": 1
+      },
+      "max_anomaly_conf": 0.84,
+      "blur_score": 275.2,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m35s933.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 2
+      },
+      "anomaly_counts": {
+        "corrosion": 12
+      },
+      "max_anomaly_conf": 0.66,
+      "blur_score": 284.6,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m37s124.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 2
+      },
+      "anomaly_counts": {
+        "corrosion": 6
+      },
+      "max_anomaly_conf": 0.51,
+      "blur_score": 272.8,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m38s400.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "blade": 2
+      },
+      "anomaly_counts": {
+        "corrosion": 8
+      },
+      "max_anomaly_conf": 0.67,
+      "blur_score": 344.1,
+      "blurry": false,
+      "clean": false
+    },
+    {
+      "file": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m39s801.png",
+      "width": 3840,
+      "height": 2160,
+      "components": {
+        "tower": 1,
+        "nacelle": 1,
+        "blade": 2,
+        "hub": 1
+      },
+      "anomaly_counts": {
+        "corrosion": 5
+      },
+      "max_anomaly_conf": 0.46,
+      "blur_score": 380.8,
+      "blurry": false,
+      "clean": false
+    }
+  ]
+}

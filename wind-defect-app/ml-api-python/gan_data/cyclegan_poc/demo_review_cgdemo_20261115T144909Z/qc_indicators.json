@@ -1,0 +1,913 @@
+{
+  "run_id": "demo_infer_cgdemo_20261115T144909Z",
+  "notice": "Automated QC indicators assist human review only. They are not realism scores, they do not select, rank, approve or reject any image and they do not change eligibility.",
+  "is_realism_score": false,
+  "produces_decisions": false,
+  "attention_rules": {
+    "NEAR_UNIFORM_OUTPUT": "output grey std < 0.35 x source grey std, or output grey std < 12 (0-255)",
+    "LOW_VARIATION_OUTPUT": "output grey std < 0.60 x source grey std",
+    "LOW_EDGE_CONTENT": "source edge density >= 0.02 and output edge density < 0.40 x source edge density",
+    "HIGH_STRUCTURAL_DIFFERENCE": "structural difference (1 - mean SSIM) > 0.75",
+    "CHECKERBOARD_PATTERN": "output grid-peak ratio > 2.0 and > 1.5 x the source grid-peak ratio",
+    "HIGH_FREQUENCY_EXCESS": "output near-Nyquist energy share > 2.0 x the source share",
+    "COLOUR_SHIFT": "chroma shift of the mean colour > 20 (0-255)",
+    "BRIGHTNESS_SHIFT": "|mean grey difference| > 40 (0-255)",
+    "EXACT_DUPLICATE_OUTPUT": "output SHA-256 equals another output's",
+    "NEAR_DUPLICATE_OUTPUT": "output dHash within 4 bits of another output",
+    "RUN_OUTLIER": "an indicator lies more than 3.5 robust z-scores (median/MAD) from the run median"
+  },
+  "items": {
+    "CRP-cdcc15ae4953c66a__cyclegan_demo_fakeB": {
+      "indicators": {
+        "output_pixel_std": 19.223,
+        "source_pixel_std": 17.132,
+        "brightness_difference": 8.581,
+        "contrast_ratio": 1.1221,
+        "output_edge_density": 0.0965,
+        "source_edge_density": 0.0653,
+        "edge_density_difference": 0.0312,
+        "output_high_frequency_share": 0.0324,
+        "source_high_frequency_share": 0.0049,
+        "high_frequency_ratio": 6.61,
+        "output_grid_peak_ratio": 6.3396,
+        "source_grid_peak_ratio": 1.0994,
+        "structural_difference": 0.2317,
+        "mean_rgb_delta": [
+          -30.175,
+          24.925,
+          26.075
+        ],
+        "chroma_shift": 45.466,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 16,
+        "nearest_output_by_dhash": "CRP-a4f79ffcd0a06f0c__cyclegan_demo_fakeB"
+      },
+      "run_outlier_indicators": [],
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "COLOUR_SHIFT"
+      ],
+      "near_uniform_output": false,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-3a128ea68329caf2__cyclegan_demo_fakeB": {
+      "indicators": {
+        "output_pixel_std": 17.162,
+        "source_pixel_std": 3.67,
+        "brightness_difference": 3.03,
+        "contrast_ratio": 4.6756,
+        "output_edge_density": 0.1147,
+        "source_edge_density": 0.0007,
+        "edge_density_difference": 0.114,
+        "output_high_frequency_share": 0.04534,
+        "source_high_frequency_share": 0.00896,
+        "high_frequency_ratio": 5.0587,
+        "output_grid_peak_ratio": 8.0643,
+        "source_grid_peak_ratio": 1.0908,
+        "structural_difference": 0.4145,
+        "mean_rgb_delta": [
+          -39.705,
+          22.26,
+          16.099
+        ],
+        "chroma_shift": 48.276,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 20,
+        "nearest_output_by_dhash": "CRP-ad901263ef1f5827__cyclegan_demo_fakeB"
+      },
+      "run_outlier_indicators": [
+        "contrast_ratio"
+      ],
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "COLOUR_SHIFT",
+        "RUN_OUTLIER"
+      ],
+      "near_uniform_output": false,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-ad901263ef1f5827__cyclegan_demo_fakeB": {
+      "indicators": {
+        "output_pixel_std": 18.367,
+        "source_pixel_std": 30.929,
+        "brightness_difference": -5.26,
+        "contrast_ratio": 0.5939,
+        "output_edge_density": 0.0698,
+        "source_edge_density": 0.0103,
+        "edge_density_difference": 0.0595,
+        "output_high_frequency_share": 0.03514,
+        "source_high_frequency_share": 0.00195,
+        "high_frequency_ratio": 17.9834,
+        "output_grid_peak_ratio": 8.3501,
+        "source_grid_peak_ratio": 1.1366,
+        "structural_difference": 0.2912,
+        "mean_rgb_delta": [
+          -23.221,
+          4.473,
+          -8.269
+        ],
+        "chroma_shift": 19.603,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 20,
+        "nearest_output_by_dhash": "CRP-3a128ea68329caf2__cyclegan_demo_fakeB"
+      },
+      "run_outlier_indicators": [],
+      "attention_flags": [
+        "LOW_VARIATION_OUTPUT",
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS"
+      ],
+      "near_uniform_output": false,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-8f1d5b04e76bba5b__cyclegan_demo_fakeB": {
+      "indicators": {
+        "output_pixel_std": 21.1,
+        "source_pixel_std": 23.238,
+        "brightness_difference": 5.01,
+        "contrast_ratio": 0.908,
+        "output_edge_density": 0.1663,
+        "source_edge_density": 0.1503,
+        "edge_density_difference": 0.016,
+        "output_high_frequency_share": 0.02374,
+        "source_high_frequency_share": 0.00456,
+        "high_frequency_ratio": 5.2006,
+        "output_grid_peak_ratio": 9.0003,
+        "source_grid_peak_ratio": 1.218,
+        "structural_difference": 0.2554,
+        "mean_rgb_delta": [
+          -6.187,
+          9.91,
+          9.145
+        ],
+        "chroma_shift": 12.843,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 9,
+        "nearest_output_by_dhash": "CRP-79aa146738d60d87__cyclegan_demo_fakeB"
+      },
+      "run_outlier_indicators": [],
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS"
+      ],
+      "near_uniform_output": false,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-a4f79ffcd0a06f0c__cyclegan_demo_fakeB": {
+      "indicators": {
+        "output_pixel_std": 18.66,
+        "source_pixel_std": 12.537,
+        "brightness_difference": -49.923,
+        "contrast_ratio": 1.4883,
+        "output_edge_density": 0.0521,
+        "source_edge_density": 0.0079,
+        "edge_density_difference": 0.0442,
+        "output_high_frequency_share": 0.03074,
+        "source_high_frequency_share": 0.00537,
+        "high_frequency_ratio": 5.7202,
+        "output_grid_peak_ratio": 5.1659,
+        "source_grid_peak_ratio": 1.2702,
+        "structural_difference": 0.321,
+        "mean_rgb_delta": [
+          -40.048,
+          -52.276,
+          -63.708
+        ],
+        "chroma_shift": 16.733,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 16,
+        "nearest_output_by_dhash": "CRP-cdcc15ae4953c66a__cyclegan_demo_fakeB"
+      },
+      "run_outlier_indicators": [],
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "BRIGHTNESS_SHIFT"
+      ],
+      "near_uniform_output": false,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-fe9a88d8a2be5b89__cyclegan_demo_fakeB": {
+      "indicators": {
+        "output_pixel_std": 19.506,
+        "source_pixel_std": 16.889,
+        "brightness_difference": 2.586,
+        "contrast_ratio": 1.1549,
+        "output_edge_density": 0.0993,
+        "source_edge_density": 0.1082,
+        "edge_density_difference": -0.0088,
+        "output_high_frequency_share": 0.03076,
+        "source_high_frequency_share": 0.0073,
+        "high_frequency_ratio": 4.2143,
+        "output_grid_peak_ratio": 9.5136,
+        "source_grid_peak_ratio": 1.0153,
+        "structural_difference": 0.2084,
+        "mean_rgb_delta": [
+          -24.315,
+          14.002,
+          14.359
+        ],
+        "chroma_shift": 31.433,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 17,
+        "nearest_output_by_dhash": "CRP-365fd66caedd7ee5__cyclegan_demo_fakeB"
+      },
+      "run_outlier_indicators": [],
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "COLOUR_SHIFT"
+      ],
+      "near_uniform_output": false,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-a78d71a52a4e28a5__cyclegan_demo_fakeB": {
+      "indicators": {
+        "output_pixel_std": 45.875,
+        "source_pixel_std": 50.26,
+        "brightness_difference": 32.495,
+        "contrast_ratio": 0.9127,
+        "output_edge_density": 0.3624,
+        "source_edge_density": 0.2561,
+        "edge_density_difference": 0.1062,
+        "output_high_frequency_share": 0.0092,
+        "source_high_frequency_share": 0.00243,
+        "high_frequency_ratio": 3.7924,
+        "output_grid_peak_ratio": 4.8033,
+        "source_grid_peak_ratio": 1.1768,
+        "structural_difference": 0.5362,
+        "mean_rgb_delta": [
+          32.399,
+          32.082,
+          34.868
+        ],
+        "chroma_shift": 2.157,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 18,
+        "nearest_output_by_dhash": "CRP-8b7a40eeefa9c671__cyclegan_demo_fakeB"
+      },
+      "run_outlier_indicators": [],
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS"
+      ],
+      "near_uniform_output": false,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-f37e4af0079c5011__cyclegan_demo_fakeB": {
+      "indicators": {
+        "output_pixel_std": 35.65,
+        "source_pixel_std": 29.256,
+        "brightness_difference": -26.002,
+        "contrast_ratio": 1.2185,
+        "output_edge_density": 0.1337,
+        "source_edge_density": 0.0816,
+        "edge_density_difference": 0.0521,
+        "output_high_frequency_share": 0.01101,
+        "source_high_frequency_share": 0.00342,
+        "high_frequency_ratio": 3.2222,
+        "output_grid_peak_ratio": 3.8679,
+        "source_grid_peak_ratio": 1.0104,
+        "structural_difference": 0.3396,
+        "mean_rgb_delta": [
+          -29.169,
+          -24.155,
+          -27.206
+        ],
+        "chroma_shift": 3.573,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 8,
+        "nearest_output_by_dhash": "CRP-79aa146738d60d87__cyclegan_demo_fakeB"
+      },
+      "run_outlier_indicators": [],
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS"
+      ],
+      "near_uniform_output": false,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-921be7a63734e41a__cyclegan_demo_fakeB": {
+      "indicators": {
+        "output_pixel_std": 36.543,
+        "source_pixel_std": 31.549,
+        "brightness_difference": -40.545,
+        "contrast_ratio": 1.1583,
+        "output_edge_density": 0.0307,
+        "source_edge_density": 0.0104,
+        "edge_density_difference": 0.0203,
+        "output_high_frequency_share": 0.00667,
+        "source_high_frequency_share": 0.00274,
+        "high_frequency_ratio": 2.4296,
+        "output_grid_peak_ratio": 4.8553,
+        "source_grid_peak_ratio": 1.1152,
+        "structural_difference": 0.2766,
+        "mean_rgb_delta": [
+          -46.845,
+          -36.279,
+          -45.988
+        ],
+        "chroma_shift": 8.299,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 11,
+        "nearest_output_by_dhash": "CRP-0e223efa7e0631dc__cyclegan_demo_fakeA"
+      },
+      "run_outlier_indicators": [],
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "BRIGHTNESS_SHIFT"
+      ],
+      "near_uniform_output": false,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-365fd66caedd7ee5__cyclegan_demo_fakeB": {
+      "indicators": {
+        "output_pixel_std": 47.141,
+        "source_pixel_std": 76.623,
+        "brightness_difference": -34.847,
+        "contrast_ratio": 0.6152,
+        "output_edge_density": 0.2298,
+        "source_edge_density": 0.1864,
+        "edge_density_difference": 0.0434,
+        "output_high_frequency_share": 0.00816,
+        "source_high_frequency_share": 0.00111,
+        "high_frequency_ratio": 7.3367,
+        "output_grid_peak_ratio": 6.4404,
+        "source_grid_peak_ratio": 1.2724,
+        "structural_difference": 0.4338,
+        "mean_rgb_delta": [
+          -29.202,
+          -36.389,
+          -41.713
+        ],
+        "chroma_shift": 8.879,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 16,
+        "nearest_output_by_dhash": "CRP-f37e4af0079c5011__cyclegan_demo_fakeB"
+      },
+      "run_outlier_indicators": [],
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS"
+      ],
+      "near_uniform_output": false,
+      "duplicate_output": false,
+      "prior_visual_observation": "possible checkerboard / stripe artifact and colour shift",
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-79aa146738d60d87__cyclegan_demo_fakeB": {
+      "indicators": {
+        "output_pixel_std": 42.908,
+        "source_pixel_std": 37.441,
+        "brightness_difference": -39.943,
+        "contrast_ratio": 1.146,
+        "output_edge_density": 0.1087,
+        "source_edge_density": 0.0148,
+        "edge_density_difference": 0.0939,
+        "output_high_frequency_share": 0.00556,
+        "source_high_frequency_share": 0.00119,
+        "high_frequency_ratio": 4.6834,
+        "output_grid_peak_ratio": 2.9477,
+        "source_grid_peak_ratio": 0.9954,
+        "structural_difference": 0.3479,
+        "mean_rgb_delta": [
+          -43.998,
+          -36.504,
+          -47.018
+        ],
+        "chroma_shift": 7.655,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 8,
+        "nearest_output_by_dhash": "CRP-f37e4af0079c5011__cyclegan_demo_fakeB"
+      },
+      "run_outlier_indicators": [],
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS"
+      ],
+      "near_uniform_output": false,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-8b7a40eeefa9c671__cyclegan_demo_fakeB": {
+      "indicators": {
+        "output_pixel_std": 39.347,
+        "source_pixel_std": 26.863,
+        "brightness_difference": -45.955,
+        "contrast_ratio": 1.4647,
+        "output_edge_density": 0.1042,
+        "source_edge_density": 0.0021,
+        "edge_density_difference": 0.1022,
+        "output_high_frequency_share": 0.00792,
+        "source_high_frequency_share": 0.00275,
+        "high_frequency_ratio": 2.879,
+        "output_grid_peak_ratio": 7.7974,
+        "source_grid_peak_ratio": 1.0546,
+        "structural_difference": 0.4735,
+        "mean_rgb_delta": [
+          -43.073,
+          -44.436,
+          -61.332
+        ],
+        "chroma_shift": 14.384,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 11,
+        "nearest_output_by_dhash": "CRP-0e223efa7e0631dc__cyclegan_demo_fakeA"
+      },
+      "run_outlier_indicators": [],
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "BRIGHTNESS_SHIFT"
+      ],
+      "near_uniform_output": false,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-b6d2769ee2a12f2f__cyclegan_demo_fakeB": {
+      "indicators": {
+        "output_pixel_std": 17.06,
+        "source_pixel_std": 5.39,
+        "brightness_difference": -33.614,
+        "contrast_ratio": 3.1651,
+        "output_edge_density": 0.1285,
+        "source_edge_density": 0.0,
+        "edge_density_difference": 0.1285,
+        "output_high_frequency_share": 0.04888,
+        "source_high_frequency_share": 0.0076,
+        "high_frequency_ratio": 6.4342,
+        "output_grid_peak_ratio": 4.1627,
+        "source_grid_peak_ratio": 1.2653,
+        "structural_difference": 0.4614,
+        "mean_rgb_delta": [
+          -13.487,
+          -38.541,
+          -61.032
+        ],
+        "chroma_shift": 33.636,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 17,
+        "nearest_output_by_dhash": "CRP-afc6d64529b6fa74__cyclegan_demo_fakeA"
+      },
+      "run_outlier_indicators": [],
+      "attention_flags": [
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "COLOUR_SHIFT"
+      ],
+      "near_uniform_output": false,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-0e223efa7e0631dc__cyclegan_demo_fakeA": {
+      "indicators": {
+        "output_pixel_std": 8.044,
+        "source_pixel_std": 37.836,
+        "brightness_difference": 16.96,
+        "contrast_ratio": 0.2126,
+        "output_edge_density": 0.0003,
+        "source_edge_density": 0.0526,
+        "edge_density_difference": -0.0523,
+        "output_high_frequency_share": 0.03831,
+        "source_high_frequency_share": 0.00404,
+        "high_frequency_ratio": 9.4837,
+        "output_grid_peak_ratio": 84.9356,
+        "source_grid_peak_ratio": 1.3482,
+        "structural_difference": 0.1865,
+        "mean_rgb_delta": [
+          16.129,
+          16.45,
+          21.767
+        ],
+        "chroma_shift": 4.478,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 4,
+        "nearest_output_by_dhash": "CRP-afc6d64529b6fa74__cyclegan_demo_fakeA"
+      },
+      "run_outlier_indicators": [
+        "output_grid_peak_ratio"
+      ],
+      "attention_flags": [
+        "NEAR_UNIFORM_OUTPUT",
+        "LOW_EDGE_CONTENT",
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "NEAR_DUPLICATE_OUTPUT",
+        "RUN_OUTLIER"
+      ],
+      "near_uniform_output": true,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-cdaba2ae9429a56e__cyclegan_demo_fakeA": {
+      "indicators": {
+        "output_pixel_std": 8.262,
+        "source_pixel_std": 16.776,
+        "brightness_difference": 1.262,
+        "contrast_ratio": 0.4925,
+        "output_edge_density": 0.0004,
+        "source_edge_density": 0.0113,
+        "edge_density_difference": -0.0109,
+        "output_high_frequency_share": 0.03879,
+        "source_high_frequency_share": 0.00759,
+        "high_frequency_ratio": 5.1123,
+        "output_grid_peak_ratio": 48.1741,
+        "source_grid_peak_ratio": 0.9958,
+        "structural_difference": 0.1006,
+        "mean_rgb_delta": [
+          1.65,
+          0.586,
+          3.727
+        ],
+        "chroma_shift": 2.259,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 12,
+        "nearest_output_by_dhash": "CRP-79aa146738d60d87__cyclegan_demo_fakeB"
+      },
+      "run_outlier_indicators": [
+        "output_grid_peak_ratio"
+      ],
+      "attention_flags": [
+        "NEAR_UNIFORM_OUTPUT",
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "RUN_OUTLIER"
+      ],
+      "near_uniform_output": true,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-fdacbb7087b1ee48__cyclegan_demo_fakeA": {
+      "indicators": {
+        "output_pixel_std": 9.128,
+        "source_pixel_std": 48.415,
+        "brightness_difference": 25.918,
+        "contrast_ratio": 0.1885,
+        "output_edge_density": 0.004,
+        "source_edge_density": 0.1005,
+        "edge_density_difference": -0.0965,
+        "output_high_frequency_share": 0.04006,
+        "source_high_frequency_share": 0.0026,
+        "high_frequency_ratio": 15.4015,
+        "output_grid_peak_ratio": 30.4635,
+        "source_grid_peak_ratio": 1.138,
+        "structural_difference": 0.2942,
+        "mean_rgb_delta": [
+          23.203,
+          25.632,
+          34.512
+        ],
+        "chroma_shift": 8.419,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 5,
+        "nearest_output_by_dhash": "CRP-0e223efa7e0631dc__cyclegan_demo_fakeA"
+      },
+      "run_outlier_indicators": [
+        "output_grid_peak_ratio"
+      ],
+      "attention_flags": [
+        "NEAR_UNIFORM_OUTPUT",
+        "LOW_EDGE_CONTENT",
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "RUN_OUTLIER"
+      ],
+      "near_uniform_output": true,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-afc6d64529b6fa74__cyclegan_demo_fakeA": {
+      "indicators": {
+        "output_pixel_std": 8.024,
+        "source_pixel_std": 47.712,
+        "brightness_difference": 23.689,
+        "contrast_ratio": 0.1682,
+        "output_edge_density": 0.0,
+        "source_edge_density": 0.0604,
+        "edge_density_difference": -0.0604,
+        "output_high_frequency_share": 0.03755,
+        "source_high_frequency_share": 0.00198,
+        "high_frequency_ratio": 18.9762,
+        "output_grid_peak_ratio": 82.208,
+        "source_grid_peak_ratio": 1.3698,
+        "structural_difference": 0.2115,
+        "mean_rgb_delta": [
+          22.702,
+          23.118,
+          29.216
+        ],
+        "chroma_shift": 5.158,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 4,
+        "nearest_output_by_dhash": "CRP-0e223efa7e0631dc__cyclegan_demo_fakeA"
+      },
+      "run_outlier_indicators": [
+        "output_grid_peak_ratio"
+      ],
+      "attention_flags": [
+        "NEAR_UNIFORM_OUTPUT",
+        "LOW_EDGE_CONTENT",
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "NEAR_DUPLICATE_OUTPUT",
+        "RUN_OUTLIER"
+      ],
+      "near_uniform_output": true,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-a42240972107f970__cyclegan_demo_fakeA": {
+      "indicators": {
+        "output_pixel_std": 4.874,
+        "source_pixel_std": 25.88,
+        "brightness_difference": 54.963,
+        "contrast_ratio": 0.1883,
+        "output_edge_density": 0.0122,
+        "source_edge_density": 0.3401,
+        "edge_density_difference": -0.3279,
+        "output_high_frequency_share": 0.11564,
+        "source_high_frequency_share": 0.00568,
+        "high_frequency_ratio": 20.3524,
+        "output_grid_peak_ratio": 8.4814,
+        "source_grid_peak_ratio": 1.1043,
+        "structural_difference": 0.5071,
+        "mean_rgb_delta": [
+          25.985,
+          64.156,
+          83.635
+        ],
+        "chroma_shift": 41.472,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 17,
+        "nearest_output_by_dhash": "CRP-8b7a40eeefa9c671__cyclegan_demo_fakeB"
+      },
+      "run_outlier_indicators": [
+        "edge_density_difference",
+        "high_frequency_ratio"
+      ],
+      "attention_flags": [
+        "NEAR_UNIFORM_OUTPUT",
+        "LOW_EDGE_CONTENT",
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "COLOUR_SHIFT",
+        "BRIGHTNESS_SHIFT",
+        "RUN_OUTLIER"
+      ],
+      "near_uniform_output": true,
+      "duplicate_output": false,
+      "prior_visual_observation": null,
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-44754f1cb0544e1e__cyclegan_demo_fakeA": {
+      "indicators": {
+        "output_pixel_std": 3.66,
+        "source_pixel_std": 8.496,
+        "brightness_difference": 46.777,
+        "contrast_ratio": 0.4309,
+        "output_edge_density": 0.0107,
+        "source_edge_density": 0.0208,
+        "edge_density_difference": -0.0101,
+        "output_high_frequency_share": 0.10899,
+        "source_high_frequency_share": 0.00691,
+        "high_frequency_ratio": 15.7793,
+        "output_grid_peak_ratio": 5.5235,
+        "source_grid_peak_ratio": 1.1252,
+        "structural_difference": 0.1191,
+        "mean_rgb_delta": [
+          -8.405,
+          69.027,
+          76.948
+        ],
+        "chroma_shift": 66.692,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 18,
+        "nearest_output_by_dhash": "CRP-cdaba2ae9429a56e__cyclegan_demo_fakeA"
+      },
+      "run_outlier_indicators": [
+        "chroma_shift"
+      ],
+      "attention_flags": [
+        "NEAR_UNIFORM_OUTPUT",
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "COLOUR_SHIFT",
+        "BRIGHTNESS_SHIFT",
+        "RUN_OUTLIER"
+      ],
+      "near_uniform_output": true,
+      "duplicate_output": false,
+      "prior_visual_observation": "possible collapse / content loss / checkerboard artifact",
+      "is_realism_score": false,
+      "decision": null
+    },
+    "CRP-ad4671560a30c687__cyclegan_demo_fakeA": {
+      "indicators": {
+        "output_pixel_std": 4.147,
+        "source_pixel_std": 18.294,
+        "brightness_difference": 29.035,
+        "contrast_ratio": 0.2267,
+        "output_edge_density": 0.0078,
+        "source_edge_density": 0.0613,
+        "edge_density_difference": -0.0535,
+        "output_high_frequency_share": 0.0773,
+        "source_high_frequency_share": 0.00376,
+        "high_frequency_ratio": 20.551,
+        "output_grid_peak_ratio": 5.2626,
+        "source_grid_peak_ratio": 1.1841,
+        "structural_difference": 0.1667,
+        "mean_rgb_delta": [
+          -20.489,
+          48.026,
+          61.135
+        ],
+        "chroma_shift": 61.991,
+        "output_shape": [
+          256,
+          256,
+          3
+        ],
+        "source_resized_for_comparison": "bicubic to 256x256",
+        "exact_duplicate_of": [],
+        "min_dhash_bits_to_other_output": 16,
+        "nearest_output_by_dhash": "CRP-0e223efa7e0631dc__cyclegan_demo_fakeA"
+      },
+      "run_outlier_indicators": [
+        "high_frequency_ratio"
+      ],
+      "attention_flags": [
+        "NEAR_UNIFORM_OUTPUT",
+        "LOW_EDGE_CONTENT",
+        "CHECKERBOARD_PATTERN",
+        "HIGH_FREQUENCY_EXCESS",
+        "COLOUR_SHIFT",
+        "RUN_OUTLIER"
+      ],
+      "near_uniform_output": true,
+      "duplicate_output": false,
+      "prior_visual_observation": "possible low-variation / collapse output",
+      "is_realism_score": false,
+      "decision": null
+    }
+  }
+}

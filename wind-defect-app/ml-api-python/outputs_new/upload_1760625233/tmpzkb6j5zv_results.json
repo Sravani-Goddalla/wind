@@ -1,0 +1,60 @@
+{
+    "image": "tmpzkb6j5zv.jpg",
+    "total_detections": 5,
+    "counts": {
+        "erosion": 3,
+        "corrosion": 2
+    },
+    "detections": [
+        {
+            "class": "erosion",
+            "confidence": 0.67,
+            "bbox": [
+                270,
+                32,
+                286,
+                72
+            ]
+        },
+        {
+            "class": "erosion",
+            "confidence": 0.39,
+            "bbox": [
+                253,
+                139,
+                267,
+                163
+            ]
+        },
+        {
+            "class": "erosion",
+            "confidence": 0.33,
+            "bbox": [
+                273,
+                0,
+                305,
+                18
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.31,
+            "bbox": [
+                207,
+                391,
+                223,
+                444
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.27,
+            "bbox": [
+                211,
+                366,
+                224,
+                439
+            ]
+        }
+    ]
+}

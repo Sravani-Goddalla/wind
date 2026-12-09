@@ -1,0 +1,1700 @@
+{
+  "status": "PROPOSED",
+  "purpose": "POC_DEMO_NOT_PRODUCTION",
+  "experiment_id": "20261126T054254Z",
+  "created_at": "2026-11-26T05:42:54+00:00",
+  "selection": {
+    "gap_s": 5.0,
+    "targets": {
+      "eval": 12,
+      "eval_min": 10,
+      "eval_reserve": 8,
+      "train": 28,
+      "train_min": 24,
+      "train_max": 30,
+      "train_reserve": 6
+    },
+    "train_min_spacing_s_used": 1.0,
+    "notes": [],
+    "eval_exclusions": {
+      "vlcsnap-2025-09-30-16h39m25s311.png": [],
+      "vlcsnap-2025-09-30-16h39m29s298.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h39m30s176.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h39m31s264.png": [],
+      "vlcsnap-2025-09-30-16h39m32s581.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h39m34s823.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h39m37s036.png": [],
+      "vlcsnap-2025-09-30-16h39m39s164.png": [],
+      "vlcsnap-2025-09-30-16h39m41s006.png": [],
+      "vlcsnap-2025-09-30-16h39m42s262.png": [],
+      "vlcsnap-2025-09-30-16h39m43s493.png": [],
+      "vlcsnap-2025-09-30-16h39m44s414.png": [],
+      "vlcsnap-2025-09-30-16h39m45s545.png": [],
+      "vlcsnap-2025-09-30-16h39m47s392.png": [],
+      "vlcsnap-2025-09-30-16h39m48s555.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h39m49s936.png": [],
+      "vlcsnap-2025-09-30-16h39m51s187.png": [
+        "WITHIN_GAP_OF_CYCLEGAN_EROSION_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h39m52s478.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h39m54s069.png": [
+        "WITHIN_GAP_OF_CYCLEGAN_EROSION_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h39m55s375.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h39m56s681.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h39m58s783.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h39m59s924.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m01s080.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m02s446.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m07s920.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m11s615.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m14s922.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m15s669.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m17s160.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m20s914.png": [
+        "WITHIN_GAP_OF_CYCLEGAN_EROSION_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m21s674.png": [
+        "WITHIN_GAP_OF_CYCLEGAN_EROSION_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m22s700.png": [],
+      "vlcsnap-2025-09-30-16h40m23s746.png": [],
+      "vlcsnap-2025-09-30-16h40m24s812.png": [],
+      "vlcsnap-2025-09-30-16h40m25s913.png": [],
+      "vlcsnap-2025-09-30-16h40m27s139.png": [],
+      "vlcsnap-2025-09-30-16h40m28s370.png": [],
+      "vlcsnap-2025-09-30-16h40m29s507.png": [
+        "WITHIN_GAP_OF_CYCLEGAN_EROSION_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m30s948.png": [
+        "WITHIN_GAP_OF_CYCLEGAN_EROSION_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m32s344.png": [
+        "WITHIN_GAP_OF_CYCLEGAN_EROSION_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m33s415.png": [
+        "WITHIN_GAP_OF_CYCLEGAN_EROSION_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m34s496.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m35s528.png": [
+        "WITHIN_GAP_OF_CYCLEGAN_EROSION_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m36s929.png": [
+        "WITHIN_GAP_OF_CYCLEGAN_EROSION_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m38s052.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m39s064.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m39s940.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m40s967.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m42s018.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m44s036.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m45s564.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m47s126.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m48s437.png": [
+        "WITHIN_GAP_OF_CYCLEGAN_EROSION_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m55s067.png": [
+        "WITHIN_GAP_OF_CYCLEGAN_EROSION_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h40m58s931.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m01s384.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m04s017.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m05s628.png": [
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m08s241.png": [
+        "WITHIN_GAP_OF_GAN_SOURCE_FRAME",
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m10s832.png": [
+        "GAN_SOURCE_FRAME",
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m12s533.png": [
+        "GAN_SOURCE_FRAME",
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m14s521.png": [
+        "WITHIN_GAP_OF_GAN_SOURCE_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m15s948.png": [
+        "WITHIN_GAP_OF_GAN_SOURCE_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m17s244.png": [
+        "WITHIN_GAP_OF_GAN_SOURCE_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m19s363.png": [],
+      "vlcsnap-2025-09-30-16h41m20s850.png": [],
+      "vlcsnap-2025-09-30-16h41m22s532.png": [
+        "WITHIN_GAP_OF_GAN_SOURCE_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m24s514.png": [
+        "WITHIN_GAP_OF_GAN_SOURCE_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m26s047.png": [
+        "GAN_SOURCE_FRAME",
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m27s683.png": [
+        "GAN_SOURCE_FRAME",
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m28s954.png": [
+        "WITHIN_GAP_OF_GAN_SOURCE_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m30s721.png": [
+        "WITHIN_GAP_OF_GAN_SOURCE_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m32s322.png": [
+        "WITHIN_GAP_OF_GAN_SOURCE_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m34s706.png": [
+        "GAN_SOURCE_FRAME",
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m35s933.png": [
+        "WITHIN_GAP_OF_GAN_SOURCE_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m37s124.png": [
+        "GAN_SOURCE_FRAME",
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m38s400.png": [
+        "GAN_SOURCE_FRAME",
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ],
+      "vlcsnap-2025-09-30-16h41m39s801.png": [
+        "GAN_SOURCE_FRAME",
+        "CYCLEGAN_TRAIN_OR_INFERENCE_CROP_FRAME"
+      ]
+    },
+    "eval_pool_size": 19,
+    "partitions": {
+      "eval": [
+        "vlcsnap-2025-09-30-16h39m25s311.png",
+        "vlcsnap-2025-09-30-16h39m31s264.png",
+        "vlcsnap-2025-09-30-16h39m37s036.png",
+        "vlcsnap-2025-09-30-16h39m41s006.png",
+        "vlcsnap-2025-09-30-16h39m43s493.png",
+        "vlcsnap-2025-09-30-16h39m45s545.png",
+        "vlcsnap-2025-09-30-16h39m49s936.png",
+        "vlcsnap-2025-09-30-16h40m22s700.png",
+        "vlcsnap-2025-09-30-16h40m24s812.png",
+        "vlcsnap-2025-09-30-16h40m27s139.png",
+        "vlcsnap-2025-09-30-16h40m28s370.png",
+        "vlcsnap-2025-09-30-16h41m20s850.png"
+      ],
+      "eval_reserve": [
+        "vlcsnap-2025-09-30-16h39m39s164.png",
+        "vlcsnap-2025-09-30-16h39m42s262.png",
+        "vlcsnap-2025-09-30-16h39m44s414.png",
+        "vlcsnap-2025-09-30-16h39m47s392.png",
+        "vlcsnap-2025-09-30-16h40m23s746.png",
+        "vlcsnap-2025-09-30-16h40m25s913.png",
+        "vlcsnap-2025-09-30-16h41m19s363.png"
+      ],
+      "train": [
+        "vlcsnap-2025-09-30-16h39m55s375.png",
+        "vlcsnap-2025-09-30-16h39m56s681.png",
+        "vlcsnap-2025-09-30-16h39m58s783.png",
+        "vlcsnap-2025-09-30-16h39m59s924.png",
+        "vlcsnap-2025-09-30-16h40m01s080.png",
+        "vlcsnap-2025-09-30-16h40m02s446.png",
+        "vlcsnap-2025-09-30-16h40m07s920.png",
+        "vlcsnap-2025-09-30-16h40m11s615.png",
+        "vlcsnap-2025-09-30-16h40m14s922.png",
+        "vlcsnap-2025-09-30-16h40m17s160.png",
+        "vlcsnap-2025-09-30-16h40m34s496.png",
+        "vlcsnap-2025-09-30-16h40m36s929.png",
+        "vlcsnap-2025-09-30-16h40m38s052.png",
+        "vlcsnap-2025-09-30-16h40m39s064.png",
+        "vlcsnap-2025-09-30-16h40m40s967.png",
+        "vlcsnap-2025-09-30-16h40m42s018.png",
+        "vlcsnap-2025-09-30-16h40m44s036.png",
+        "vlcsnap-2025-09-30-16h40m45s564.png",
+        "vlcsnap-2025-09-30-16h40m47s126.png",
+        "vlcsnap-2025-09-30-16h40m58s931.png",
+        "vlcsnap-2025-09-30-16h41m01s384.png",
+        "vlcsnap-2025-09-30-16h41m04s017.png",
+        "vlcsnap-2025-09-30-16h41m05s628.png",
+        "vlcsnap-2025-09-30-16h41m08s241.png"
+      ],
+      "train_reserve": [
+        "vlcsnap-2025-09-30-16h40m15s669.png",
+        "vlcsnap-2025-09-30-16h40m39s940.png"
+      ]
+    },
+    "groups": {
+      "vlcsnap-2025-09-30-16h39m25s311.png": "TG01",
+      "vlcsnap-2025-09-30-16h39m31s264.png": "TG02",
+      "vlcsnap-2025-09-30-16h39m37s036.png": "TG03",
+      "vlcsnap-2025-09-30-16h39m39s164.png": "TG03",
+      "vlcsnap-2025-09-30-16h39m41s006.png": "TG03",
+      "vlcsnap-2025-09-30-16h39m42s262.png": "TG03",
+      "vlcsnap-2025-09-30-16h39m43s493.png": "TG03",
+      "vlcsnap-2025-09-30-16h39m44s414.png": "TG03",
+      "vlcsnap-2025-09-30-16h39m45s545.png": "TG03",
+      "vlcsnap-2025-09-30-16h39m47s392.png": "TG03",
+      "vlcsnap-2025-09-30-16h39m49s936.png": "TG03",
+      "vlcsnap-2025-09-30-16h39m55s375.png": "TG04",
+      "vlcsnap-2025-09-30-16h39m56s681.png": "TG04",
+      "vlcsnap-2025-09-30-16h39m58s783.png": "TG04",
+      "vlcsnap-2025-09-30-16h39m59s924.png": "TG04",
+      "vlcsnap-2025-09-30-16h40m01s080.png": "TG04",
+      "vlcsnap-2025-09-30-16h40m02s446.png": "TG04",
+      "vlcsnap-2025-09-30-16h40m07s920.png": "TG05",
+      "vlcsnap-2025-09-30-16h40m11s615.png": "TG06",
+      "vlcsnap-2025-09-30-16h40m14s922.png": "TG07",
+      "vlcsnap-2025-09-30-16h40m15s669.png": "TG07",
+      "vlcsnap-2025-09-30-16h40m17s160.png": "TG07",
+      "vlcsnap-2025-09-30-16h40m22s700.png": "TG08",
+      "vlcsnap-2025-09-30-16h40m23s746.png": "TG08",
+      "vlcsnap-2025-09-30-16h40m24s812.png": "TG08",
+      "vlcsnap-2025-09-30-16h40m25s913.png": "TG08",
+      "vlcsnap-2025-09-30-16h40m27s139.png": "TG08",
+      "vlcsnap-2025-09-30-16h40m28s370.png": "TG08",
+      "vlcsnap-2025-09-30-16h40m34s496.png": "TG09",
+      "vlcsnap-2025-09-30-16h40m36s929.png": "TG09",
+      "vlcsnap-2025-09-30-16h40m38s052.png": "TG09",
+      "vlcsnap-2025-09-30-16h40m39s064.png": "TG09",
+      "vlcsnap-2025-09-30-16h40m39s940.png": "TG09",
+      "vlcsnap-2025-09-30-16h40m40s967.png": "TG09",
+      "vlcsnap-2025-09-30-16h40m42s018.png": "TG09",
+      "vlcsnap-2025-09-30-16h40m44s036.png": "TG09",
+      "vlcsnap-2025-09-30-16h40m45s564.png": "TG09",
+      "vlcsnap-2025-09-30-16h40m47s126.png": "TG09",
+      "vlcsnap-2025-09-30-16h40m58s931.png": "TG10",
+      "vlcsnap-2025-09-30-16h41m01s384.png": "TG10",
+      "vlcsnap-2025-09-30-16h41m04s017.png": "TG10",
+      "vlcsnap-2025-09-30-16h41m05s628.png": "TG10",
+      "vlcsnap-2025-09-30-16h41m08s241.png": "TG10",
+      "vlcsnap-2025-09-30-16h41m19s363.png": "TG11",
+      "vlcsnap-2025-09-30-16h41m20s850.png": "TG11"
+    },
+    "counts": {
+      "eval": 12,
+      "eval_reserve": 7,
+      "train": 24,
+      "train_reserve": 2
+    },
+    "shortfalls": []
+  },
+  "frame_table": [
+    {
+      "name": "vlcsnap-2025-09-30-16h39m25s311.png",
+      "t": 0.0,
+      "sha256": "637689066f4f5a7cb711971ca7e2a9bfbb91e50e95134265103ca21e09f1a2df",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m29s298.png",
+      "t": 3.987,
+      "sha256": "f1b107165a753f4258b6574eda5368ca508998458f936a7307c071b5fc7730c9",
+      "width": 3840,
+      "height": 2160,
+      "crops": 2,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "trainA_healthy_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m30s176.png",
+      "t": 4.865,
+      "sha256": "0eb32bb5b3d2ebd73ad6fad1abcfee992a82464b4229a75ce517bcb51f51fb9b",
+      "width": 3840,
+      "height": 2160,
+      "crops": 2,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "trainA_healthy_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m31s264.png",
+      "t": 5.953,
+      "sha256": "4545ff3b0043e7d519bd68c53c36d11dcd9d8a0835ef981788bc906d19ad6155",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m32s581.png",
+      "t": 7.27,
+      "sha256": "61f6ebe154e6a2e5f7d97925b15730a28b34f11fbe1f3833c16fd824eaecbc86",
+      "width": 3840,
+      "height": 2160,
+      "crops": 4,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "trainA_healthy_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m34s823.png",
+      "t": 9.512,
+      "sha256": "0fce9b82048b747daae7c186634ce949cb56468894ae791ccc4b9a0131d1362f",
+      "width": 3840,
+      "height": 2160,
+      "crops": 5,
+      "verdicts": {
+        "healthy_blade_verified": 2
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "trainA_healthy_candidate",
+        "trainA_healthy_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m37s036.png",
+      "t": 11.725,
+      "sha256": "75b46dd75942df967c0402c3d97a13c2b337a29c4d0fd67695ffd0f7f559ad14",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m39s164.png",
+      "t": 13.853,
+      "sha256": "c74b3b4aa683892212ff8a68ccf57fb8353c79d5a9e5e92140ee3274845bac58",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m41s006.png",
+      "t": 15.695,
+      "sha256": "721368643654ae87df455dd72fee97fff30ebceb7ead4ff4db3c2ed114b35754",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m42s262.png",
+      "t": 16.951,
+      "sha256": "483e31c0a62e4dc9dfbe5cb401af0d7ec9b8f6998baa7b77d7baf522529a1fe2",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m43s493.png",
+      "t": 18.182,
+      "sha256": "212f65366a6d6c75f749a92a51641574e494ea793794cd5aecddb154bc924a0b",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m44s414.png",
+      "t": 19.103,
+      "sha256": "a559a7022f31ce80d0f80cd94609b85d8181493db768cfdff123e808ac59ad5d",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m45s545.png",
+      "t": 20.234,
+      "sha256": "ab725d8af17522735171f603b2858270d5c4f1b6e27b2eca6347ed1484bc58a8",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m47s392.png",
+      "t": 22.081,
+      "sha256": "5b8cd2d01f54d35d76d6f11058b0719ab2b3092f7faf155904c0e50fc46910ea",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m48s555.png",
+      "t": 23.244,
+      "sha256": "5218b383d2b4e3b6611c9c1032b70058c83852a0248c034afc338b6d4bda4a57",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "trainA_healthy_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m49s936.png",
+      "t": 24.625,
+      "sha256": "f5247276e94330aff124030faa93d99110561905bd90713b7794ccac2ec61d73",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m51s187.png",
+      "t": 25.876,
+      "sha256": "a75ae0c936e8e2d639458c495de42106a5b692bfdaf8620ad105bab12de2af9f",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m52s478.png",
+      "t": 27.167,
+      "sha256": "eb19b18e97452dbc61494e19056dbfe22d1598abcc4dd147d8c19657e696e3f9",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "trainA_healthy_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m54s069.png",
+      "t": 28.758,
+      "sha256": "fbbd81bc5269449eecc4d5c0610678a2fb5a6ab02d0d4bd9ab089d7be572d69b",
+      "width": 3840,
+      "height": 2160,
+      "crops": 2,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m55s375.png",
+      "t": 30.064,
+      "sha256": "3b1566abd1764d70f81c5744aab435779267ead03d93d70781b8aa7af377bc2e",
+      "width": 3840,
+      "height": 2160,
+      "crops": 2,
+      "verdicts": {
+        "erosion_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "trainB_erosion_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m56s681.png",
+      "t": 31.37,
+      "sha256": "a622657cba724eaeb9cda3ae236be5751ce898a8a20fe3927cb5f1ad511f5e6c",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "trainA_healthy_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m58s783.png",
+      "t": 33.472,
+      "sha256": "7d4b4486e401052e3a27c1836b75b0fc032fe66ed656db06227d366f0ed0d24b",
+      "width": 3840,
+      "height": 2160,
+      "crops": 5,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "trainA_healthy_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h39m59s924.png",
+      "t": 34.613,
+      "sha256": "06dadd1b8ed6167de5ab0bac85316392638c6613a50e2a2c3cb0fb42100db7f2",
+      "width": 3840,
+      "height": 2160,
+      "crops": 5,
+      "verdicts": {
+        "healthy_blade_verified": 2
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "trainA_healthy_candidate",
+        "trainA_healthy_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m01s080.png",
+      "t": 35.769,
+      "sha256": "cda8321e286abb1f5c0f21a9d31a0fd79610d604fcbc92946534d8b59ea98fee",
+      "width": 3840,
+      "height": 2160,
+      "crops": 5,
+      "verdicts": {
+        "healthy_blade_verified": 1,
+        "erosion_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "trainA_healthy_candidate",
+        "trainB_erosion_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m02s446.png",
+      "t": 37.135,
+      "sha256": "5e7d99b333e9b111e397ff9a10116f751adbc32dffb0d57e9a0e6a6f52611275",
+      "width": 3840,
+      "height": 2160,
+      "crops": 5,
+      "verdicts": {
+        "erosion_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "trainB_erosion_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m07s920.png",
+      "t": 42.609,
+      "sha256": "a746e12ec14048c5ea219f30861b5b271c36853276662f31b643df08217a9caa",
+      "width": 3840,
+      "height": 2160,
+      "crops": 4,
+      "verdicts": {
+        "healthy_blade_verified": 2
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "trainA_healthy_candidate",
+        "trainA_healthy_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m11s615.png",
+      "t": 46.304,
+      "sha256": "0911735d6f1288da8554ce8a10acdf6ec820fb01d21c4110ddd64fc18538d398",
+      "width": 3840,
+      "height": 2160,
+      "crops": 4,
+      "verdicts": {
+        "healthy_blade_verified": 2
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "trainA_healthy_candidate",
+        "trainA_healthy_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m14s922.png",
+      "t": 49.611,
+      "sha256": "76e82a707a5fe52f107ac202935dc75f2c0f3dd81eacb8ede2bb7a05b86fd6fb",
+      "width": 3840,
+      "height": 2160,
+      "crops": 2,
+      "verdicts": {
+        "erosion_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "inference_B",
+        "inference_B"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m15s669.png",
+      "t": 50.358,
+      "sha256": "5183b95aec6dc73d8b34bd1aec369984ed0354c048c1802cd83fba82c3d30e70",
+      "width": 3840,
+      "height": 2160,
+      "crops": 2,
+      "verdicts": {
+        "erosion_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "inference_B"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m17s160.png",
+      "t": 51.849,
+      "sha256": "6924aedae6f111d628f2f9b5a65b383465135d4b92286738803925a7314eda92",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "inference_B"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m20s914.png",
+      "t": 55.603,
+      "sha256": "6d6b2be166eea0fed0751dd3de62d296efc01b924412586a1f74a5e6df21824c",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m21s674.png",
+      "t": 56.363,
+      "sha256": "80a6466927108401f5a37632d41fd435903aac483f41c0187fb47ba4080c8cda",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m22s700.png",
+      "t": 57.389,
+      "sha256": "89fe730381377c78c2dd2aa85e671894541eaa0ac0f0b8401dda8007941e91f8",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m23s746.png",
+      "t": 58.435,
+      "sha256": "ff086b062530a5c65c3357d5e4958f7eceab0f079d5eb34ff94c4a28960ef263",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m24s812.png",
+      "t": 59.501,
+      "sha256": "705e5d5a240cda83a69292168b8f81e0d0b61eef3a624b8d1fd21770218f81c5",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m25s913.png",
+      "t": 60.602,
+      "sha256": "0729d3c43f974c8f25fcfb617ef88fd90b30375005fb4ffe5769f392d94a3f79",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m27s139.png",
+      "t": 61.828,
+      "sha256": "b751dcfdc9d6e3e95aa2742ce3c72e16ea676eef863f0b9fa96fa4b485b09d02",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m28s370.png",
+      "t": 63.059,
+      "sha256": "dd5a681b2d135fcd0a42f806a5aac7f45bd9c2f9dbbecac8cb4e0b838518b660",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m29s507.png",
+      "t": 64.196,
+      "sha256": "dd00e3127f94486eaf822ec72c2ad7798889308c431844d8aa9080c421fac619",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m30s948.png",
+      "t": 65.637,
+      "sha256": "ced0a5e7a37994347ffa3649de64e335239d6bf1a14253ba3a9b6eab25c86acb",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m32s344.png",
+      "t": 67.033,
+      "sha256": "0cd988f04c728269c2f415810e403e8e28493b84e16c96386325fb4afa7dfeba",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m33s415.png",
+      "t": 68.104,
+      "sha256": "cb34a4941020b2d1abaff8e11cd34addc3e60ee065680de8c1e063ecfe432a31",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m34s496.png",
+      "t": 69.185,
+      "sha256": "7b9e6ee66743dadab9ca1d2dda7465afd9f141e1b8a84c142d5e304e34612ef1",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {
+        "erosion_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "trainB_erosion_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m35s528.png",
+      "t": 70.217,
+      "sha256": "3d3bac000083800fbf02d95676b5f5e001c5de8924e76e935cb7277f5630e8da",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m36s929.png",
+      "t": 71.618,
+      "sha256": "94630d4145a09536cec4e92630078bbfd58ac6c2e742aefaf6b1e785e1ec0051",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m38s052.png",
+      "t": 72.741,
+      "sha256": "ca7969861362dac962b7bff4dd9cc8fed9f509e7fe3de8048e0afea911dd96b5",
+      "width": 3840,
+      "height": 2160,
+      "crops": 4,
+      "verdicts": {
+        "erosion_blade_verified": 2
+      },
+      "blade_prior": true,
+      "pilot_erosion": 2,
+      "cg_roles": [
+        "trainB_erosion_candidate",
+        "trainB_erosion_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m39s064.png",
+      "t": 73.753,
+      "sha256": "7b8eca4339b135ea5cf9c576f765807bfebba7f03f7405ed7834137dd4c416c0",
+      "width": 3840,
+      "height": 2160,
+      "crops": 2,
+      "verdicts": {
+        "erosion_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "trainB_erosion_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m39s940.png",
+      "t": 74.629,
+      "sha256": "2ab3689f5683f701afb60b633f761b1f2cf1c38b5225c258ad20520ab4f028f8",
+      "width": 3840,
+      "height": 2160,
+      "crops": 3,
+      "verdicts": {
+        "erosion_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "trainB_erosion_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m40s967.png",
+      "t": 75.656,
+      "sha256": "74a687ba61e83a5a1360fb0bf6e2c106709cac612d045f8039a7377a97d3c0c1",
+      "width": 3840,
+      "height": 2160,
+      "crops": 2,
+      "verdicts": {
+        "erosion_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "trainB_erosion_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m42s018.png",
+      "t": 76.707,
+      "sha256": "9c6d00e130dbab696011b8312b22ac335bfc6dc82e51084dcf81a47a66e5470a",
+      "width": 3840,
+      "height": 2160,
+      "crops": 3,
+      "verdicts": {
+        "erosion_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "trainB_erosion_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m44s036.png",
+      "t": 78.725,
+      "sha256": "b673ed348ea79c81bf902413e0d845709de7bc7a1ae52fb4d714dc49ab7d8774",
+      "width": 3840,
+      "height": 2160,
+      "crops": 4,
+      "verdicts": {
+        "erosion_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "trainB_erosion_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m45s564.png",
+      "t": 80.253,
+      "sha256": "0e3c95ed5711324530e4c9977290db3c5829381a2382b95ac7e8b02dc875f89f",
+      "width": 3840,
+      "height": 2160,
+      "crops": 4,
+      "verdicts": {
+        "erosion_blade_verified": 2
+      },
+      "blade_prior": true,
+      "pilot_erosion": 2,
+      "cg_roles": [
+        "trainB_erosion_candidate",
+        "trainB_erosion_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m47s126.png",
+      "t": 81.815,
+      "sha256": "b0b504150470da3703e9faadfa5b99a743f80df3369818ccf07ce0d90375f7a0",
+      "width": 3840,
+      "height": 2160,
+      "crops": 4,
+      "verdicts": {
+        "erosion_blade_verified": 2
+      },
+      "blade_prior": true,
+      "pilot_erosion": 2,
+      "cg_roles": [
+        "trainB_erosion_candidate",
+        "trainB_erosion_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m48s437.png",
+      "t": 83.126,
+      "sha256": "6776efc060e657052fb5bb0167879f0baf4b144ba7fdf2f55620de4774f54544",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m55s067.png",
+      "t": 89.756,
+      "sha256": "7405cba9c9cf63efe3c100a807e74e70c8844175cae4dead14ba3cefab63b467",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h40m58s931.png",
+      "t": 93.62,
+      "sha256": "0f82af9220b3903c5f731145100f7700bbc3c53265696659e26f4c08cd9e50f5",
+      "width": 3840,
+      "height": 2160,
+      "crops": 2,
+      "verdicts": {
+        "erosion_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "inference_B",
+        "inference_B"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m01s384.png",
+      "t": 96.073,
+      "sha256": "5e11d917f8c80ee6f36c0363ab21aba9f49300b9a73b2dfe7cb5229a40a98faf",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {
+        "erosion_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "inference_B"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m04s017.png",
+      "t": 98.706,
+      "sha256": "6f3e9d064aad4aa31a4c0559d2c29af91385fe794c1e290537384a2d2759cca8",
+      "width": 3840,
+      "height": 2160,
+      "crops": 2,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "trainA_healthy_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m05s628.png",
+      "t": 100.317,
+      "sha256": "238d2f7f34b997d015689c9f3fb14d80bd0356ec08f06537e3c0f74000f286b1",
+      "width": 3840,
+      "height": 2160,
+      "crops": 3,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "trainA_healthy_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m08s241.png",
+      "t": 102.93,
+      "sha256": "a8f470ea2fe35cd8ad5083ebd35ab345af80b3698ec1defb42aa18874537d7cd",
+      "width": 3840,
+      "height": 2160,
+      "crops": 4,
+      "verdicts": {
+        "erosion_blade_verified": 1,
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 1,
+      "cg_roles": [
+        "trainA_healthy_candidate",
+        "trainB_erosion_candidate"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": true,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m10s832.png",
+      "t": 105.521,
+      "sha256": "448713f336a19173b4890673c8cfe3388748ecc626e560c187eb4e101d064ced",
+      "width": 3840,
+      "height": 2160,
+      "crops": 4,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "inference_A",
+        "inference_A",
+        "inference_A",
+        "inference_A"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": true
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m12s533.png",
+      "t": 107.222,
+      "sha256": "8fea456c0aa5199ca1e2c3dc10308c955846c14d1c21a6690fa772c4dac5c8cc",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "inference_A"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": true
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m14s521.png",
+      "t": 109.21,
+      "sha256": "adde9eff34c46ee008433610f18b584999c5374a32c83724c3543bf5d6ee684f",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m15s948.png",
+      "t": 110.637,
+      "sha256": "d2375b9f4e4015f9fa06f22457254de3c053ae8c8c84eebdcbd8c44701e35e3d",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m17s244.png",
+      "t": 111.933,
+      "sha256": "9e15efd8e12da5b24151dc1ce44d1fd25cc6bbe5f0d165c173475cd63f64b328",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m19s363.png",
+      "t": 114.052,
+      "sha256": "9375b7b7adff802ec0e4e02464fc33751f6a02fe9a8240289b2e077f9bd348a3",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m20s850.png",
+      "t": 115.539,
+      "sha256": "8adb0873594e0d0deee910c04da9865332ba7ef4245915d8308f4df3a8aeadfa",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m22s532.png",
+      "t": 117.221,
+      "sha256": "60996d52779afffea6373a06fd2948ac9c4226701896fc88e8470c392fba11d9",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m24s514.png",
+      "t": 119.203,
+      "sha256": "7a297ebf195b64500ef07307dd03e8d278215d96626cf32d0b26178dfe156604",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m26s047.png",
+      "t": 120.736,
+      "sha256": "07999bd68f52316dddeb3e7555267171f200a0423a7c4fa7871961a1c816c73b",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "inference_A"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": true
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m27s683.png",
+      "t": 122.372,
+      "sha256": "feea9004c4a30f52359d5af692b8d8aad8a9af7cf369e148e91c755cc8043445",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "inference_A"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": true
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m28s954.png",
+      "t": 123.643,
+      "sha256": "0b1a3514f372f139b6bc89877833d4ec2a19582387795eddd2c09d6c804dce37",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m30s721.png",
+      "t": 125.41,
+      "sha256": "87fbf3ed674ede8770873f7245619370abd53a52cd9a92f4ffbdc8cdb11997c9",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m32s322.png",
+      "t": 127.011,
+      "sha256": "ff16760bc639400a8bf0ebc8b4754a7a69e777fcdcf8491a4ad65845965daa71",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m34s706.png",
+      "t": 129.395,
+      "sha256": "2c42657729994534a5867d1ac89eaa5c5d304b39ef90fea2a9288fa6d840fef9",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "inference_A"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": true
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m35s933.png",
+      "t": 130.622,
+      "sha256": "ccd0055a78b8dea9cf8b5311db5cdbd4e71c204917d70dc4565ccbaeeb00321c",
+      "width": 3840,
+      "height": 2160,
+      "crops": 0,
+      "verdicts": {},
+      "blade_prior": false,
+      "pilot_erosion": 0,
+      "cg_roles": [],
+      "cg_exposed": false,
+      "cg_erosion_exposed": false,
+      "gan_source": false
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m37s124.png",
+      "t": 131.813,
+      "sha256": "d633a2b350302c57a0baef18aacb39963ac085ae1655f3f087b459f463ef6fcb",
+      "width": 3840,
+      "height": 2160,
+      "crops": 2,
+      "verdicts": {},
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "inference_A",
+        "inference_A"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": true
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m38s400.png",
+      "t": 133.089,
+      "sha256": "6f2a736d383abf86a1190128fdf947c1382173939eba4ec7fd34100e148efac2",
+      "width": 3840,
+      "height": 2160,
+      "crops": 2,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "inference_A",
+        "inference_A"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": true
+    },
+    {
+      "name": "vlcsnap-2025-09-30-16h41m39s801.png",
+      "t": 134.49,
+      "sha256": "586f75a50cf9078748dc2efbeb45d585d972a58bf158ed200e731753a4614ca2",
+      "width": 3840,
+      "height": 2160,
+      "crops": 1,
+      "verdicts": {
+        "healthy_blade_verified": 1
+      },
+      "blade_prior": true,
+      "pilot_erosion": 0,
+      "cg_roles": [
+        "inference_A"
+      ],
+      "cg_exposed": true,
+      "cg_erosion_exposed": false,
+      "gan_source": true
+    }
+  ],
+  "method": [
+    "deterministic, no random choice",
+    "evaluation chosen first: not a GAN source frame, >= 5 s from every GAN source frame, not a frame that supplied any CycleGAN training/inference crop, >= 5 s from every CycleGAN erosion-crop frame",
+    "evaluation order: frames with a blade candidate first (visibility prior only), then farthest-point spreading",
+    "training: blade-candidate frames >= 5 s from every evaluation and reserve-evaluation frame, never a GAN source frame; frames a human pair marked erosion under the unapproved pilot guideline come first; spacing >= 1.0 s between chosen frames",
+    "no model suggestion and none of the 79 model-generated YOLO files is read"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "type": "adjudication_case",
+  "case_id": "ADJ-52a0e0b31f0b4848",
+  "status": "OPEN",
+  "created_at": "2026-11-14T10:40:22+00:00",
+  "operator": "Sravani Goddalla",
+  "set_id": "cset_6ec0b49164e3",
+  "crop_id": "CRP-52a0e0b31f0b4848",
+  "visual_group_id": "G637689066f4f",
+  "frame_name": "vlcsnap-2025-09-30-16h39m25s311.png",
+  "crop_xyxy": [
+    2144,
+    233,
+    2656,
+    745
+  ],
+  "crop_sha256": "7f898e5122a9a97ff647a77698c4fe12d013808c1dd90c55ed73f67440fdd685",
+  "source_sha256": "637689066f4f5a7cb711971ca7e2a9bfbb91e50e95134265103ca21e09f1a2df",
+  "disagreement": [
+    {
+      "reviewer": "Sravani Goddalla",
+      "verdict": "healthy_blade_verified",
+      "event_seq": 2,
+      "event_hash": "884407399f689daca78d5d411a6bd330b4a288f1899e7fe5e3e4288edfab6636",
+      "guideline_version": "BLADE_EROSION_REVIEW_V1",
+      "guideline_status_when_recorded": "PROJECT_REVIEW_REQUIRED",
+      "review_round": 1
+    },
+    {
+      "reviewer": "Ram",
+      "verdict": "erosion_blade_verified",
+      "event_seq": 40,
+      "event_hash": "53a1355ba06c5b2950d2f59a24ef98192a2d7135fca76f04fe77632235e1404a",
+      "guideline_version": "BLADE_EROSION_REVIEW_V1",
+      "guideline_status_when_recorded": "PROJECT_REVIEW_REQUIRED",
+      "review_round": 2
+    }
+  ],
+  "adjudication_package_id": "pkg_cset_6ec0b49164e3_adj_52a0e0b3",
+  "adjudicator": null,
+  "adjudicator_requirements": [
+    "named domain expert",
+    "a different person from Sravani Goddalla and Ram",
+    "reviews blind (the package does not show the two verdicts)",
+    "gives a written rationale (>= 10 characters)",
+    "uses the APPROVED guideline version, otherwise the verdict is pilot evidence only"
+  ],
+  "coordinator_only": "This file shows both reviewers' verdicts. Do NOT give it to the adjudicator; give only the package folder.",
+  "resolved": false,
+  "outcome": null,
+  "case_sha256": "5bed2932cfe361947f7695b7fa703d066f2a3c1428fa17bfba952f0203cbfcd8"
+}

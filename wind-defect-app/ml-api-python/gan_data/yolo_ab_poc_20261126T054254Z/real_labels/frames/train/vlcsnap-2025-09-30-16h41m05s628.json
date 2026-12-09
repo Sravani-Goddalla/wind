@@ -1,0 +1,64 @@
+{
+  "frame": "vlcsnap-2025-09-30-16h41m05s628.png",
+  "partition": "train",
+  "status": "HAS_LABELS",
+  "boxes_px": [
+    {
+      "class": "erosion",
+      "x1": 1075.41,
+      "y1": 455.9,
+      "x2": 1120.09,
+      "y2": 1027.06
+    },
+    {
+      "class": "erosion",
+      "x1": 1050.27,
+      "y1": 1035.42,
+      "x2": 1097.75,
+      "y2": 1503.49
+    },
+    {
+      "class": "erosion",
+      "x1": 1011.17,
+      "y1": 1503.49,
+      "x2": 1069.82,
+      "y2": 1843.4
+    },
+    {
+      "class": "erosion",
+      "x1": 1198.29,
+      "y1": 1674.37,
+      "x2": 1483.17,
+      "y2": 2056.08
+    },
+    {
+      "class": "erosion",
+      "x1": 1011.17,
+      "y1": 1863.83,
+      "x2": 1083.79,
+      "y2": 2058.86
+    },
+    {
+      "class": "erosion",
+      "x1": 1061.44,
+      "y1": 2064.43,
+      "x2": 1242.98,
+      "y2": 2156.38
+    }
+  ],
+  "frame_sha256": "238d2f7f34b997d015689c9f3fb14d80bd0356ec08f06537e3c0f74000f286b1",
+  "label_sha256": "5871157eb7d7c0b0aa33b081e5822ee91019c321edddbdf7a4fbacdbc617f24a",
+  "label_status": "POC_HUMAN_LABEL",
+  "markers": [
+    "POC_HUMAN_LABEL",
+    "POC_DEMO_NOT_PRODUCTION"
+  ],
+  "reviewer": "sravani",
+  "label_validation": {
+    "validator": "gan.synthetic_labels.validate_yolo_text",
+    "status": "PASSED"
+  },
+  "authoritative": false,
+  "production_use_allowed": false,
+  "empty_label_means": "a human confirmed no defect (NOT verified-clean ground truth)"
+}

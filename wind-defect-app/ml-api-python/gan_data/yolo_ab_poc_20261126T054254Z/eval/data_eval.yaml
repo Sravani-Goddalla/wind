@@ -1,0 +1,12 @@
+{
+ "train": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\yolo_ab_poc_20261126T054254Z\\eval\\eval.txt",
+ "val": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\yolo_ab_poc_20261126T054254Z\\eval\\eval.txt",
+ "nc": 5,
+ "names": [
+  "crack",
+  "damage",
+  "erosion",
+  "corrosion",
+  "shoe mark"
+ ]
+}

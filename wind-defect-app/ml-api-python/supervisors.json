@@ -1,0 +1,104 @@
+[
+    {
+        "session_id": "upload_1761204140",
+        "supervisor": "Johny",
+        "comment": "Please look into it.",
+        "timestamp": "2025-10-23 19:26:27"
+    },
+    {
+        "session_id": "upload_1761205144",
+        "supervisor": "sudipta.saha",
+        "comment": "Can we ignore this one?",
+        "timestamp": "2025-10-23 19:33:50"
+    },
+    {
+        "session_id": "upload_1761296866",
+        "supervisor": "johny",
+        "comment": "review this issue",
+        "timestamp": "2025-10-24 14:39:13"
+    },
+    {
+        "session_id": "upload_1761297436",
+        "supervisor": "xyz",
+        "comment": "review",
+        "timestamp": "2025-10-24 14:48:52"
+    },
+    {
+        "session_id": "upload_1761635897",
+        "supervisor": "sudipta.saha",
+        "comment": "Can we ignore this image?",
+        "timestamp": "2025-10-28 14:41:27"
+    },
+    {
+        "session_id": "upload_1761737972",
+        "supervisor": "johny",
+        "comment": "plz look into the image",
+        "timestamp": "2025-10-29 17:11:31"
+    },
+    {
+        "session_id": "upload_1761799232",
+        "supervisor": "johny",
+        "comment": "Plz review this",
+        "timestamp": "2025-10-30 10:14:05"
+    },
+    {
+        "session_id": "upload_1761806080",
+        "supervisor": "sudipta.saha",
+        "comment": "ignore",
+        "timestamp": "2025-10-30 16:14:54"
+    },
+    {
+        "session_id": "upload_1761806080",
+        "supervisor": "johny",
+        "comment": "ignore",
+        "timestamp": "2025-10-30 16:23:35"
+    },
+    {
+        "session_id": "upload_1762176216",
+        "supervisor": "sudipta.saha",
+        "comment": "Please check this issue.",
+        "timestamp": "2025-11-03 18:54:52"
+    },
+    {
+        "session_id": "upload_1762238399",
+        "supervisor": "sudipta.saha",
+        "comment": "please look into it",
+        "timestamp": "2025-11-04 12:23:15"
+    },
+    {
+        "session_id": "upload_1762238399",
+        "supervisor": "sudipta.saha",
+        "comment": "please look into it",
+        "timestamp": "2025-11-04 12:23:15"
+    },
+    {
+        "session_id": "upload_1762323197",
+        "supervisor": "sudipta",
+        "comment": "Please look into this issue",
+        "timestamp": "2025-11-05 11:56:27"
+    },
+    {
+        "session_id": "upload_1762323197",
+        "supervisor": "johny",
+        "comment": "plz look into it",
+        "timestamp": "2025-11-05 11:57:37"
+    },
+    {
+        "session_id": "upload_1762323197",
+        "supervisor": "anitra",
+        "comment": "Look into it",
+        "timestamp": "2025-11-05 12:14:30"
+    },
+    {
+        "session_id": "upload_1762323197",
+        "supervisor": "xyz",
+        "comment": "look",
+        "timestamp": "2025-11-05 16:35:40"
+    },
+    {
+        "session_id": "upload_1762326346_vlcsnap-2025-09-30-16h40m55s067.png",
+        "supervisor": "sudipta.saha",
+        "comment": "Please look into it",
+        "timestamp": "2025-11-13 12:39:09"
+    }
+]

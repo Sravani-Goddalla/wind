@@ -1,0 +1,30 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><title>Crop review pkg_cset_6ec0b49164e3_adj_52a0e0b3</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'"><style>body{font-family:system-ui,Arial,sans-serif;margin:0;background:#f4f5f7;color:#1c2330}
+header{position:sticky;top:0;background:#1c2330;color:#fff;padding:10px 16px;z-index:5}
+header label{margin-right:14px;font-size:14px}header input{padding:3px 6px}
+.card{background:#fff;margin:12px 16px;padding:12px;border-radius:8px;border:1px solid #dde1e8}
+.imgs{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-start}.imgs img{border:1px solid #ccc;max-width:100%}
+fieldset{border:1px solid #ccd;margin:8px 0}legend{font-weight:600}fieldset label{display:block;margin:3px 0}
+textarea{width:100%;max-width:640px;height:3.2em}.meta{font-size:12px;color:#556}.err{color:#a00;font-weight:600}
+button{padding:6px 14px;font-size:14px}</style></head><body><header><b>Blade crop review</b> &nbsp; 1 crops &nbsp;<span id='count' aria-live='polite'></span><br><label>Reviewer name <input id='reviewer' autocomplete='off'></label><label>Guideline version <input id='guideline' autocomplete='off'></label><button id='dl' type='button'>Download decisions (JSON)</button> <span id='msg' class='err' role='alert'></span></header><section class="card" id="c_CRP-52a0e0b31f0b4848"><h3>1. CRP-52a0e0b31f0b4848</h3>
+<div class="imgs"><figure><a href="crops/CRP-52a0e0b31f0b4848.png" target="_blank"><img src="crops/CRP-52a0e0b31f0b4848.png" width="512" height="512" alt="512 by 512 native-resolution blade crop 1"></a>
+<figcaption>native 512x512 px (click for full size)</figcaption></figure><figure><img src='context/CRP-52a0e0b31f0b4848.jpg' width='480' alt='whole frame with the crop location outlined'><figcaption>context (yellow = this crop)</figcaption></figure></div>
+
+<fieldset><legend>Your verdict (nothing is pre-selected)</legend><label><input type='radio' name='v_CRP-52a0e0b31f0b4848' value='healthy_blade_verified'> healthy_blade_verified</label><label><input type='radio' name='v_CRP-52a0e0b31f0b4848' value='erosion_blade_verified'> erosion_blade_verified</label><label><input type='radio' name='v_CRP-52a0e0b31f0b4848' value='other_defect'> other_defect</label><label><input type='radio' name='v_CRP-52a0e0b31f0b4848' value='uncertain_unusable'> uncertain_unusable</label><label><input type='radio' name='v_CRP-52a0e0b31f0b4848' value='not_blade'> not_blade</label></fieldset>
+<label for="n_CRP-52a0e0b31f0b4848">Notes (required for other_defect and uncertain_unusable)</label><br><textarea id="n_CRP-52a0e0b31f0b4848"></textarea></section><script>const ITEMS=["CRP-52a0e0b31f0b4848"],PKG="pkg_cset_6ec0b49164e3_adj_52a0e0b3",NOTES=["healthy_blade_verified", "erosion_blade_verified", "other_defect", "uncertain_unusable", "not_blade"],MINNOTE=10,KEY='crop_review_'+PKG;
+const $=id=>document.getElementById(id);
+function state(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return {}}}
+function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
+function collect(){const s=state(),out=[];for(const id of ITEMS){const r=document.querySelector('input[name="v_'+id+'"]:checked');
+ if(r){out.push({crop_id:id,verdict:r.value,notes:($('n_'+id).value||'').trim(),decided_at:(s[id]||{}).t||new Date().toISOString()})}}return out}
+function update(){const d=collect();$('count').textContent=d.length+' of '+ITEMS.length+' decided'}
+for(const id of ITEMS){for(const r of document.querySelectorAll('input[name="v_'+id+'"]')){r.addEventListener('change',()=>{const s=state();s[id]={t:new Date().toISOString(),v:r.value};save(s);update()})}
+ $('n_'+id).addEventListener('input',update)}
+$('dl').addEventListener('click',()=>{const msg=$('msg');msg.textContent='';
+ const reviewer=$('reviewer').value.trim(),gv=$('guideline').value.trim(),d=collect();
+ if(!reviewer){msg.textContent='Enter your name.';return}
+ if(!gv){msg.textContent='Enter the guideline version.';return}
+ if(!d.length){msg.textContent='Nothing decided yet.';return}
+ for(const x of d){if(NOTES.includes(x.verdict)&&x.notes.length<MINNOTE){msg.textContent='A note is required for '+x.crop_id+' ('+x.verdict+').';return}}
+ const blob=new Blob([JSON.stringify({package_id:PKG,reviewer:reviewer,guideline_version:gv,exported_at:new Date().toISOString(),decisions:d},null,2)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='crop_decisions_'+reviewer.replace(/[^A-Za-z0-9_-]+/g,'_')+'.json';a.click()});
+update();</script></body></html>

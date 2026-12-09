@@ -1,0 +1,150 @@
+{
+  "A": {
+    "overall": {
+      "tp": 8,
+      "fp": 8,
+      "fn": 98,
+      "n_gt": 106,
+      "precision": 0.5,
+      "recall": 0.07547169811320754,
+      "f1": 0.13114754098360656,
+      "mean_confidence": 0.3332183565944433,
+      "detections": 16,
+      "map50": 0.16690317047089062,
+      "map50_95": 0.06573274490254748,
+      "fppi_per_tile": 0.08333333333333333,
+      "fppi_per_frame": 0.6666666666666666,
+      "false_positives_by_class": {
+        "crack": 0,
+        "damage": 0,
+        "erosion": 8,
+        "corrosion": 0,
+        "shoe mark": 0
+      },
+      "map_classes": [
+        "erosion"
+      ]
+    },
+    "erosion": {
+      "tp": 8,
+      "fp": 8,
+      "fn": 98,
+      "n_gt": 106,
+      "precision": 0.5,
+      "recall": 0.07547169811320754,
+      "f1": 0.13114754098360656,
+      "mean_confidence": 0.3332183565944433,
+      "detections": 16,
+      "ap50": 0.16690317047089062,
+      "ap50_95": 0.06573274490254748
+    },
+    "settings": {
+      "conf_operating_point": 0.25,
+      "conf_for_map": 0.001,
+      "nms_iou": 0.7,
+      "match_iou": 0.5,
+      "ap": "101-point interpolated, greedy class-aware matching",
+      "tiles": 96,
+      "frames": 12,
+      "gt_box_parts": 106
+    },
+    "checkpoint_sha256": "3313e54b2328901f9d149e6d1cb847315fc56ae18da9307b0ea04e3eeff69c14"
+  },
+  "B": {
+    "overall": {
+      "tp": 7,
+      "fp": 9,
+      "fn": 99,
+      "n_gt": 106,
+      "precision": 0.4375,
+      "recall": 0.0660377358490566,
+      "f1": 0.11475409836065574,
+      "mean_confidence": 0.34539613872766495,
+      "detections": 16,
+      "map50": 0.14009242544970743,
+      "map50_95": 0.04416763092702457,
+      "fppi_per_tile": 0.09375,
+      "fppi_per_frame": 0.75,
+      "false_positives_by_class": {
+        "crack": 0,
+        "damage": 0,
+        "erosion": 9,
+        "corrosion": 0,
+        "shoe mark": 0
+      },
+      "map_classes": [
+        "erosion"
+      ]
+    },
+    "erosion": {
+      "tp": 7,
+      "fp": 9,
+      "fn": 99,
+      "n_gt": 106,
+      "precision": 0.4375,
+      "recall": 0.0660377358490566,
+      "f1": 0.11475409836065574,
+      "mean_confidence": 0.34539613872766495,
+      "detections": 16,
+      "ap50": 0.14009242544970743,
+      "ap50_95": 0.04416763092702457
+    },
+    "settings": {
+      "conf_operating_point": 0.25,
+      "conf_for_map": 0.001,
+      "nms_iou": 0.7,
+      "match_iou": 0.5,
+      "ap": "101-point interpolated, greedy class-aware matching",
+      "tiles": 96,
+      "frames": 12,
+      "gt_box_parts": 106
+    },
+    "checkpoint_sha256": "9ea7f7f4f235f063019c5372610f575e5012801e35240e204a503b0191a226fc"
+  },
+  "verdict": {
+    "result": "NO_CLEAR_GAN_BENEFIT",
+    "conditions": {
+      "precision_up": false,
+      "erosion_f1_up": false,
+      "erosion_ap50_up": false,
+      "map50_up": false,
+      "map50_95_up": false,
+      "recall_stable_or_up": true,
+      "false_positives_not_materially_worse": false
+    },
+    "fp_change": 1,
+    "fp_relative_change": 0.125,
+    "fp_materially_worse": true,
+    "rule": [
+      "POC_DEMO_DECISION_RULE",
+      "NOT_PRODUCTION_THRESHOLD"
+    ],
+    "mean_confidence_used": false
+  },
+  "decision_rule": {
+    "label": [
+      "POC_DEMO_DECISION_RULE",
+      "NOT_PRODUCTION_THRESHOLD"
+    ],
+    "GAN_BENEFIT_INDICATED_if_all": [
+      "overall precision B > A",
+      "erosion F1 B > A",
+      "erosion AP50 B > A",
+      "mAP50 B > A",
+      "mAP50-95 B > A",
+      "recall B >= recall A - 1/N_gt (stable = at most one fewer TP)",
+      "false positives NOT materially worse"
+    ],
+    "false_positives_materially_worse_if_any": [
+      "relative increase > 10% (an increase from 0 counts as > 10%)",
+      "more than 2 additional false positives"
+    ],
+    "mean_confidence": "reported, never used for the verdict",
+    "otherwise": "NO_CLEAR_GAN_BENEFIT"
+  },
+  "markers": [
+    "POC_DEMO_METRICS_NOT_PRODUCTION",
+    "POC_DEMO_NOT_PRODUCTION"
+  ],
+  "evaluation_dataset_sha256": "89968599746fbf3facc1dc27b4b492adf51ea51a899dd0af9e35f81118208839"
+}

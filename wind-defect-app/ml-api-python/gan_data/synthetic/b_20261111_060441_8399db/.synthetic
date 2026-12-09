@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "batch_id": "b_20261111_060441_8399db",
+  "never_use_for": [
+    "model_evaluation",
+    "real_holdout",
+    "customer_turbine_inspection_evidence"
+  ],
+  "note": "SYNTHETIC data. Kept physically and logically separate from real data."
+}

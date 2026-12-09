@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "image_id": "vlcsnap-2025-09-30-16h40m40s967",
+  "image_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m40s967.png",
+  "image_rel": "BN_10592\\vlcsnap-2025-09-30-16h40m40s967.png",
+  "image_sha256": "74a687ba61e83a5a1360fb0bf6e2c106709cac612d045f8039a7377a97d3c0c1",
+  "width": 3840,
+  "height": 2160,
+  "annotation_status": "model_predicted",
+  "model_predicted": true,
+  "ground_truth": false,
+  "generated": "2026-11-10T06:53:19+00:00",
+  "models": {
+    "anomaly": {
+      "path": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\best_data_patch_v8s.pt",
+      "sha256": "c9337dbfa5f229f51f2a81689681428113a78de930bd084a7968db43cf488a47"
+    },
+    "components": {
+      "path": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\parts_model.pt",
+      "sha256": "ed837966e80196e2826dbfbf8c95a351e2ed828dec7bc236883696cdb7ea6673"
+    }
+  },
+  "thresholds": {
+    "anomaly_conf": 0.25,
+    "components_conf": 0.5
+  },
+  "class_names": [
+    "crack",
+    "damage",
+    "erosion",
+    "corrosion",
+    "shoe mark"
+  ],
+  "class_source": {
+    "type": "model_checkpoint",
+    "path": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\best_data_patch_v8s.pt",
+    "authoritative": false
+  },
+  "defects": [
+    {
+      "index": 0,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.84,
+      "bbox_xyxy": [
+        1429.4933166503906,
+        1637.0936279296875,
+        1488.5939025878906,
+        1835.7581787109375
+      ],
+      "yolo": [
+        0.379959,
+        0.803901,
+        0.015391,
+        0.091974
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.699,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 1,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.8,
+      "bbox_xyxy": [
+        1716.8702392578125,
+        88.58435821533203,
+        1771.7210693359375,
+        205.75091552734375
+      ],
+      "yolo": [
+        0.454244,
+        0.068133,
+        0.014284,
+        0.054244
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.699,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 2,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.7,
+      "bbox_xyxy": [
+        1474.7830505371094,
+        1400.451171875,
+        1534.8789978027344,
+        1580.595703125
+      ],
+      "yolo": [
+        0.391883,
+        0.690057,
+        0.01565,
+        0.0834
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.699,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 3,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.59,
+      "bbox_xyxy": [
+        1593.456787109375,
+        746.1591186523438,
+        1647.107421875,
+        874.5142211914062
+      ],
+      "yolo": [
+        0.421948,
+        0.375156,
+        0.013972,
+        0.059424
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.699,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 4,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.54,
+      "bbox_xyxy": [
+        1413.9613647460938,
+        1851.300048828125,
+        1454.981689453125,
+        1965.06298828125
+      ],
+      "yolo": [
+        0.37356,
+        0.883417,
+        0.010682,
+        0.052668
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.699,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 5,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.46,
+      "bbox_xyxy": [
+        1566.2967529296875,
+        1024.0,
+        1617.8880615234375,
+        1059.0467147827148
+      ],
+      "yolo": [
+        0.414607,
+        0.482187,
+        0.013435,
+        0.016225
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.699,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 6,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.45,
+      "bbox_xyxy": [
+        1703.9583740234375,
+        216.60403442382812,
+        1752.6160888671875,
+        287.7882385253906
+      ],
+      "yolo": [
+        0.450075,
+        0.116757,
+        0.012671,
+        0.032956
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.699,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 7,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.42,
+      "bbox_xyxy": [
+        1635.383544921875,
+        608.3154296875,
+        1666.351806640625,
+        738.447509765625
+      ],
+      "yolo": [
+        0.429913,
+        0.311751,
+        0.008065,
+        0.060246
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.699,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 8,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.41,
+      "bbox_xyxy": [
+        1384.3477172851562,
+        1992.5025634765625,
+        1425.2296752929688,
+        2047.8934326171875
+      ],
+      "yolo": [
+        0.36583,
+        0.935277,
+        0.010646,
+        0.025644
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.699,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 9,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.38,
+      "bbox_xyxy": [
+        1519.3693542480469,
+        1261.4189910888672,
+        1559.946533203125,
+        1367.3427124023438
+      ],
+      "yolo": [
+        0.400953,
+        0.60851,
+        0.010567,
+        0.049039
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.699,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 10,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.36,
+      "bbox_xyxy": [
+        1649.9713134765625,
+        474.26983642578125,
+        1691.37255859375,
+        602.1430053710938
+      ],
+      "yolo": [
+        0.435071,
+        0.24917,
+        0.010782,
+        0.059201
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.699,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 11,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.36,
+      "bbox_xyxy": [
+        1582.0224609375,
+        928.9359130859375,
+        1623.0771484375,
+        1024.0
+      ],
+      "yolo": [
+        0.417331,
+        0.452068,
+        0.010691,
+        0.044011
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.699,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 12,
+      "class": "damage",
+      "class_id": 1,
+      "confidence": 0.41,
+      "bbox_xyxy": [
+        3546.3651428222656,
+        725.2326049804688,
+        3705.0594482421875,
+        835.0662231445312
+      ],
+      "yolo": [
+        0.944196,
+        0.36118,
+        0.041327,
+        0.050849
+      ],
+      "component": {
+        "class": "tower",
+        "confidence": 0.963,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 13,
+      "class": "corrosion",
+      "class_id": 3,
+      "confidence": 0.39,
+      "bbox_xyxy": [
+        3218.0406951904297,
+        2055.4825897216797,
+        3279.849563598633,
+        2099.3681259155273
+      ],
+      "yolo": [
+        0.846079,
+        0.961771,
+        0.016096,
+        0.020317
+      ],
+      "component": {
+        "class": "tower",
+        "confidence": 0.963,
+        "method": "inside"
+      }
+    }
+  ],
+  "components": [
+    {
+      "class": "tower",
+      "confidence": 0.963,
+      "bbox_xyxy": [
+        2765.568115234375,
+        35.86212158203125,
+        3830.0283203125,
+        2160.0
+      ]
+    },
+    {
+      "class": "blade",
+      "confidence": 0.699,
+      "bbox_xyxy": [
+        1249.711181640625,
+        0.0,
+        1825.562744140625,
+        2151.469970703125
+      ]
+    }
+  ],
+  "suggested_component": {
+    "class": "tower",
+    "confidence": 0.963
+  }
+}

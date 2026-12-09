@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "recorded_by": "Kiro (assistant), from the project owner's written instruction in this conversation",
+  "approver": "project owner (conversation user, sravani.goddalla)",
+  "evidence": "Conversation instruction: 'Proceed with CycleGAN Stage 1 and the smallest safe Stage 2 CPU smoke test.' with explicit steps 1 to 10, exact artifact (python-3.11.9-amd64.exe), exact repository and commit, and the previously reviewed hash-pinned CPU dependency list.",
+  "scope": "Technical PoC setup and a tiny CPU software smoke test on this machine only: install Python 3.11.9 x64 separately, create gan_envs\\cyclegan-poc, fetch the official repository at the pinned commit, install the hash-pinned CPU wheels offline, run import checks, one tiny CPU training run on the Stage 0 arbitrary partitions, and at most 2 inference outputs.",
+  "explicitly_not_approved": [
+    "production use",
+    "generator license approval (generator_approvals.json is not modified)",
+    "client deployment",
+    "use of any output for YOLO training or evaluation",
+    "treating trainA/trainB as healthy/defect (domain_semantics stays UNVERIFIED_NONE)",
+    "pretrained weights, GPU/CUDA, wandb, dominate, visdom, admin firewall changes"
+  ],
+  "output_status": {
+    "status": "POC_ONLY",
+    "license_gate_status": "NOT_APPROVED",
+    "domain_semantics": "UNVERIFIED_NONE",
+    "label_source": "none",
+    "training_eligible": false,
+    "evaluation_eligible": false,
+    "production_use_allowed": false,
+    "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE"
+  },
+  "stop_conditions": "Any failed check in Python verification, dependency hashes, imports, network isolation or data preservation stops the run; no workaround is attempted.",
+  "organization_approval_evidence_for_python_org_build": "not separately supplied; the owner's instruction above is the only recorded approval",
+  "recorded_on": "2026-11-12"
+}

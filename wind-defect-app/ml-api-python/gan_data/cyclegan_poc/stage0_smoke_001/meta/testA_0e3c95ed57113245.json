@@ -1,0 +1,55 @@
+{
+  "name": "testA_0e3c95ed57113245.png",
+  "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m45s564.png",
+  "source_sha256": "0e3c95ed5711324530e4c9977290db3c5829381a2382b95ac7e8b02dc875f89f",
+  "source_width": 3840,
+  "source_height": 2160,
+  "working_file": "dataset/testA/testA_0e3c95ed57113245.png",
+  "working_sha256": "96234834e27d984d81812e550dc3870e25ac90faa152987b4e6cf7524c0d4026",
+  "perceptual_hash": "57d973438985c189",
+  "phash_algorithm": "dhash_9x8_gray_INTER_AREA_64bit",
+  "similarity_group": "G0e3c95ed5711",
+  "partition": "testA",
+  "selection_rank": 4,
+  "crop_xyxy": [
+    659,
+    87,
+    1346,
+    774
+  ],
+  "crop_rule": "square crop, side = min(blade_w, blade_h) of the clipped blade hint box; offset along the long axis = round(int(sha256[:8],16)/0xFFFFFFFF * (long - side))",
+  "resize_method": "cv2.INTER_AREA",
+  "output_size": 128,
+  "component_hint": {
+    "class": "blade",
+    "confidence": 0.859,
+    "bbox_xyxy": [
+      659.5714111328125,
+      5.954131603240967,
+      1346.8798828125,
+      2160.0
+    ],
+    "clipped_bbox_xyxy": [
+      659,
+      5,
+      1346,
+      2160
+    ],
+    "hint_source": "annotation_suggestions",
+    "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m45s564.json",
+    "hint_file_sha256": "f2e3944a7de127d413b3a071e9ae00e3ade2616b97d35584fe23cc0c0a7ac589"
+  },
+  "component_source": "model_predicted_hint",
+  "hint_used_for": "crop_placement_only",
+  "split_rule": "eligible frames sorted by source sha256 ascending; one representative per similarity group (first eligible in that order); the first 8 representatives take partitions [trainA,trainA,trainB,trainB,testA,testA,testB,testB] by rank. Hints and predictions are not inputs.",
+  "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+  "run_id": "stage0_smoke_001",
+  "created_at": "2026-11-12T06:20:41+00:00",
+  "domain_semantics": "UNVERIFIED_NONE",
+  "split_status": "UNVERIFIED_SPLIT_SMOKE_ONLY",
+  "training_eligible": false,
+  "evaluation_eligible": false,
+  "production_use_allowed": false,
+  "license_gate_status": "NOT_APPROVED",
+  "label_source": "none"
+}

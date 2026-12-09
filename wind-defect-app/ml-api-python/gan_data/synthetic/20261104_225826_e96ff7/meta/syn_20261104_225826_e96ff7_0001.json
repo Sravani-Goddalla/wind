@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "image_id": "syn_20261104_225826_e96ff7_0001",
+  "batch_id": "20261104_225826_e96ff7",
+  "generator": "procedural-v1",
+  "seed": 7,
+  "defect_class": "damage",
+  "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m08s241.png",
+  "crop_origin_xy": [
+    832,
+    176
+  ],
+  "bbox_xyxy_in_crop": [
+    429,
+    440,
+    591,
+    584
+  ],
+  "field_conditions": [],
+  "created": "2026-11-04T22:58:29"
+}

@@ -1,0 +1,162 @@
+{
+  "package_id": "pkg_cset_6ec0b49164e3_b2_4b875884",
+  "allowed_verdicts": [
+    "healthy_blade_verified",
+    "erosion_blade_verified",
+    "other_defect",
+    "uncertain_unusable",
+    "not_blade"
+  ],
+  "items": [
+    {
+      "crop_id": "CRP-365fd66caedd7ee5",
+      "crop_image": "crops/CRP-365fd66caedd7ee5.png",
+      "context_image": "context/CRP-365fd66caedd7ee5.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-3329a8910200a166",
+      "crop_image": "crops/CRP-3329a8910200a166.png",
+      "context_image": "context/CRP-3329a8910200a166.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-28bf0de231ac9a41",
+      "crop_image": "crops/CRP-28bf0de231ac9a41.png",
+      "context_image": "context/CRP-28bf0de231ac9a41.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-3b9a71e9579de1c8",
+      "crop_image": "crops/CRP-3b9a71e9579de1c8.png",
+      "context_image": "context/CRP-3b9a71e9579de1c8.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-7d4c6aa2b24ce01b",
+      "crop_image": "crops/CRP-7d4c6aa2b24ce01b.png",
+      "context_image": "context/CRP-7d4c6aa2b24ce01b.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-d9b4db73e9e95d48",
+      "crop_image": "crops/CRP-d9b4db73e9e95d48.png",
+      "context_image": "context/CRP-d9b4db73e9e95d48.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-ba4588baebaf41d3",
+      "crop_image": "crops/CRP-ba4588baebaf41d3.png",
+      "context_image": "context/CRP-ba4588baebaf41d3.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-fe9a88d8a2be5b89",
+      "crop_image": "crops/CRP-fe9a88d8a2be5b89.png",
+      "context_image": "context/CRP-fe9a88d8a2be5b89.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-69ade04c6ba73444",
+      "crop_image": "crops/CRP-69ade04c6ba73444.png",
+      "context_image": "context/CRP-69ade04c6ba73444.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-fdacbb7087b1ee48",
+      "crop_image": "crops/CRP-fdacbb7087b1ee48.png",
+      "context_image": "context/CRP-fdacbb7087b1ee48.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-240b4ec74b4edb50",
+      "crop_image": "crops/CRP-240b4ec74b4edb50.png",
+      "context_image": "context/CRP-240b4ec74b4edb50.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-a46c3ba934972f22",
+      "crop_image": "crops/CRP-a46c3ba934972f22.png",
+      "context_image": "context/CRP-a46c3ba934972f22.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-6af7098b2da00957",
+      "crop_image": "crops/CRP-6af7098b2da00957.png",
+      "context_image": "context/CRP-6af7098b2da00957.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-69128701687679b3",
+      "crop_image": "crops/CRP-69128701687679b3.png",
+      "context_image": "context/CRP-69128701687679b3.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-5d16ce702d5e83b4",
+      "crop_image": "crops/CRP-5d16ce702d5e83b4.png",
+      "context_image": "context/CRP-5d16ce702d5e83b4.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-9d9ee624e469592d",
+      "crop_image": "crops/CRP-9d9ee624e469592d.png",
+      "context_image": "context/CRP-9d9ee624e469592d.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-0298a3e087d2c437",
+      "crop_image": "crops/CRP-0298a3e087d2c437.png",
+      "context_image": "context/CRP-0298a3e087d2c437.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-a42240972107f970",
+      "crop_image": "crops/CRP-a42240972107f970.png",
+      "context_image": "context/CRP-a42240972107f970.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-9b4866c12b80a347",
+      "crop_image": "crops/CRP-9b4866c12b80a347.png",
+      "context_image": "context/CRP-9b4866c12b80a347.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-a5731dcfadfca385",
+      "crop_image": "crops/CRP-a5731dcfadfca385.png",
+      "context_image": "context/CRP-a5731dcfadfca385.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-601e5507947e9d8e",
+      "crop_image": "crops/CRP-601e5507947e9d8e.png",
+      "context_image": "context/CRP-601e5507947e9d8e.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-066fc14ac6cf2ab3",
+      "crop_image": "crops/CRP-066fc14ac6cf2ab3.png",
+      "context_image": "context/CRP-066fc14ac6cf2ab3.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-42a810b0a545609b",
+      "crop_image": "crops/CRP-42a810b0a545609b.png",
+      "context_image": "context/CRP-42a810b0a545609b.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-cdcc15ae4953c66a",
+      "crop_image": "crops/CRP-cdcc15ae4953c66a.png",
+      "context_image": "context/CRP-cdcc15ae4953c66a.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-f3df30e197247fd3",
+      "crop_image": "crops/CRP-f3df30e197247fd3.png",
+      "context_image": "context/CRP-f3df30e197247fd3.jpg",
+      "crop_size": 512
+    }
+  ]
+}

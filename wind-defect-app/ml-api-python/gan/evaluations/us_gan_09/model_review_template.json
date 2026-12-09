@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "kind": "MODEL_REVIEW_TEMPLATE",
+  "instructions": [
+    "Complete one record per exact model ID and revision. Generic names such as 'Stable Diffusion' are not reviewable.",
+    "A software licence on a library (for example Apache-2.0 on Diffusers) never counts as a model review.",
+    "Use UNKNOWN when there is no evidence. Never infer an answer from a model's popularity.",
+    "A model can reach APPROVED_FOR_PROOF_OF_CONCEPT only when every required field has evidence and no required field is UNKNOWN."
+  ],
+  "decision_values": [
+    "NOT_REVIEWED",
+    "REJECTED",
+    "BLOCKED_PENDING_LEGAL_REVIEW",
+    "NEEDS_MORE_EVIDENCE",
+    "APPROVED_FOR_PROOF_OF_CONCEPT",
+    "APPROVED_FOR_PRODUCTION"
+  ],
+  "field_status_values": [
+    "EVIDENCED",
+    "UNKNOWN",
+    "NOT_APPLICABLE",
+    "RESTRICTED"
+  ],
+  "required_fields": [
+    "model_id",
+    "model_owner",
+    "exact_revision_commit",
+    "weight_hash",
+    "model_card_url",
+    "model_license",
+    "acceptable_use_policy",
+    "training_data_statement",
+    "commercial_client_use_terms",
+    "redistribution_restrictions",
+    "output_restrictions",
+    "derivative_of_model_analysis",
+    "update_or_runtime_restriction_clauses",
+    "safety_restrictions",
+    "base_model_chain",
+    "weight_file_formats",
+    "gating_and_access",
+    "privacy_and_telemetry",
+    "approval_evidence",
+    "reviewers",
+    "decision"
+  ],
+  "fields": [
+    {
+      "name": "model_id",
+      "type": "string",
+      "description": "Exact Hub or registry identifier, e.g. owner/name. IDs and owners change, so the revision below is mandatory.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "model_owner",
+      "type": "string",
+      "description": "Organisation or person that publishes the repository.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "exact_revision_commit",
+      "type": "string",
+      "description": "Full commit SHA of the reviewed repository snapshot.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "weight_hash",
+      "type": "object",
+      "description": "SHA-256 of every weight file used, keyed by relative path. Safetensors only.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "model_card_url",
+      "type": "string",
+      "description": "URL of the model card that was reviewed, with access date.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "model_license",
+      "type": "object",
+      "description": "Licence name, URL, full text hash and who read it.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "acceptable_use_policy",
+      "type": "object",
+      "description": "Policy text or URL, restrictions that apply and whether they must be passed on to users.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "training_data_statement",
+      "type": "object",
+      "description": "What the card says about training data, unfiltered content warnings, memorisation and copyright.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "commercial_client_use_terms",
+      "type": "object",
+      "description": "Whether commercial or client production use is allowed, and any conditions.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "redistribution_restrictions",
+      "type": "object",
+      "description": "Whether weights or derived models may be shared, hosted or embedded, and notice duties.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "output_restrictions",
+      "type": "object",
+      "description": "Ownership, accountability and use limits on generated outputs.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "derivative_of_model_analysis",
+      "type": "object",
+      "description": "Whether a downstream detector trained on generated images counts as a derivative of the model, and the consequences.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "update_or_runtime_restriction_clauses",
+      "type": "object",
+      "description": "Any right to restrict or update the model remotely and how it applies to an offline pinned copy.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "safety_restrictions",
+      "type": "object",
+      "description": "Safety checker, content filters and training-data safety limits.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "base_model_chain",
+      "type": "array",
+      "description": "Upstream models this one was fine-tuned from, each with its own licence.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "weight_file_formats",
+      "type": "array",
+      "description": "Formats present. Anything other than safetensors needs justification.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "gating_and_access",
+      "type": "object",
+      "description": "Gated or not, terms accepted, and the service account used.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "privacy_and_telemetry",
+      "type": "object",
+      "description": "Data leaving the environment, telemetry settings, logging.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "approval_evidence",
+      "type": "object",
+      "description": "Approver role, date, reference to the signed record.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "reviewers",
+      "type": "array",
+      "description": "People or roles who reviewed, with dates.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    },
+    {
+      "name": "decision",
+      "type": "string",
+      "description": "One of the allowed decision values.",
+      "required": true,
+      "record_as": {
+        "value": null,
+        "status": "UNKNOWN",
+        "source_urls": [],
+        "accessed": null
+      }
+    }
+  ],
+  "blank_record": {
+    "model_id": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "model_owner": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "exact_revision_commit": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "weight_hash": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "model_card_url": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "model_license": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "acceptable_use_policy": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "training_data_statement": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "commercial_client_use_terms": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "redistribution_restrictions": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "output_restrictions": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "derivative_of_model_analysis": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "update_or_runtime_restriction_clauses": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "safety_restrictions": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "base_model_chain": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "weight_file_formats": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "gating_and_access": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "privacy_and_telemetry": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "approval_evidence": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "reviewers": {
+      "value": null,
+      "status": "UNKNOWN",
+      "source_urls": [],
+      "accessed": null
+    },
+    "decision": "NOT_REVIEWED"
+  },
+  "approval_rules": [
+    "Any required field with status UNKNOWN => decision cannot be an approval value.",
+    "Any RESTRICTED output or commercial-use term needs a written legal conclusion before approval.",
+    "APPROVED_FOR_PRODUCTION additionally needs client data-processing approval and a passed quality gate.",
+    "Approval values are entered by the approval owners, not by the tool or the evaluator."
+  ]
+}

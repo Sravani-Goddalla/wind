@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "record": 1,
+  "experiment_id": "20261126T054254Z",
+  "imported_at": "2026-11-26T06:25:35+00:00",
+  "export_sha256": "98c6143b25ca6738d36e1d9e2fc445e225495db5ece3a64b522066cfd5c7af1b",
+  "decisions": [
+    {
+      "reviewer": "sravani",
+      "reviewed_at": "2026-11-26T06:21:30.044Z",
+      "experiment_id": "20261126T054254Z",
+      "output_id": "CRP-cdcc15ae4953c66a__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-cdcc15ae4953c66a",
+      "decision": "USE_FOR_AB_POC",
+      "notes": ""
+    },
+    {
+      "reviewer": "sravani",
+      "reviewed_at": "2026-11-26T06:21:30.044Z",
+      "experiment_id": "20261126T054254Z",
+      "output_id": "CRP-3a128ea68329caf2__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-3a128ea68329caf2",
+      "decision": "REJECT_UNCLEAR",
+      "notes": "image is unclear"
+    },
+    {
+      "reviewer": "sravani",
+      "reviewed_at": "2026-11-26T06:21:30.044Z",
+      "experiment_id": "20261126T054254Z",
+      "output_id": "CRP-ad901263ef1f5827__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-ad901263ef1f5827",
+      "decision": "REJECT_UNCLEAR",
+      "notes": "image is unclear"
+    },
+    {
+      "reviewer": "sravani",
+      "reviewed_at": "2026-11-26T06:21:30.044Z",
+      "experiment_id": "20261126T054254Z",
+      "output_id": "CRP-8f1d5b04e76bba5b__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-8f1d5b04e76bba5b",
+      "decision": "REJECT_CONTENT_LOSS",
+      "notes": "no defect is generated"
+    },
+    {
+      "reviewer": "sravani",
+      "reviewed_at": "2026-11-26T06:21:30.044Z",
+      "experiment_id": "20261126T054254Z",
+      "output_id": "CRP-a4f79ffcd0a06f0c__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-a4f79ffcd0a06f0c",
+      "decision": "USE_FOR_AB_POC",
+      "notes": ""
+    },
+    {
+      "reviewer": "sravani",
+      "reviewed_at": "2026-11-26T06:21:30.044Z",
+      "experiment_id": "20261126T054254Z",
+      "output_id": "CRP-fe9a88d8a2be5b89__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-fe9a88d8a2be5b89",
+      "decision": "USE_FOR_AB_POC",
+      "notes": ""
+    },
+    {
+      "reviewer": "sravani",
+      "reviewed_at": "2026-11-26T06:21:30.044Z",
+      "experiment_id": "20261126T054254Z",
+      "output_id": "CRP-a78d71a52a4e28a5__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-a78d71a52a4e28a5",
+      "decision": "REJECT_CONTENT_LOSS",
+      "notes": "no defect is generated"
+    },
+    {
+      "reviewer": "sravani",
+      "reviewed_at": "2026-11-26T06:21:30.044Z",
+      "experiment_id": "20261126T054254Z",
+      "output_id": "CRP-f37e4af0079c5011__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-f37e4af0079c5011",
+      "decision": "USE_FOR_AB_POC",
+      "notes": ""
+    },
+    {
+      "reviewer": "sravani",
+      "reviewed_at": "2026-11-26T06:21:30.044Z",
+      "experiment_id": "20261126T054254Z",
+      "output_id": "CRP-921be7a63734e41a__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-921be7a63734e41a",
+      "decision": "REJECT_UNCLEAR",
+      "notes": "image is unclear"
+    },
+    {
+      "reviewer": "sravani",
+      "reviewed_at": "2026-11-26T06:21:30.044Z",
+      "experiment_id": "20261126T054254Z",
+      "output_id": "CRP-365fd66caedd7ee5__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-365fd66caedd7ee5",
+      "decision": "REJECT_UNCLEAR",
+      "notes": "image is unclear"
+    },
+    {
+      "reviewer": "sravani",
+      "reviewed_at": "2026-11-26T06:21:30.044Z",
+      "experiment_id": "20261126T054254Z",
+      "output_id": "CRP-79aa146738d60d87__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-79aa146738d60d87",
+      "decision": "USE_FOR_AB_POC",
+      "notes": ""
+    },
+    {
+      "reviewer": "sravani",
+      "reviewed_at": "2026-11-26T06:21:30.044Z",
+      "experiment_id": "20261126T054254Z",
+      "output_id": "CRP-8b7a40eeefa9c671__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-8b7a40eeefa9c671",
+      "decision": "USE_FOR_AB_POC",
+      "notes": ""
+    },
+    {
+      "reviewer": "sravani",
+      "reviewed_at": "2026-11-26T06:21:30.044Z",
+      "experiment_id": "20261126T054254Z",
+      "output_id": "CRP-b6d2769ee2a12f2f__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-b6d2769ee2a12f2f",
+      "decision": "USE_FOR_AB_POC",
+      "notes": ""
+    }
+  ],
+  "selected": [
+    "CRP-79aa146738d60d87__cyclegan_demo_fakeB",
+    "CRP-8b7a40eeefa9c671__cyclegan_demo_fakeB",
+    "CRP-a4f79ffcd0a06f0c__cyclegan_demo_fakeB",
+    "CRP-b6d2769ee2a12f2f__cyclegan_demo_fakeB",
+    "CRP-cdcc15ae4953c66a__cyclegan_demo_fakeB",
+    "CRP-f37e4af0079c5011__cyclegan_demo_fakeB",
+    "CRP-fe9a88d8a2be5b89__cyclegan_demo_fakeB"
+  ],
+  "rejected": [
+    "CRP-365fd66caedd7ee5__cyclegan_demo_fakeB",
+    "CRP-3a128ea68329caf2__cyclegan_demo_fakeB",
+    "CRP-8f1d5b04e76bba5b__cyclegan_demo_fakeB",
+    "CRP-921be7a63734e41a__cyclegan_demo_fakeB",
+    "CRP-a78d71a52a4e28a5__cyclegan_demo_fakeB",
+    "CRP-ad901263ef1f5827__cyclegan_demo_fakeB"
+  ],
+  "experiment": "AB_POC_REAL_ONLY_VS_REAL_PLUS_GAN",
+  "purpose": "POC_DEMO_NOT_PRODUCTION",
+  "production_validated": false,
+  "production_use_allowed": false,
+  "authoritative": false,
+  "ground_truth": false,
+  "synthetic_in_evaluation": false
+}

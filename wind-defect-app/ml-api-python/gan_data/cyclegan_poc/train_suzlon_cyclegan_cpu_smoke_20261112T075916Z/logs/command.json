@@ -1,0 +1,21 @@
+﻿[
+    "C:\\Users\\sravani.goddalla\\gan_envs\\cyclegan-poc\\Scripts\\python.exe",
+    "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan\\poc\\cyclegan_runner.py",
+    "train",
+    "--repo",
+    "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix",
+    "--seed",
+    "1234",
+    "--",
+    "--dataroot",
+    "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\cyclegan_poc\\stage0_smoke_001\\dataset",
+    "--name",
+    "suzlon_cyclegan_cpu_smoke",
+    "--model",
+    "cycle_gan",
+    "--checkpoints_dir",
+    "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\cyclegan_poc\\train_suzlon_cyclegan_cpu_smoke_20261112T075916Z\\checkpoints",
+    "--gpu_ids",
+    "-1",
+    "(remaining options as in the final run)"
+]

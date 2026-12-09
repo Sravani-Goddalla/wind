@@ -1,0 +1,19 @@
+﻿{
+    "file":  "python-3.11.9-amd64.exe",
+    "url":  "https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe",
+    "size":  26216840,
+    "md5":  "E8DCD502E34932EEBCAF1BE056D5CBCD",
+    "sha256":  "5EE42C4EEE1E6B4464BB23722F90B45303F79442DF63083F05322F1785F5FDDE",
+    "signature_status":  "Valid",
+    "signer":  "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+    "issuer":  "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+    "thumbprint":  "36168EE17C1A240517388540C903BB6717DD2563",
+    "not_before":  "01/17/2022 05:30:00",
+    "not_after":  "01/16/2025 05:29:59",
+    "timestamper":  "CN=DigiCert Timestamp 2023, O=\"DigiCert, Inc.\", C=US",
+    "product_version":  "3.11.9150.0",
+    "pe_machine":  "0x014C",
+    "failed_gates":  [
+
+                     ]
+}

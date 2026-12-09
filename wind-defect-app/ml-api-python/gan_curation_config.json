@@ -1,0 +1,71 @@
+{
+  "data_yaml": null,
+  "images_dir": null,
+  "labels_dir": null,
+  "components_data_yaml": null,
+  "class_names": null,
+  "class_resolution": {
+    "dataset_search_roots": [".", ".."],
+    "project_config_files": [],
+    "allow_checkpoint_fallback": true,
+    "checkpoint": "best_data_patch_v8s.pt"
+  },
+  "component_names": ["blade", "tower", "nacelle"],
+  "component_model": null,
+  "component_metadata_file": null,
+  "component_directory_map": {},
+  "component_filename_rules": [],
+  "annotation": {
+    "empty_label_means_clean": true,
+    "verified_clean_list": null,
+    "predicted_labels_dir": null
+  },
+  "annotation_workflow": {
+    "workspace_dir": "gan_data/annotation",
+    "ground_truth_dir": "gan_data/ground_truth",
+    "anomaly_model": "best_data_patch_v8s.pt",
+    "components_model": "parts_model.pt",
+    "slice_size": 1024,
+    "anomaly_conf": 0.25,
+    "components_conf": 0.5,
+    "preview_width": 1600,
+    "duplicate_iou_threshold": 0.30,
+    "confidence_filter_bounds": [0.40, 0.70]
+  },
+  "synthetic_generation": {
+    "synthetic_root": "gan_data/synthetic",
+    "source_images_dir": null,
+    "component_hint_min_confidence": 0.5,
+    "approvals_file": "gan/generator_approvals.json",
+    "max_quantity": 500,
+    "max_attempts_per_sample": 8,
+    "crop_size": 1024,
+    "patch_size": 400,
+    "surface_window": 200,
+    "surface_tries": 150,
+    "other_component_overlap_max": 0.20,
+    "avoid_predicted_defects": true,
+    "label_alpha_threshold": 0.10,
+    "min_mask_pixels": 20,
+    "field_conditions": false,
+    "lineage_check_on_holdout": true
+  },
+  "output_dir": "gan_data/curation",
+  "image_extensions": [".png", ".jpg", ".jpeg", ".bmp"],
+  "quality": {
+    "analysis_width": 1920,
+    "min_blur_score": 60.0,
+    "min_brightness": 25.0,
+    "max_brightness": 235.0,
+    "min_width": 640,
+    "min_height": 480
+  },
+  "holdout": {
+    "fraction": 0.15,
+    "min_per_class": 2,
+    "seed": 42,
+    "allow_low_quality": false,
+    "require_authoritative_classes": true,
+    "min_ground_truth_images": 1
+  }
+}

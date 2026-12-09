@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "created_at": "2026-11-12T08:47:13+00:00",
+  "status": "POC_ONLY",
+  "license_gate_status": "NOT_APPROVED",
+  "python": {
+    "version": "3.11.9",
+    "machine": "AMD64",
+    "executable": "C:\\Users\\sravani.goddalla\\gan_envs\\cyclegan-poc\\Scripts\\python.exe",
+    "prefix": "C:\\Users\\sravani.goddalla\\gan_envs\\cyclegan-poc",
+    "base_prefix": "C:\\Users\\sravani.goddalla\\gan_envs\\python311",
+    "implementation": "cpython"
+  },
+  "installed_packages": [
+    {
+      "name": "filelock",
+      "version": "3.29.7",
+      "license": "MIT",
+      "in_lock_file": true,
+      "lock_version_matches": true,
+      "wheel_sha256": "987db6f789a3a2a59f55081801b2b3697cb97e2a736b5f1a9e99b559285fbc51"
+    },
+    {
+      "name": "fsspec",
+      "version": "2025.12.0",
+      "license": "BSD-3-Clause",
+      "in_lock_file": true,
+      "lock_version_matches": true,
+      "wheel_sha256": "8bf1fe301b7d8acfa6e8571e3b1c3d158f909666642431cc78a1b7b4dbc5ec5b"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "license": "BSD License",
+      "in_lock_file": true,
+      "lock_version_matches": true,
+      "wheel_sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.3",
+      "license": "BSD-3-Clause",
+      "in_lock_file": true,
+      "lock_version_matches": true,
+      "wheel_sha256": "de8a88e63464af587c950061a5e6a67d3632e36df62b986892331d4620a35c01"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "license": "BSD",
+      "in_lock_file": true,
+      "lock_version_matches": true,
+      "wheel_sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
+    },
+    {
+      "name": "networkx",
+      "version": "3.4.2",
+      "license": "BSD License",
+      "in_lock_file": true,
+      "lock_version_matches": true,
+      "wheel_sha256": "df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f"
+    },
+    {
+      "name": "numpy",
+      "version": "1.24.3",
+      "license": "BSD-3-Clause",
+      "in_lock_file": true,
+      "lock_version_matches": true,
+      "wheel_sha256": "5342cf6aad47943286afa6f1609cad9b4266a05e7f2ec408e2cf7aea7ff69d80"
+    },
+    {
+      "name": "pillow",
+      "version": "11.3.0",
+      "license": "MIT-CMU",
+      "in_lock_file": true,
+      "lock_version_matches": true,
+      "wheel_sha256": "1a992e86b0dd7aeb1f053cd506508c0999d710a8f07b4c791c63843fc6a807ac"
+    },
+    {
+      "name": "pip",
+      "version": "24.0",
+      "license": "MIT",
+      "in_lock_file": false,
+      "lock_version_matches": false,
+      "wheel_sha256": null
+    },
+    {
+      "name": "setuptools",
+      "version": "65.5.0",
+      "license": "MIT License",
+      "in_lock_file": false,
+      "lock_version_matches": false,
+      "wheel_sha256": null
+    },
+    {
+      "name": "sympy",
+      "version": "1.13.1",
+      "license": "BSD",
+      "in_lock_file": true,
+      "lock_version_matches": true,
+      "wheel_sha256": "db36cdc64bf61b9b24578b6f7bab1ecdd2452cf008f34faa33776680c26d66f8"
+    },
+    {
+      "name": "torch",
+      "version": "2.4.0",
+      "license": "BSD-3",
+      "in_lock_file": true,
+      "lock_version_matches": true,
+      "wheel_sha256": "97730014da4c57ffacb3c09298c6ce05400606e890bd7a05008d13dd086e46b1"
+    },
+    {
+      "name": "torchvision",
+      "version": "0.19.0",
+      "license": "BSD",
+      "in_lock_file": true,
+      "lock_version_matches": true,
+      "wheel_sha256": "6b1bce2e4c003d890a18f14ff289528707d918e38539ff890ef02aa31dae1b56"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.15.0",
+      "license": "PSF-2.0",
+      "in_lock_file": true,
+      "lock_version_matches": true,
+      "wheel_sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548"
+    }
+  ],
+  "pip_check": "No broken requirements found.",
+  "pip_list": [
+    {
+      "name": "filelock",
+      "version": "3.29.7"
+    },
+    {
+      "name": "fsspec",
+      "version": "2025.12.0"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6"
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.3"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0"
+    },
+    {
+      "name": "networkx",
+      "version": "3.4.2"
+    },
+    {
+      "name": "numpy",
+      "version": "1.24.3"
+    },
+    {
+      "name": "pillow",
+      "version": "11.3.0"
+    },
+    {
+      "name": "pip",
+      "version": "24.0"
+    },
+    {
+      "name": "setuptools",
+      "version": "65.5.0"
+    },
+    {
+      "name": "sympy",
+      "version": "1.13.1"
+    },
+    {
+      "name": "torch",
+      "version": "2.4.0"
+    },
+    {
+      "name": "torchvision",
+      "version": "0.19.0"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.15.0"
+    }
+  ],
+  "forbidden_packages_present": [],
+  "cpu_only": {
+    "torch": "2.4.0",
+    "note": "+cpu build; CUDA wheels/packages absent"
+  },
+  "environment_variables": {
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONPATH": "C:\\Users\\sravani.goddalla\\gan_envs\\stubs",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "POC_BLOCK_NETWORK": "1",
+    "WANDB_MODE": "disabled",
+    "WANDB_DISABLED": "true",
+    "DO_NOT_TRACK": "1",
+    "HF_HUB_OFFLINE": "1",
+    "HF_HUB_DISABLE_TELEMETRY": "1",
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "PIP_NO_INPUT": "1",
+    "PIP_DISABLE_PIP_VERSION_CHECK": "1",
+    "PIP_NO_CACHE_DIR": "1"
+  },
+  "repository": {
+    "url": "https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix",
+    "commit": "2a7afba2895d52556dd5dfe07e8555ef657ced6f",
+    "tree": "072eab94094fbd978fc22171c8cd5c237a419ed1",
+    "license_blob": "d75f0ee8466f00cf04da906a6fca115c7910399f",
+    "license_sha256": "5474d910fc756107f149fb5ea08e557364d1607acda4e79a03b8e8f7a6279593",
+    "core_autocrlf": "false",
+    "working_tree_clean": true,
+    "pretrained_weights_fetched": false
+  },
+  "stand_in_files_sha256": {
+    "check_imports.py": "4eb8464258588709d98eb25d36f9c6d701fe050be6510cfec39e3e1e17fe552a",
+    "check_sandbox.py": "95818df0276004bc05bbbe52a675195ecc454e585f1f20ca89f2f15bfdb34e1f",
+    "sitecustomize.py": "85eb4607d860dccea4beb6269b66145899d41bb5a0819ca881d81adc4ae4ca6f",
+    "dominate/tags.py": "383e95e57111b92b5e1428be5fe45652d7cf4dcb413637586d0b539d4bbc77c4",
+    "dominate/__init__.py": "771370f147b91f85cc67aeb9a89d7cf025b6ba08f6e1196a8af1f494cf55598b",
+    "wandb/__init__.py": "b1c0f05ac268250982b9ad7843fec73f6bb085f203339d4ab037d42dae954fd4"
+  },
+  "downloads": {
+    "python_installer": "python-3.11.9-amd64.exe",
+    "wheels": 12,
+    "repository": "pinned commit only (shallow)",
+    "pretrained_weights": false
+  }
+}

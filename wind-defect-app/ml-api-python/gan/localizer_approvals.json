@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "purpose": "US-GAN-03 approval register for LOCALIZERS whose boxes could become label_source=approved_localizer on synthetic images. Separate from generator_approvals.json.",
+  "note": "Nothing here is APPROVED. No approval evidence exists. Model predictions may only be review suggestions; they are never authoritative synthetic labels.",
+  "required_for_approval": [
+    "status = APPROVED",
+    "name",
+    "version",
+    "weights_sha256",
+    "software_license_decision",
+    "weights_license_evidence",
+    "holdout_evaluation_reference (evaluation on the locked REAL hold-out)",
+    "approved_at (timezone-aware)",
+    "approved_by (a real person)",
+    "evidence"
+  ],
+  "localizers": {
+    "yolo-anomaly-best_data_patch_v8s": {
+      "status": "UNKNOWN",
+      "name": "yolo-anomaly-best_data_patch_v8s",
+      "version": null,
+      "weights_file": "best_data_patch_v8s.pt",
+      "weights_sha256": "c9337dbfa5f229f51f2a81689681428113a78de930bd084a7968db43cf488a47",
+      "software": "ultralytics 8.4.57 (observed AGPL-3.0, not reviewed)",
+      "software_license_decision": null,
+      "weights_license_evidence": null,
+      "holdout_evaluation_reference": null,
+      "approved_at": null,
+      "approved_by": null,
+      "evidence": null,
+      "notes": "Current defect model. No recorded provenance, training-data rights or license. No real hold-out exists, so it cannot be evaluated. Its predictions are review suggestions only."
+    },
+    "yolo-components-parts_model": {
+      "status": "UNKNOWN",
+      "name": "yolo-components-parts_model",
+      "version": null,
+      "weights_file": "parts_model.pt",
+      "weights_sha256": "ed837966e80196e2826dbfbf8c95a351e2ed828dec7bc236883696cdb7ea6673",
+      "software": "ultralytics 8.4.57 (observed AGPL-3.0, not reviewed)",
+      "software_license_decision": null,
+      "weights_license_evidence": null,
+      "holdout_evaluation_reference": null,
+      "approved_at": null,
+      "approved_by": null,
+      "evidence": null,
+      "notes": "Component (blade/tower/nacelle) model. Used only for placement hints; never a defect label source."
+    }
+  }
+}

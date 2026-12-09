@@ -1,0 +1,63 @@
+{
+  "batch_id": "b_20261111_060335_9c0dfe",
+  "status": "COMPLETED",
+  "requested_quantity": 3,
+  "produced_quantity": 3,
+  "failed_quantity": 0,
+  "progress_percent": 100.0,
+  "started_at": "2026-11-11T06:03:35+00:00",
+  "completed_at": "2026-11-11T06:03:41+00:00",
+  "error": null,
+  "outcome": "FULL",
+  "created_at": "2026-11-11T06:03:35+00:00",
+  "generator": "procedural-v2",
+  "license_gate_status": "DEVELOPMENT_ONLY",
+  "target_class": "erosion",
+  "class_id": 2,
+  "component": "blade",
+  "batch_seed": 42,
+  "class_source": {
+    "type": "approved_class_mapping",
+    "path": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\class_mapping.json",
+    "authoritative": true,
+    "approved_by": "Sravani Goddalla",
+    "mapping_hash": "2063e04f19b894615622501e7488cdd450d606ceaa7914ac5a28cae2c4ae8711"
+  },
+  "class_names": [
+    "crack",
+    "damage",
+    "erosion",
+    "corrosion",
+    "shoe mark"
+  ],
+  "source_dirs": [
+    "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592"
+  ],
+  "params": {
+    "crop_size": 1024,
+    "patch_size": 400,
+    "surface_window": 200,
+    "surface_tries": 150,
+    "other_component_overlap_max": 0.2,
+    "avoid_predicted_defects": true,
+    "label_alpha_threshold": 0.1,
+    "min_mask_pixels": 20,
+    "field_conditions": false,
+    "max_attempts": 8
+  },
+  "request": {
+    "generator": "procedural-v2",
+    "target_class": "erosion",
+    "component": "blade",
+    "quantity": 3,
+    "batch_seed": 42,
+    "development_only": true,
+    "source_dirs": [],
+    "field_conditions": false,
+    "max_attempts": null,
+    "purpose": "GENERATION",
+    "replicates_batch_id": null
+  },
+  "failures": [],
+  "updated_at": "2026-11-11T06:03:41+00:00"
+}

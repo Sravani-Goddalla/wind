@@ -1,0 +1,134 @@
+{
+  "frame": "vlcsnap-2025-09-30-16h39m25s311.png",
+  "partition": "eval",
+  "status": "HAS_LABELS",
+  "boxes_px": [
+    {
+      "class": "erosion",
+      "x1": 1.99,
+      "y1": 1991.93,
+      "x2": 130.59,
+      "y2": 2156.02
+    },
+    {
+      "class": "erosion",
+      "x1": 1.99,
+      "y1": 1753.26,
+      "x2": 115.64,
+      "y2": 1968.07
+    },
+    {
+      "class": "erosion",
+      "x1": 142.55,
+      "y1": 1803.98,
+      "x2": 232.27,
+      "y2": 1947.18
+    },
+    {
+      "class": "erosion",
+      "x1": 247.23,
+      "y1": 1803.98,
+      "x2": 310.03,
+      "y2": 1896.46
+    },
+    {
+      "class": "erosion",
+      "x1": 354.89,
+      "y1": 1863.65,
+      "x2": 426.67,
+      "y2": 1947.18
+    },
+    {
+      "class": "erosion",
+      "x1": 845.36,
+      "y1": 1777.13,
+      "x2": 926.11,
+      "y2": 1839.78
+    },
+    {
+      "class": "erosion",
+      "x1": 525.36,
+      "y1": 1627.96,
+      "x2": 707.79,
+      "y2": 1672.71
+    },
+    {
+      "class": "erosion",
+      "x1": 2376.57,
+      "y1": 831.38,
+      "x2": 2603.86,
+      "y2": 992.49
+    },
+    {
+      "class": "erosion",
+      "x1": 2618.82,
+      "y1": 29.83,
+      "x2": 2666.67,
+      "y2": 358.01
+    },
+    {
+      "class": "erosion",
+      "x1": 2621.81,
+      "y1": 393.81,
+      "x2": 2657.69,
+      "y2": 668.29
+    },
+    {
+      "class": "erosion",
+      "x1": 842.37,
+      "y1": 89.5,
+      "x2": 905.17,
+      "y2": 349.06
+    },
+    {
+      "class": "erosion",
+      "x1": 881.25,
+      "y1": 435.58,
+      "x2": 941.06,
+      "y2": 686.19
+    },
+    {
+      "class": "erosion",
+      "x1": 764.61,
+      "y1": 334.14,
+      "x2": 800.5,
+      "y2": 387.85
+    },
+    {
+      "class": "erosion",
+      "x1": 453.58,
+      "y1": 86.52,
+      "x2": 507.41,
+      "y2": 292.38
+    },
+    {
+      "class": "erosion",
+      "x1": 157.51,
+      "y1": 179.01,
+      "x2": 193.4,
+      "y2": 214.81
+    },
+    {
+      "class": "erosion",
+      "x1": 37.88,
+      "y1": 265.52,
+      "x2": 103.68,
+      "y2": 516.13
+    }
+  ],
+  "frame_sha256": "637689066f4f5a7cb711971ca7e2a9bfbb91e50e95134265103ca21e09f1a2df",
+  "label_sha256": "df0302e2d102fe6db79ba1253870a51405f4785b5564f28362951ca0b45ce1c8",
+  "label_status": "POC_HUMAN_LABEL",
+  "markers": [
+    "POC_HUMAN_LABEL",
+    "POC_DEMO_NOT_PRODUCTION"
+  ],
+  "reviewer": "sravani",
+  "label_validation": {
+    "validator": "gan.synthetic_labels.validate_yolo_text",
+    "status": "PASSED"
+  },
+  "authoritative": false,
+  "production_use_allowed": false,
+  "empty_label_means": "a human confirmed no defect (NOT verified-clean ground truth)"
+}

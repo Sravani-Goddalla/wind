@@ -1,0 +1,161 @@
+{
+    "image": "6f2abb9e8bfcaf5f6bb1cd1bb9840b27",
+    "total_detections": 15,
+    "counts": {
+        "corrosion": 8,
+        "erosion": 6,
+        "damage": 1
+    },
+    "detections": [
+        {
+            "class": "corrosion",
+            "confidence": 0.73,
+            "bbox": [
+                833,
+                95,
+                902,
+                351
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.67,
+            "bbox": [
+                866,
+                451,
+                935,
+                687
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.67,
+            "bbox": [
+                446,
+                80,
+                501,
+                298
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.64,
+            "bbox": [
+                25,
+                269,
+                100,
+                512
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.63,
+            "bbox": [
+                837,
+                888,
+                918,
+                976
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.36,
+            "bbox": [
+                756,
+                322,
+                795,
+                394
+            ]
+        },
+        {
+            "class": "erosion",
+            "confidence": 0.87,
+            "bbox": [
+                2458,
+                889,
+                2553,
+                955
+            ]
+        },
+        {
+            "class": "erosion",
+            "confidence": 0.77,
+            "bbox": [
+                2611,
+                619,
+                2642,
+                650
+            ]
+        },
+        {
+            "class": "erosion",
+            "confidence": 0.63,
+            "bbox": [
+                2617,
+                565,
+                2645,
+                615
+            ]
+        },
+        {
+            "class": "erosion",
+            "confidence": 0.6,
+            "bbox": [
+                2618,
+                501,
+                2648,
+                557
+            ]
+        },
+        {
+            "class": "erosion",
+            "confidence": 0.32,
+            "bbox": [
+                2617,
+                50,
+                2652,
+                251
+            ]
+        },
+        {
+            "class": "erosion",
+            "confidence": 0.3,
+            "bbox": [
+                2613,
+                46,
+                2656,
+                296
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.65,
+            "bbox": [
+                348,
+                1876,
+                420,
+                1928
+            ]
+        },
+        {
+            "class": "damage",
+            "confidence": 0.51,
+            "bbox": [
+                234,
+                1804,
+                307,
+                1889
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.26,
+            "bbox": [
+                817,
+                1751,
+                926,
+                1854
+            ]
+        }
+    ]
+}

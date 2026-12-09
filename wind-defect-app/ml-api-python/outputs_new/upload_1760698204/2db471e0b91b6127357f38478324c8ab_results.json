@@ -1,0 +1,29 @@
+{
+    "image": "2db471e0b91b6127357f38478324c8ab",
+    "total_detections": 2,
+    "counts": {
+        "erosion": 2
+    },
+    "detections": [
+        {
+            "class": "erosion",
+            "confidence": 0.66,
+            "bbox": [
+                2587,
+                429,
+                2637,
+                540
+            ]
+        },
+        {
+            "class": "erosion",
+            "confidence": 0.51,
+            "bbox": [
+                2659,
+                1793,
+                2686,
+                1898
+            ]
+        }
+    ]
+}

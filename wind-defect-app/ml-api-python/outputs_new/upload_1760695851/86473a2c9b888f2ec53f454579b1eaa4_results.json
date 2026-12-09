@@ -1,0 +1,140 @@
+{
+    "image": "86473a2c9b888f2ec53f454579b1eaa4",
+    "total_detections": 13,
+    "counts": {
+        "erosion": 3,
+        "corrosion": 10
+    },
+    "detections": [
+        {
+            "class": "erosion",
+            "confidence": 0.77,
+            "bbox": [
+                2222,
+                365,
+                2362,
+                408
+            ]
+        },
+        {
+            "class": "erosion",
+            "confidence": 0.42,
+            "bbox": [
+                2282,
+                922,
+                2297,
+                944
+            ]
+        },
+        {
+            "class": "erosion",
+            "confidence": 0.28,
+            "bbox": [
+                2382,
+                493,
+                2411,
+                554
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.82,
+            "bbox": [
+                1857,
+                1275,
+                1918,
+                1333
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.81,
+            "bbox": [
+                1984,
+                1264,
+                2035,
+                1347
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.8,
+            "bbox": [
+                1608,
+                1086,
+                1649,
+                1129
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.64,
+            "bbox": [
+                1506,
+                1207,
+                1556,
+                1225
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.53,
+            "bbox": [
+                1851,
+                1488,
+                1887,
+                1568
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.44,
+            "bbox": [
+                1859,
+                1343,
+                1891,
+                1449
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.4,
+            "bbox": [
+                1925,
+                1561,
+                1960,
+                1636
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.34,
+            "bbox": [
+                1910,
+                1561,
+                1960,
+                1639
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.28,
+            "bbox": [
+                1866,
+                1600,
+                1892,
+                1644
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.27,
+            "bbox": [
+                1852,
+                1286,
+                2005,
+                1450
+            ]
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+# SYNTHETIC data. Never use for evaluation or hold-out.
+path: C:\Users\sravani.goddalla\Downloads\wind-defect-app\wind-defect-app\ml-api-python\gan_data\synthetic\20261104_225826_e96ff7
+train: images
+val: images
+names:
+  0: crack
+  1: damage
+  2: erosion
+  3: corrosion
+  4: shoe mark

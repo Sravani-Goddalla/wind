@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "record": 1,
+  "experiment_id": "20261126T054254Z",
+  "imported_at": "2026-11-28T16:38:33+00:00",
+  "export_sha256": "55085aee8f3121b4bc16d7e102552c413163e9962bf90d0f5a845cba67c52c60",
+  "reviewer": "sravani",
+  "exported_at": "2026-11-28T15:59:44.839Z",
+  "decisions": [
+    {
+      "id": "CRP-79aa146738d60d87__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-79aa146738d60d87",
+      "decision": "ACCEPT_LABELS",
+      "notes": ""
+    },
+    {
+      "id": "CRP-8b7a40eeefa9c671__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-8b7a40eeefa9c671",
+      "decision": "ACCEPT_LABELS",
+      "notes": ""
+    },
+    {
+      "id": "CRP-a4f79ffcd0a06f0c__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-a4f79ffcd0a06f0c",
+      "decision": "ACCEPT_LABELS",
+      "notes": ""
+    },
+    {
+      "id": "CRP-b6d2769ee2a12f2f__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-b6d2769ee2a12f2f",
+      "decision": "ACCEPT_LABELS",
+      "notes": ""
+    },
+    {
+      "id": "CRP-cdcc15ae4953c66a__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-cdcc15ae4953c66a",
+      "decision": "ACCEPT_LABELS",
+      "notes": ""
+    },
+    {
+      "id": "CRP-f37e4af0079c5011__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-f37e4af0079c5011",
+      "decision": "ACCEPT_LABELS",
+      "notes": ""
+    },
+    {
+      "id": "CRP-fe9a88d8a2be5b89__cyclegan_demo_fakeB",
+      "source_crop_id": "CRP-fe9a88d8a2be5b89",
+      "decision": "ACCEPT_LABELS",
+      "notes": ""
+    }
+  ],
+  "accepted": [
+    "CRP-79aa146738d60d87__cyclegan_demo_fakeB",
+    "CRP-8b7a40eeefa9c671__cyclegan_demo_fakeB",
+    "CRP-a4f79ffcd0a06f0c__cyclegan_demo_fakeB",
+    "CRP-b6d2769ee2a12f2f__cyclegan_demo_fakeB",
+    "CRP-cdcc15ae4953c66a__cyclegan_demo_fakeB",
+    "CRP-f37e4af0079c5011__cyclegan_demo_fakeB",
+    "CRP-fe9a88d8a2be5b89__cyclegan_demo_fakeB"
+  ],
+  "corrected": [],
+  "rejected": [],
+  "final_usable": [
+    "CRP-79aa146738d60d87__cyclegan_demo_fakeB",
+    "CRP-8b7a40eeefa9c671__cyclegan_demo_fakeB",
+    "CRP-a4f79ffcd0a06f0c__cyclegan_demo_fakeB",
+    "CRP-b6d2769ee2a12f2f__cyclegan_demo_fakeB",
+    "CRP-cdcc15ae4953c66a__cyclegan_demo_fakeB",
+    "CRP-f37e4af0079c5011__cyclegan_demo_fakeB",
+    "CRP-fe9a88d8a2be5b89__cyclegan_demo_fakeB"
+  ],
+  "final_erosion_boxes": 10,
+  "model_b_scope": "AB_POC_MODEL_B_TRAINING_ONLY",
+  "experiment": "AB_POC_REAL_ONLY_VS_REAL_PLUS_GAN",
+  "purpose": "POC_DEMO_NOT_PRODUCTION",
+  "production_validated": false,
+  "production_use_allowed": false,
+  "authoritative": false,
+  "ground_truth": false,
+  "synthetic_in_evaluation": false
+}

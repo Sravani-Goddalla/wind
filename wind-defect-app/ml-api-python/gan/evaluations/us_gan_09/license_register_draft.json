@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "kind": "DRAFT_RECOMMENDATIONS_ONLY",
+  "generated_at": "2026-11-12T04:42:13+00:00",
+  "evidence_access_date": "2026-11-12",
+  "warning": "This file does not modify gan/generator_approvals.json. It proposes entries for owners to adopt after review. Nothing here is APPROVED because no external or internal approval evidence exists.",
+  "allowed_register_statuses": [
+    "APPROVED",
+    "NOT_APPROVED",
+    "RESEARCH_ONLY",
+    "UNKNOWN",
+    "INTERNAL_CODE_PENDING_PROJECT_APPROVAL"
+  ],
+  "generators": [
+    {
+      "key": "procedural-v2",
+      "recommended_register_status": "INTERNAL_CODE_PENDING_PROJECT_APPROVAL",
+      "note": "No change. Keep DEVELOPMENT_ONLY.",
+      "candidate": "C1",
+      "us_gan_09_assessment": "INTERNAL_APPROVAL_REQUIRED",
+      "approval_evidence": null
+    },
+    {
+      "key": "translation-v0",
+      "recommended_register_status": "UNKNOWN",
+      "note": "Keep UNKNOWN. A CycleGAN/pix2pix backend would need weights, dataset and Suzlon-data terms resolved first.",
+      "candidate": "C2/C3",
+      "us_gan_09_assessment": "PERMISSIVE_BUT_REVIEW_REQUIRED",
+      "approval_evidence": null
+    },
+    {
+      "key": "inpainting-v0",
+      "recommended_register_status": "UNKNOWN",
+      "note": "Keep UNKNOWN until one exact model passes the review template.",
+      "candidate": "C6/C7",
+      "us_gan_09_assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED",
+      "approval_evidence": null
+    }
+  ],
+  "tools": [
+    {
+      "key": "cyclegan",
+      "recommended_register_status": "UNKNOWN",
+      "note": "Software is BSD-style (review required); weights and datasets unresolved.",
+      "candidate": "C2",
+      "approval_evidence": null
+    },
+    {
+      "key": "pix2pix",
+      "recommended_register_status": "UNKNOWN",
+      "note": "Software is BSD-style (review required); weights and datasets unresolved.",
+      "candidate": "C3",
+      "approval_evidence": null
+    },
+    {
+      "key": "stylegan2-ada",
+      "recommended_register_status": "NOT_APPROVED",
+      "note": "Recommend recording as NOT_APPROVED: non-commercial licence (research or evaluation only).",
+      "candidate": "C4",
+      "approval_evidence": null
+    },
+    {
+      "key": "diffusers",
+      "recommended_register_status": "UNKNOWN",
+      "note": "Apache-2.0 library; needs internal open-source review. Library licence does not cover any model.",
+      "candidate": "C5",
+      "approval_evidence": null
+    },
+    {
+      "key": "stable-diffusion-inpainting-models",
+      "recommended_register_status": "UNKNOWN",
+      "note": "Model-specific; no model selected. Review each exact model ID separately.",
+      "candidate": "C7",
+      "approval_evidence": null
+    },
+    {
+      "key": "ultralytics",
+      "recommended_register_status": "UNKNOWN",
+      "note": "Observed AGPL-3.0 in installed metadata; legal review needed. Not a generator dependency.",
+      "candidate": "LOC-02",
+      "approval_evidence": null
+    },
+    {
+      "key": "model_weights",
+      "recommended_register_status": "UNKNOWN",
+      "note": "Project YOLO weights have no recorded provenance.",
+      "candidate": "LOC-03",
+      "approval_evidence": null
+    }
+  ],
+  "model_license_examples": [
+    {
+      "model_id": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+      "recommended_register_status": "UNKNOWN",
+      "us_gan_09_assessment": "BLOCKED_PENDING_LEGAL_REVIEW",
+      "approval_evidence": null
+    },
+    {
+      "model_id": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+      "recommended_register_status": "UNKNOWN",
+      "us_gan_09_assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED",
+      "approval_evidence": null
+    },
+    {
+      "model_id": "stabilityai/stable-diffusion-2-inpainting",
+      "recommended_register_status": "UNKNOWN",
+      "us_gan_09_assessment": "UNKNOWN",
+      "approval_evidence": null
+    },
+    {
+      "model_id": "black-forest-labs/FLUX.1-Fill-dev",
+      "recommended_register_status": "UNKNOWN",
+      "us_gan_09_assessment": "NON_COMMERCIAL",
+      "approval_evidence": null
+    }
+  ],
+  "upgrade_to_approved_requires": [
+    "approved_by",
+    "approved_at",
+    "evidence reference",
+    "completed model_review_template.json for any model",
+    "legal review conclusion",
+    "client data-processing approval"
+  ]
+}

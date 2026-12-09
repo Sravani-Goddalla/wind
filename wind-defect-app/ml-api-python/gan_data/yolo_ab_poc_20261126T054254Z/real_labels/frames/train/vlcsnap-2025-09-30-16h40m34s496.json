@@ -1,0 +1,106 @@
+{
+  "frame": "vlcsnap-2025-09-30-16h40m34s496.png",
+  "partition": "train",
+  "status": "HAS_LABELS",
+  "boxes_px": [
+    {
+      "class": "erosion",
+      "x1": 1141.24,
+      "y1": 1194.69,
+      "x2": 1214.45,
+      "y2": 1318.28
+    },
+    {
+      "class": "erosion",
+      "x1": 1107.45,
+      "y1": 1447.49,
+      "x2": 1158.13,
+      "y2": 1728.38
+    },
+    {
+      "class": "erosion",
+      "x1": 2656.07,
+      "y1": 307.09,
+      "x2": 2853.17,
+      "y2": 425.06
+    },
+    {
+      "class": "erosion",
+      "x1": 2915.12,
+      "y1": 3.73,
+      "x2": 3027.74,
+      "y2": 82.38
+    },
+    {
+      "class": "erosion",
+      "x1": 3376.89,
+      "y1": 82.38,
+      "x2": 3455.73,
+      "y2": 250.91
+    },
+    {
+      "class": "erosion",
+      "x1": 2796.86,
+      "y1": 700.33,
+      "x2": 2886.96,
+      "y2": 823.92
+    },
+    {
+      "class": "erosion",
+      "x1": 3298.05,
+      "y1": 576.74,
+      "x2": 3376.89,
+      "y2": 632.92
+    },
+    {
+      "class": "erosion",
+      "x1": 3461.36,
+      "y1": 1071.1,
+      "x2": 3512.04,
+      "y2": 1604.79
+    },
+    {
+      "class": "erosion",
+      "x1": 2532.19,
+      "y1": 902.57,
+      "x2": 2588.5,
+      "y2": 1295.81
+    },
+    {
+      "class": "erosion",
+      "x1": 2656.07,
+      "y1": 722.8,
+      "x2": 2729.28,
+      "y2": 975.6
+    },
+    {
+      "class": "erosion",
+      "x1": 2774.33,
+      "y1": 1110.43,
+      "x2": 2847.54,
+      "y2": 1447.49
+    },
+    {
+      "class": "erosion",
+      "x1": 2290.04,
+      "y1": 284.62,
+      "x2": 2368.88,
+      "y2": 425.06
+    }
+  ],
+  "frame_sha256": "7b9e6ee66743dadab9ca1d2dda7465afd9f141e1b8a84c142d5e304e34612ef1",
+  "label_sha256": "e0e4957bdd012467d04c1e03b5428450476d5582b83f7bcc515afae84d700e10",
+  "label_status": "POC_HUMAN_LABEL",
+  "markers": [
+    "POC_HUMAN_LABEL",
+    "POC_DEMO_NOT_PRODUCTION"
+  ],
+  "reviewer": "sravani",
+  "label_validation": {
+    "validator": "gan.synthetic_labels.validate_yolo_text",
+    "status": "PASSED"
+  },
+  "authoritative": false,
+  "production_use_allowed": false,
+  "empty_label_means": "a human confirmed no defect (NOT verified-clean ground truth)"
+}

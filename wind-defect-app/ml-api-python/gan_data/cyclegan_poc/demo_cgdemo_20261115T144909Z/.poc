@@ -1,0 +1,9 @@
+{
+  "poc": true,
+  "purpose": "DEMO_EXPERIMENT_ONLY",
+  "stage": "CYCLEGAN_CLIENT_DEMO",
+  "data_classification": "POC_SYNTHETIC_WORKING_DATA",
+  "not_ground_truth": true,
+  "not_training_data_for_production": true,
+  "not_evaluation_data": true
+}

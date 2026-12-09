@@ -1,0 +1,6 @@
+{
+  "poc": true,
+  "data_classification": "POC_SYNTHETIC_WORKING_DATA",
+  "stage": "STAGE_1_ENVIRONMENT_RECORD",
+  "status": "POC_ONLY"
+}

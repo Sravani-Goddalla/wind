@@ -1,0 +1,129 @@
+{
+  "overall": "PASS",
+  "gap_s": 5.0,
+  "n_train": 24,
+  "n_eval": 12,
+  "checks": [
+    {
+      "id": "L1",
+      "name": "no frame in both train and evaluation",
+      "status": "PASS",
+      "kind": "HARD",
+      "detail": {
+        "overlap": []
+      }
+    },
+    {
+      "id": "L2",
+      "name": "no byte-identical frame across the two sets",
+      "status": "PASS",
+      "kind": "HARD",
+      "detail": {
+        "duplicates": []
+      }
+    },
+    {
+      "id": "L3",
+      "name": "train<->evaluation time gap >= 5.0 s",
+      "status": "PASS",
+      "kind": "HARD",
+      "detail": {
+        "min_gap_s": 5.439
+      }
+    },
+    {
+      "id": "L4",
+      "name": "no evaluation frame is a GAN source frame",
+      "status": "PASS",
+      "kind": "HARD",
+      "detail": {
+        "offenders": []
+      }
+    },
+    {
+      "id": "L5",
+      "name": "evaluation frames >= 5.0 s from every GAN source frame",
+      "status": "PASS",
+      "kind": "HARD",
+      "detail": {
+        "min_gap_s": 5.197
+      }
+    },
+    {
+      "id": "L6",
+      "name": "no evaluation frame supplied a CycleGAN training or inference crop",
+      "status": "PASS",
+      "kind": "HARD",
+      "detail": {
+        "offenders": []
+      }
+    },
+    {
+      "id": "L7",
+      "name": "evaluation frames >= 5.0 s from every CycleGAN erosion-crop frame (the generator learned erosion from those)",
+      "status": "PASS",
+      "kind": "HARD",
+      "detail": {
+        "min_gap_s": 5.439
+      }
+    },
+    {
+      "id": "L8",
+      "name": "no GAN source frame in the real training set (keeps the real portion independent of the GAN inputs)",
+      "status": "PASS",
+      "kind": "HARD",
+      "detail": {
+        "offenders": []
+      }
+    },
+    {
+      "id": "L9",
+      "name": "no selected real frame is a known synthetic image (exact SHA-256)",
+      "status": "PASS",
+      "kind": "HARD",
+      "detail": {
+        "offenders": []
+      }
+    },
+    {
+      "id": "L10",
+      "name": "no GAN / synthetic image can be in the evaluation set (the evaluation set is built from original frames only)",
+      "status": "PASS",
+      "kind": "HARD",
+      "detail": {
+        "evaluation_source": "original full-resolution frames"
+      }
+    },
+    {
+      "id": "L11",
+      "name": "no near-duplicate pair across train/evaluation (dHash distance > 8 bits)",
+      "status": "PASS",
+      "kind": "SOFT",
+      "detail": {
+        "min_bits": 9,
+        "closest_pair": [
+          [
+            "vlcsnap-2025-09-30-16h40m01s080.png",
+            "vlcsnap-2025-09-30-16h39m37s036.png"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "L12",
+      "name": "model suggestions / the 79 model-generated YOLO files are not used",
+      "status": "PASS",
+      "kind": "HARD",
+      "detail": {
+        "suggestions_read": false,
+        "suggestion_label_files_read": false,
+        "blade_prior": "derived from the existence of a crop-review candidate (placement used model blade hints); a visibility prior for frame choice ONLY, never a label"
+      }
+    }
+  ],
+  "caveats": [
+    "All frames come from ONE turbine and ONE 134.5 s clip: independence is temporal, not across turbines.",
+    "The CycleGAN was trained on crops from frames between 4.0 s and 102.9 s: the generator has seen (unlabelled) content from the training half of the clip. Evaluation frames avoid every frame that supplied a crop.",
+    "Neighbouring video frames are about 1.4 s apart and nearly identical; the 5 s rule is a proxy for independence."
+  ]
+}

@@ -1,0 +1,70 @@
+﻿{
+    "original_79_images":  {
+                               "path":  "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592",
+                               "mode":  "content",
+                               "files":  79,
+                               "bytes":  673473599,
+                               "digest":  "9A422765ABEBA739359977089E7C279B5DBB2993CDE35109428DBE0B547D1FBD"
+                           },
+    "annotation_workspace":  {
+                                 "path":  "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation",
+                                 "mode":  "content",
+                                 "files":  350,
+                                 "bytes":  59061972,
+                                 "digest":  "5E4253C9287E7666D90D268C186997940AB37FF14CEA559765FDF22990815CC9"
+                             },
+    "annotation_audit_log_dir":  {
+                                     "path":  "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\audit",
+                                     "mode":  "content",
+                                     "files":  1,
+                                     "bytes":  10705,
+                                     "digest":  "829132B551FAD5F1FA2AB6C916D6D51E1A6DE1FDFEC0A5C70BD32BD4179FF7BA"
+                                 },
+    "annotation_suggestions":  {
+                                   "path":  "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions",
+                                   "mode":  "content",
+                                   "files":  79,
+                                   "bytes":  565917,
+                                   "digest":  "B44F3F6E9102EB3B72FC8FBD81092BDBA76C1A0FBA35F0A616C71A136D928194"
+                               },
+    "synthetic_batches_v1_v2":  {
+                                    "path":  "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\synthetic",
+                                    "mode":  "content",
+                                    "files":  367,
+                                    "bytes":  33847337,
+                                    "digest":  "46D534030FB9266BCDA91DB5BFFF15D11C3AEA6BE61585DDDC53713FC75A3991"
+                                },
+    "gan_data_audit":  {
+                           "path":  "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\audit",
+                           "mode":  "content",
+                           "files":  1860,
+                           "bytes":  37881889,
+                           "digest":  "2A798B1D31449AC1F1C0294EC19F548C4812EDE3448CD858539EFE2088CFDF4D"
+                       },
+    "gan_data_curation":  {
+                              "path":  "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\curation",
+                              "mode":  "content",
+                              "files":  1,
+                              "bytes":  54879,
+                              "digest":  "53480F6ADD6C1480A67484F85B19C42A91C3416BBFB73997F6C615B824418B6D"
+                          },
+    "stage0_smoke_001":  {
+                             "path":  "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\cyclegan_poc\\stage0_smoke_001",
+                             "mode":  "content",
+                             "files":  18,
+                             "bytes":  369532,
+                             "digest":  "DCCC07C84DF91B5578BF71CB926FF96412A28A92D60435EB40CFA9BFB513AE65"
+                         },
+    "python314_tree":  {
+                           "path":  "C:\\Python314",
+                           "mode":  "meta",
+                           "files":  4862,
+                           "bytes":  155245973,
+                           "digest":  "4E386EDD25EF58938A3125455AF93F9819EB34EAE8CB820B71A9825FBA10A6BE"
+                       },
+    "generator_approvals_json_sha256":  "53C6342F9E34299519BC10E34D50E2E1959BA92DEC0122D92205D4A01EEB760F",
+    "python314_exe_sha256":  "3ADBBF2AF609E206E3CA18CD55FC7C4B52F5C8BB8218DD99FD5A9E50D7A193CD",
+    "python314_pip_list_sha256":  "2DF82615E9A5C0C8D571938DBE14F461C81DFD1ACF45F63A5CFF3311817DD001",
+    "python314_pip_list_count":  101,
+    "python314_version":  "Python 3.14.5"
+}

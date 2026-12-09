@@ -1,0 +1,3166 @@
+{
+  "schema_version": 1,
+  "task": "US-GAN-09",
+  "title": "Tools and licensing evaluation for GAN/diffusion-based synthetic defect generation",
+  "generated_at": "2026-11-12T04:42:13+00:00",
+  "evidence_access_date": "2026-11-12",
+  "disclaimer": "Documentation and research only. Legal review is NOT complete. No tool, model, weight or generator is approved. US-GAN-09 is NOT complete. Open-source software licences are not treated as approval of model weights, training data or generated outputs.",
+  "status": {
+    "us_gan_09_complete": false,
+    "legal_review_complete": false,
+    "any_candidate_approved": false,
+    "outcome": "NO PRODUCTION GENERATOR CAN CURRENTLY BE APPROVED"
+  },
+  "project_state": [
+    "Python 3.14.5; PyTorch 2.12.0+cpu; CUDA unavailable (LOC-02).",
+    "79 real source images. No authoritative YOLO annotations, no verified healthy-versus-defective split, no paired images, no locked real hold-out (LOC-06).",
+    "Component values are model-predicted hints only; one image has a human decision, the rest are pending review (LOC-06).",
+    "procedural-v2 foundation implemented; its smoke batches are DEVELOPMENT_ONLY (LOC-03, LOC-04).",
+    "The 110 procedural-v1 images are QUARANTINED_LEGACY.",
+    "CycleGAN, pix2pix, StyleGAN and diffusion code, libraries and weights are not installed (LOC-02).",
+    "Approval register: nothing is APPROVED (LOC-03). 226 tests passed before this task."
+  ],
+  "assessment_values": [
+    "PERMISSIVE_BUT_REVIEW_REQUIRED",
+    "NON_COMMERCIAL",
+    "MODEL_SPECIFIC_REVIEW_REQUIRED",
+    "UNKNOWN",
+    "INTERNAL_APPROVAL_REQUIRED",
+    "NOT_SUITABLE_FOR_CLIENT_PRODUCTION",
+    "BLOCKED_PENDING_LEGAL_REVIEW"
+  ],
+  "weights": {
+    "license_client": 0.25,
+    "controllability_labels": 0.2,
+    "realism": 0.15,
+    "data_readiness": 0.15,
+    "integration": 0.1,
+    "runtime": 0.1,
+    "reproducibility_audit": 0.05
+  },
+  "weights_total": 1.0,
+  "factor_groups": {
+    "license_client": [
+      "F18"
+    ],
+    "controllability_labels": [
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F07",
+      "F11"
+    ],
+    "realism": [
+      "F10"
+    ],
+    "data_readiness": [
+      "F01",
+      "F02",
+      "F16",
+      "F17"
+    ],
+    "integration": [
+      "F15"
+    ],
+    "runtime": [
+      "F12",
+      "F13",
+      "F14"
+    ],
+    "reproducibility_audit": [
+      "F08",
+      "F09",
+      "F19"
+    ]
+  },
+  "factors": [
+    {
+      "id": "F01",
+      "key": "compat_79_real_images",
+      "name": "Compatibility with the 79 available real images",
+      "group": "data"
+    },
+    {
+      "id": "F02",
+      "key": "no_paired_data",
+      "name": "Ability to work without paired data",
+      "group": "data"
+    },
+    {
+      "id": "F03",
+      "key": "target_defect_class",
+      "name": "Ability to target a selected defect class",
+      "group": "control"
+    },
+    {
+      "id": "F04",
+      "key": "component_placement",
+      "name": "Component-specific placement",
+      "group": "control"
+    },
+    {
+      "id": "F05",
+      "key": "geometry_preservation",
+      "name": "Preservation of source blade/tower geometry",
+      "group": "control"
+    },
+    {
+      "id": "F06",
+      "key": "mask_generation",
+      "name": "Mask generation",
+      "group": "control"
+    },
+    {
+      "id": "F07",
+      "key": "auto_yolo_labels",
+      "name": "Automatic YOLO label generation",
+      "group": "control"
+    },
+    {
+      "id": "F08",
+      "key": "deterministic_generation",
+      "name": "Deterministic generation",
+      "group": "repro"
+    },
+    {
+      "id": "F09",
+      "key": "reproducibility",
+      "name": "Reproducibility (end to end, including any training)",
+      "group": "repro"
+    },
+    {
+      "id": "F10",
+      "key": "visual_realism",
+      "name": "Expected visual realism",
+      "group": "realism"
+    },
+    {
+      "id": "F11",
+      "key": "controllability",
+      "name": "Controllability",
+      "group": "control"
+    },
+    {
+      "id": "F12",
+      "key": "cpu_feasibility",
+      "name": "CPU feasibility",
+      "group": "runtime"
+    },
+    {
+      "id": "F13",
+      "key": "gpu_requirement",
+      "name": "GPU requirement (5 = no GPU needed)",
+      "group": "runtime"
+    },
+    {
+      "id": "F14",
+      "key": "python314_compat",
+      "name": "Python 3.14 compatibility",
+      "group": "runtime"
+    },
+    {
+      "id": "F15",
+      "key": "integration_effort",
+      "name": "Integration effort with the gan/ interface (5 = easiest)",
+      "group": "integration"
+    },
+    {
+      "id": "F16",
+      "key": "training_data_requirement",
+      "name": "Training-data requirement (5 = none required)",
+      "group": "data"
+    },
+    {
+      "id": "F17",
+      "key": "rare_class_suitability",
+      "name": "Suitability for rare defect classes",
+      "group": "data"
+    },
+    {
+      "id": "F18",
+      "key": "licence_suitability",
+      "name": "Licence suitability for client production",
+      "group": "license"
+    },
+    {
+      "id": "F19",
+      "key": "auditability_provenance",
+      "name": "Auditability and provenance",
+      "group": "repro"
+    }
+  ],
+  "eligibility_rules": [
+    "R1  A blocker with prohibits_client_production=true => NOT_RECOMMENDED when the weighted score is below 3.0, otherwise RESEARCH_ONLY.",
+    "R2  A row that is not a generator by itself (a library or an unselected model class) => RESEARCH_ONLY.",
+    "R3  An executable internal generator with visual realism (F10) below 3 => DEVELOPMENT_ONLY.",
+    "R4  Weighted score below 3.0 => NOT_RECOMMENDED.",
+    "R5  Visual realism (F10) below 3 => RESEARCH_ONLY.",
+    "R6  Weighted score >= 3.0, F10 >= 3 and licence suitability (F18) >= 2 => PRODUCTION_CANDIDATE_PENDING_APPROVAL, i.e. eligible_use_if_blockers_cleared.",
+    "CAP Any open LEGAL, LICENSE, PRIVACY or DATA blocker caps eligible_use_now at DEVELOPMENT_ONLY for an executable internal generator and at RESEARCH_ONLY for everything else. A high score never overrides a blocker.",
+    "The 3.0 threshold is the midpoint of the 1-5 scale, a screening convention, not a measured performance limit."
+  ],
+  "eligible_use_order": [
+    "NOT_RECOMMENDED",
+    "RESEARCH_ONLY",
+    "DEVELOPMENT_ONLY",
+    "PRODUCTION_CANDIDATE_PENDING_APPROVAL"
+  ],
+  "screening_threshold": 3.0,
+  "sources": {
+    "SRC-01": {
+      "type": "external",
+      "url": "https://api.github.com/repos/junyanz/pytorch-CycleGAN-and-pix2pix",
+      "title": "GitHub repository metadata: junyanz/pytorch-CycleGAN-and-pix2pix",
+      "owner": "junyanz (GitHub user)",
+      "kind": "maintenance",
+      "supports": [
+        "repository owner is the GitHub user junyanz",
+        "GitHub licence detection returns spdx_id NOASSERTION (key 'other')",
+        "pushed_at 2025-08-06T17:58:38Z",
+        "archived = false",
+        "default branch master"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-02": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/junyanz/pytorch-CycleGAN-and-pix2pix/master/LICENSE",
+      "title": "LICENSE file of the official CycleGAN / pix2pix repository",
+      "owner": "junyanz",
+      "kind": "software",
+      "supports": [
+        "composite file: BSD-style conditions for CycleGAN (Zhu & Park 2017), pix2pix (Isola & Zhu 2016) and DCGAN (Facebook 2015)",
+        "redistribution: retain copyright notice, conditions and disclaimer (source); reproduce them in documentation (binary)",
+        "DCGAN section adds: Facebook's name may not be used to endorse derived products",
+        "no commercial-use restriction, patent clause or trademark clause is stated in the text read",
+        "as fetched, the pix2pix block lists the two conditions but not the warranty-disclaimer paragraph"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-03": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/junyanz/pytorch-CycleGAN-and-pix2pix/master/README.md",
+      "title": "README of the official CycleGAN / pix2pix repository",
+      "owner": "junyanz",
+      "kind": "software",
+      "supports": [
+        "2025 update: code supports Python 3.11 and PyTorch 2.4; works well with PyTorch 2.4+",
+        "prerequisites: Linux or macOS; Python 3; CPU or NVIDIA GPU + CUDA/CuDNN",
+        "optional Weights & Biases logging via --use_wandb",
+        "pretrained models and datasets are fetched by download scripts",
+        "points to img2img-turbo (separate repository built on a pre-trained Stable Diffusion-Turbo model)",
+        "official citations: CycleGAN (ICCV 2017) and pix2pix (CVPR 2017)"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-04": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/junyanz/pytorch-CycleGAN-and-pix2pix/master/environment.yml",
+      "title": "environment.yml of the official CycleGAN / pix2pix repository",
+      "owner": "junyanz",
+      "kind": "runtime",
+      "supports": [
+        "pins python=3.11, pytorch=2.4.0, torchvision=0.19.0, pytorch-cuda=12.1",
+        "pip dependencies include wandb>=0.16.0, dominate, Pillow"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-05": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/junyanz/pytorch-CycleGAN-and-pix2pix/master/scripts/download_cyclegan_model.sh",
+      "title": "Pretrained CycleGAN weight download script",
+      "owner": "junyanz",
+      "kind": "model_weight",
+      "supports": [
+        "pretrained weights are fetched over plain HTTP from efrosgans.eecs.berkeley.edu with wget",
+        "the script states no licence or terms for the weights"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-06": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/junyanz/pytorch-CycleGAN-and-pix2pix/master/docs/datasets.md",
+      "title": "Dataset documentation of the official CycleGAN / pix2pix repository",
+      "owner": "junyanz",
+      "kind": "training_data",
+      "supports": [
+        "example datasets are third-party (ImageNet, Flickr, WikiArt, CMP Facades, Cityscapes, ...)",
+        "Cityscapes cannot be provided directly 'due to license issue'",
+        "unpaired data = folders trainA and trainB; paired data = same-size same-name images in A and B",
+        "method is not expected to work on arbitrary domain pairs (cats<->dogs fails)"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-07": {
+      "type": "external",
+      "url": "https://api.github.com/repos/NVlabs/stylegan2-ada-pytorch",
+      "title": "GitHub repository metadata: NVlabs/stylegan2-ada-pytorch",
+      "owner": "NVlabs (GitHub organisation)",
+      "kind": "maintenance",
+      "supports": [
+        "repository owner is the NVlabs organisation",
+        "GitHub licence detection returns NOASSERTION",
+        "pushed_at 2024-05-10T18:13:37Z",
+        "archived = false",
+        "default branch main"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-08": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/NVlabs/stylegan2-ada-pytorch/main/LICENSE.txt",
+      "title": "NVIDIA Source Code License for StyleGAN2 with ADA (LICENSE.txt)",
+      "owner": "NVIDIA Corporation",
+      "kind": "software",
+      "supports": [
+        "Section 3.3: the Work and derivative works may only be used or intended for use non-commercially",
+        "'non-commercially' means for research or evaluation purposes only; NVIDIA and affiliates may use it commercially",
+        "Section 3.1: redistribute only under this licence with a complete copy and unmodified notices",
+        "Section 3.4: patent-claim termination; 3.5: no trademark rights; 3.6: termination on violation",
+        "Copyright (c) 2021, NVIDIA Corporation"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-09": {
+      "type": "external",
+      "url": "https://nvlabs.github.io/stylegan2-ada-pytorch/license.html",
+      "title": "Published licence page referenced by the README",
+      "owner": "NVIDIA Corporation",
+      "kind": "software",
+      "supports": [
+        "same non-commercial use limitation as LICENSE.txt (Section 3.3)"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-10": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/NVlabs/stylegan2-ada-pytorch/main/README.md",
+      "title": "README of the official StyleGAN2-ADA PyTorch repository",
+      "owner": "NVlabs",
+      "kind": "software",
+      "supports": [
+        "business inquiries are directed to the NVIDIA Research Licensing form (https://www.nvidia.com/en-us/research/inquiries/)",
+        "requirements: 1-8 high-end NVIDIA GPUs with at least 12 GB memory; 64-bit Python 3.7 and PyTorch 1.7.1; CUDA toolkit 11.0 or later",
+        "custom PyTorch extensions compiled on the fly with NVCC (Visual Studio needed on Windows)",
+        "paper abstract: good results with 'only a few thousand training images'",
+        "pretrained networks are .pkl pickles hosted on nvlabs-fi-cdn.nvidia.com; README states no weight licence",
+        "class-conditional training needs a labelled dataset (--cond=1)",
+        "described as a research reference implementation and 'one-time code drop'; outside pull requests are not accepted",
+        "official citation: Karras et al., NeurIPS 2020"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-11": {
+      "type": "external",
+      "url": "https://api.github.com/repos/huggingface/diffusers",
+      "title": "GitHub repository metadata: huggingface/diffusers",
+      "owner": "huggingface (GitHub organisation)",
+      "kind": "maintenance",
+      "supports": [
+        "licence detected as Apache-2.0 (spdx Apache-2.0)",
+        "pushed_at 2026-11-12T03:21:35Z",
+        "archived = false"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-12": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/huggingface/diffusers/main/LICENSE",
+      "title": "LICENSE of Hugging Face Diffusers",
+      "owner": "Hugging Face",
+      "kind": "software",
+      "supports": [
+        "Apache License, Version 2.0",
+        "Section 3: express patent licence with termination on patent litigation",
+        "Section 4: redistribution needs a copy of the licence, change notices, retained notices and NOTICE text",
+        "this licence covers the library only; it says nothing about model weights"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-13": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/huggingface/diffusers/main/setup.py",
+      "title": "setup.py of Diffusers (main, version 0.42.0.dev0)",
+      "owner": "Hugging Face",
+      "kind": "runtime",
+      "supports": [
+        "python_requires >= 3.11.0 on main",
+        "classifiers list Python 3.11 up to the running interpreter (no static 3.14 statement)"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-14": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/huggingface/diffusers/main/docs/source/en/installation.md",
+      "title": "Diffusers installation documentation",
+      "owner": "Hugging Face",
+      "kind": "runtime",
+      "supports": [
+        "docs state 'Python 3.10+' and 'tested with PyTorch 2.6+' (differs from setup.py on main)",
+        "runs on any PyTorch-supported accelerator, including cpu",
+        "model weights are downloaded from the Hub into a cache (HF_HOME / HF_HUB_CACHE)"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-15": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/huggingface/diffusers/main/README.md",
+      "title": "README of Diffusers",
+      "owner": "Hugging Face",
+      "kind": "software",
+      "supports": [
+        "from_pretrained loads 'any pretrained diffusion model' (30,000+ Hub checkpoints): models are separate artifacts",
+        "official citation: von Platen et al. 2022, GitHub repository"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-16": {
+      "type": "external",
+      "url": "https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables",
+      "title": "huggingface_hub environment variables",
+      "owner": "Hugging Face",
+      "kind": "privacy",
+      "supports": [
+        "HF_HUB_OFFLINE=1: no HTTP calls to the Hub, cached files only",
+        "HF_HUB_DISABLE_TELEMETRY=1 and DO_NOT_TRACK disable telemetry in HF libraries including diffusers",
+        "telemetry is on by default for HF libraries",
+        "HF_HUB_DISABLE_IMPLICIT_TOKEN=1 stops the access token being sent on every request"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-17": {
+      "type": "external",
+      "url": "https://huggingface.co/api/models/sd-legacy/stable-diffusion-inpainting",
+      "title": "Hub metadata for the SD 1.5 inpainting repository (alias resolves to stable-diffusion-v1-5/stable-diffusion-inpainting)",
+      "owner": "stable-diffusion-v1-5 (Hub organisation)",
+      "kind": "model_weight",
+      "supports": [
+        "licence tag creativeml-openrail-m",
+        "revision sha 8a4288a76071f7280aedbdb3253bdb9e9d5d84bb, lastModified 2024-09-06",
+        "not gated",
+        "repository contains .ckpt and .bin pickle files as well as safetensors",
+        "the model ID returned differs from the ID requested (organisation/ID changed)"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-18": {
+      "type": "external",
+      "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-inpainting/raw/main/README.md",
+      "title": "Model card: SD 1.5 inpainting",
+      "owner": "stable-diffusion-v1-5 (Hub organisation)",
+      "kind": "model_weight",
+      "supports": [
+        "card calls itself a mirror of the deprecated runwayml repository and not affiliated with RunwayML",
+        "'Direct Use': the model is intended for research purposes only",
+        "training data: LAION-2B (en) subsets; LAION-5B 'contains adult material and is not fit for product use without additional safety mechanisms'",
+        "no deduplication of training data; memorisation observed",
+        "'does not achieve perfect photorealism'; the autoencoding part is lossy",
+        "cites the latent-diffusion paper (CVPR 2022)"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-19": {
+      "type": "external",
+      "url": "https://huggingface.co/runwayml/stable-diffusion-inpainting/raw/main/README.md",
+      "title": "Model card served at the old runwayml path",
+      "owner": "Hub (mirror notice)",
+      "kind": "model_weight",
+      "supports": [
+        "serves the same mirror card as SRC-18, evidence that Hub model IDs and owners are not stable identifiers"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-20": {
+      "type": "external",
+      "url": "https://huggingface.co/spaces/CompVis/stable-diffusion-license/raw/main/license.txt",
+      "title": "CreativeML Open RAIL-M licence text (22 August 2022)",
+      "owner": "CompVis / Rombach & Esser",
+      "kind": "model_weight",
+      "supports": [
+        "'Derivatives of the Model' includes models trained with synthetic data generated by the Model",
+        "Distribution includes providing the Model as a hosted service",
+        "Attachment A use restrictions must be passed on to users of the Model and its derivatives",
+        "Section 6: licensor claims no rights in Output; user is accountable for Output",
+        "Section 7: licensor may restrict or update the Model remotely; user must make reasonable efforts to use the latest version",
+        "'Data' used to train the Model is not licensed under this licence"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-21": {
+      "type": "external",
+      "url": "https://huggingface.co/api/models/diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+      "title": "Hub metadata for an SDXL inpainting fine-tune",
+      "owner": "diffusers (Hub organisation)",
+      "kind": "model_weight",
+      "supports": [
+        "licence tag openrail++",
+        "base model stabilityai/stable-diffusion-xl-base-1.0 (fine-tune)",
+        "revision sha 115134f363124c53c7d878647567d04daf26e41e, lastModified 2023-09-03",
+        "licence text not read in this run"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-22": {
+      "type": "external",
+      "url": "https://huggingface.co/api/models/black-forest-labs/FLUX.1-Fill-dev",
+      "title": "Hub metadata for FLUX.1 Fill dev",
+      "owner": "black-forest-labs (Hub organisation)",
+      "kind": "model_weight",
+      "supports": [
+        "licence 'other', licence_name flux-1-dev-non-commercial-license",
+        "gated: auto; acceptable use policy referenced",
+        "11,902,391,360 BF16 parameters in the safetensors summary",
+        "revision sha 358293da0354175698b67ec8299acf928313a78a"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-23": {
+      "type": "external",
+      "url": "https://huggingface.co/api/models/stabilityai/stable-diffusion-2-inpainting",
+      "title": "Hub metadata for stabilityai/stable-diffusion-2-inpainting",
+      "owner": "stabilityai (Hub organisation)",
+      "kind": "model_weight",
+      "supports": [],
+      "accessed": "2026-11-12",
+      "access_status": "HTTP_401_UNAUTHORIZED",
+      "note": "Could not be read without authentication. Licence, revision and gating are UNKNOWN."
+    },
+    "SRC-24": {
+      "type": "external",
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-2-inpainting/raw/main/README.md",
+      "title": "Model card for stabilityai/stable-diffusion-2-inpainting",
+      "owner": "stabilityai (Hub organisation)",
+      "kind": "model_weight",
+      "supports": [],
+      "accessed": "2026-11-12",
+      "access_status": "HTTP_401_UNAUTHORIZED",
+      "note": "Could not be read without authentication. Not reviewed."
+    },
+    "SRC-25": {
+      "type": "external",
+      "url": "https://huggingface.co/black-forest-labs/FLUX.1-Fill-dev/raw/main/LICENSE.md",
+      "title": "Licence text of FLUX.1 Fill dev",
+      "owner": "black-forest-labs (Hub organisation)",
+      "kind": "model_weight",
+      "supports": [],
+      "accessed": "2026-11-12",
+      "access_status": "HTTP_401_UNAUTHORIZED",
+      "note": "Gated. Licence text not read; the non-commercial conclusion rests on the licence name in SRC-22 only."
+    },
+    "SRC-26": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/pytorch/pytorch/main/RELEASE.md",
+      "title": "PyTorch release compatibility matrix",
+      "owner": "PyTorch (Linux Foundation)",
+      "kind": "runtime",
+      "supports": [
+        "PyTorch 2.12: Python >=3.10 and <=3.14 (3.14t experimental); stable CUDA 12.6 and 13.0, experimental 13.2",
+        "PyTorch 2.13/2.14: Python up to 3.15; 2.15: Python >=3.11, stable CUDA 13.2",
+        "PyTorch 2.4: Python >=3.8 and <=3.12; 2.6-2.8: Python up to 3.13",
+        "Linux wheels are manylinux2014; Windows x86_64 supported"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "SRC-27": {
+      "type": "external",
+      "url": "https://arxiv.org/pdf/1703.10593.pdf",
+      "title": "CycleGAN paper (Zhu, Park, Isola, Efros, ICCV 2017)",
+      "owner": "authors / arXiv",
+      "kind": "citation",
+      "supports": [
+        "official citation for CycleGAN, linked from SRC-03"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "CITED_NOT_OPENED",
+      "note": "Link taken from SRC-03; paper not opened in this run."
+    },
+    "SRC-28": {
+      "type": "external",
+      "url": "https://arxiv.org/pdf/1611.07004.pdf",
+      "title": "pix2pix paper (Isola, Zhu, Zhou, Efros, CVPR 2017)",
+      "owner": "authors / arXiv",
+      "kind": "citation",
+      "supports": [
+        "official citation for pix2pix, linked from SRC-03"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "CITED_NOT_OPENED",
+      "note": "Link taken from SRC-03; paper not opened in this run."
+    },
+    "SRC-29": {
+      "type": "external",
+      "url": "https://arxiv.org/abs/2006.06676",
+      "title": "StyleGAN2-ADA paper (Karras et al., NeurIPS 2020)",
+      "owner": "authors / arXiv",
+      "kind": "citation",
+      "supports": [
+        "official citation for StyleGAN2-ADA, linked from SRC-10"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "CITED_NOT_OPENED",
+      "note": "Link taken from SRC-10; paper not opened in this run."
+    },
+    "SRC-30": {
+      "type": "external",
+      "url": "https://arxiv.org/abs/2112.10752",
+      "title": "Latent diffusion paper (Rombach et al., CVPR 2022)",
+      "owner": "authors / arXiv",
+      "kind": "citation",
+      "supports": [
+        "official citation for the Stable Diffusion family, cited by SRC-18"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "CITED_NOT_OPENED",
+      "note": "Link taken from SRC-18; paper not opened in this run."
+    },
+    "LOC-01": {
+      "type": "local_file",
+      "path": "ml-api-python/requirements.txt",
+      "title": "Project requirements",
+      "owner": "this project",
+      "kind": "local",
+      "supports": [
+        "no GAN, diffusion or generation library is listed or installed for generation"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "LOC-02": {
+      "type": "local_file",
+      "path": "session observation: installed package metadata",
+      "title": "Local Python environment",
+      "owner": "this project",
+      "kind": "local",
+      "supports": [
+        "Python 3.14.5; torch 2.12.0+cpu, CUDA unavailable; numpy 2.4.6; opencv-python 4.13.0.92; PyYAML 6.0.3",
+        "installed-package licence metadata: ultralytics AGPL-3.0, torch BSD-3-Clause, opencv Apache 2.0, numpy BSD-family, PyYAML MIT",
+        "diffusers, transformers, accelerate, safetensors are not installed; no CycleGAN / pix2pix / StyleGAN code or weights present",
+        "metadata is an observation, not an approval"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "LOC-03": {
+      "type": "local_file",
+      "path": "ml-api-python/gan/generator_approvals.json",
+      "title": "Generator approval register",
+      "owner": "this project",
+      "kind": "local",
+      "supports": [
+        "no record is APPROVED",
+        "procedural-v2 is INTERNAL_CODE_PENDING_PROJECT_APPROVAL",
+        "translation-v0 and inpainting-v0 are UNKNOWN disabled declarations",
+        "no LICENSE file exists in the repository"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "LOC-04": {
+      "type": "local_file",
+      "path": "ml-api-python/gan_data/synthetic/b_20261111_060335_9c0dfe/batch_manifest.json",
+      "title": "procedural-v2 smoke batch manifest",
+      "owner": "this project",
+      "kind": "local",
+      "supports": [
+        "3 of 3 images produced in about 6 seconds on CPU",
+        "deterministic rerun matched all hashes",
+        "license_gate_status DEVELOPMENT_ONLY; holdout HOLDOUT_NOT_AVAILABLE"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "LOC-05": {
+      "type": "local_file",
+      "path": "ml-api-python/gan_data/synthetic/b_20261111_060335_9c0dfe/images/syn_b_20261111_060335_9c0dfe_0001.png",
+      "title": "Visual inspection of a procedural-v2 output",
+      "owner": "this project",
+      "kind": "local",
+      "supports": [
+        "the synthetic erosion looks like a speckled grey oval stamped on a smooth surface; no quantitative realism test was run"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    },
+    "LOC-06": {
+      "type": "local_file",
+      "path": "ml-api-python/gan_data/annotation/suggestions and audit_log.jsonl",
+      "title": "US-GAN-01 data state",
+      "owner": "this project",
+      "kind": "local",
+      "supports": [
+        "79 real images; 79 model-predicted suggestions; no authoritative YOLO labels; no locked real hold-out",
+        "only one image has a human decision (corrected); everything else is pending review",
+        "component values are model-predicted hints"
+      ],
+      "accessed": "2026-11-12",
+      "access_status": "OK",
+      "note": ""
+    }
+  },
+  "candidates": [
+    {
+      "id": "C1",
+      "name": "Internal procedural-v2",
+      "short": "procedural-v2",
+      "category": "internal_procedural",
+      "official_name": "gan/generators/procedural.py (procedural-v2)",
+      "official_url": null,
+      "owner": "this project (internal)",
+      "rankable_as_generator": true,
+      "executable_now": true,
+      "model_unselected": false,
+      "software": {
+        "license_name": "None declared (no LICENSE file in the repository)",
+        "license_url": null,
+        "copyright_attribution": "Internal code; copyright holder and project licence are not recorded",
+        "redistribution": "Not defined",
+        "commercial_use": "Not defined; project-owner decision",
+        "patent_terms": "Not stated",
+        "trademark": "Not applicable",
+        "basis": [
+          "LOC-03"
+        ],
+        "assessment": "INTERNAL_APPROVAL_REQUIRED"
+      },
+      "model_weights": {
+        "license": "NOT_APPLICABLE: no learned weights",
+        "assessment": "NOT_APPLICABLE",
+        "basis": [
+          "LOC-02"
+        ]
+      },
+      "training_data": {
+        "summary": "None. Renderers are hand-written; no training data.",
+        "assessment": "NOT_APPLICABLE",
+        "basis": [
+          "LOC-04"
+        ]
+      },
+      "outputs": {
+        "summary": "Synthetic images derived from real Suzlon frames. Rights to derivatives are not recorded.",
+        "assessment": "UNKNOWN",
+        "basis": [
+          "LOC-06"
+        ]
+      },
+      "responsible_use": "None stated.",
+      "maintenance": {
+        "summary": "Created in this project; smoke batch run 2026-11-11.",
+        "basis": [
+          "LOC-04"
+        ]
+      },
+      "runtime_support": {
+        "python": "Ran on Python 3.14.5",
+        "pytorch": "Not used",
+        "gpu": "None needed",
+        "basis": [
+          "LOC-02",
+          "LOC-04"
+        ]
+      },
+      "citation": "Not applicable. Renderers are ported from the project's legacy gan_synth.py (procedural-v1).",
+      "third_party": [
+        "numpy (BSD-family per installed metadata)",
+        "OpenCV (Apache 2.0 per installed metadata)",
+        "PyYAML (MIT per installed metadata)"
+      ],
+      "license_assessment": "INTERNAL_APPROVAL_REQUIRED",
+      "license_assessment_reason": "Internal code with no declared licence. Needs project approval for source code, use of real Suzlon images, generated derivatives, training use and client deployment. Installed-package licence metadata is an observation, not an approval.",
+      "license_assessment_basis": [
+        "LOC-03",
+        "LOC-02"
+      ],
+      "method_assessment": [
+        "Masks and labels are deterministic and come from the saved generation mask.",
+        "Realism is low (speckled stamp on a smooth surface). It is fit for pipeline testing, not for final detector training.",
+        "No GPU is needed, so it is the only candidate that can run on the current machine.",
+        "Unsuitable for final training until separately approved and quality-gated."
+      ],
+      "data_readiness": {
+        "status": "READY",
+        "scope": "DEVELOPMENT_ONLY",
+        "needed": [
+          "Nothing more for development use (79 real frames and model-predicted hints exist).",
+          "For any training use: approved realism/quality gate, internal approvals, a locked real hold-out and authoritative labels."
+        ]
+      },
+      "runtime": {
+        "local_machine": "FEASIBLE: runs on CPU, Python 3.14.5.",
+        "gpu_environment": "Not required."
+      },
+      "blockers": [
+        {
+          "id": "C1-B1",
+          "category": "LICENSE",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "Internal approvals not recorded: source code, use of real Suzlon images, generated derivatives, training use, client deployment.",
+          "open": true,
+          "basis": [
+            "LOC-03"
+          ]
+        },
+        {
+          "id": "C1-B2",
+          "category": "QUALITY",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "Realism and usefulness for detector training are not demonstrated and no quality gate is defined.",
+          "open": true,
+          "basis": [
+            "LOC-05"
+          ]
+        },
+        {
+          "id": "C1-B3",
+          "category": "DATA",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "No locked real hold-out and no authoritative labels, so training use and evaluation cannot be validated.",
+          "open": true,
+          "basis": [
+            "LOC-06"
+          ]
+        },
+        {
+          "id": "C1-B4",
+          "category": "PRIVACY",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "Client rights over images derived from real Suzlon frames are UNKNOWN.",
+          "open": true,
+          "basis": [
+            "LOC-06"
+          ]
+        }
+      ],
+      "recommendation": "Keep DEVELOPMENT_ONLY. Use for pipeline, provenance, job and hold-out-protection testing and clearly marked demos.",
+      "scores": {
+        "F01": {
+          "score": 5,
+          "reason": "Ran on the real frames: 77 of 79 were eligible and 3 of 3 images were produced.",
+          "basis": [
+            "LOC-04"
+          ]
+        },
+        "F02": {
+          "score": 5,
+          "reason": "Needs no healthy/defective pairs and no training.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F03": {
+          "score": 5,
+          "reason": "Explicit recipe per class; the class mapping decides the label id.",
+          "basis": [
+            "LOC-04"
+          ]
+        },
+        "F04": {
+          "score": 3,
+          "reason": "Blade only, placed from model-predicted hints. Surface heuristics can land on non-blade white surfaces.",
+          "basis": [
+            "LOC-04",
+            "ANALYSIS"
+          ]
+        },
+        "F05": {
+          "score": 5,
+          "reason": "Only a local patch is altered; the rest of the frame is copied unchanged (field effects are off by default).",
+          "basis": [
+            "LOC-04"
+          ]
+        },
+        "F06": {
+          "score": 5,
+          "reason": "Saves the generation mask for every image.",
+          "basis": [
+            "LOC-04"
+          ]
+        },
+        "F07": {
+          "score": 5,
+          "reason": "YOLO box derived from the saved mask; label_source = generation_mask.",
+          "basis": [
+            "LOC-04"
+          ]
+        },
+        "F08": {
+          "score": 5,
+          "reason": "Deterministic per-image seeds; the rerun matched all hashes.",
+          "basis": [
+            "LOC-04"
+          ]
+        },
+        "F09": {
+          "score": 4,
+          "reason": "Reproducible for the same eligible source set and numpy/OpenCV versions, which are recorded.",
+          "basis": [
+            "LOC-04"
+          ]
+        },
+        "F10": {
+          "score": 2,
+          "reason": "Visual inspection shows a speckled patch on a smooth surface; no quantitative realism test exists.",
+          "basis": [
+            "LOC-05"
+          ]
+        },
+        "F11": {
+          "score": 4,
+          "reason": "Class, component, quantity and seed are controllable; appearance parameters are limited.",
+          "basis": [
+            "LOC-04"
+          ]
+        },
+        "F12": {
+          "score": 5,
+          "reason": "The 3-image smoke batch finished in about 6 seconds on CPU (created 06:03:35, completed 06:03:41).",
+          "basis": [
+            "LOC-04"
+          ]
+        },
+        "F13": {
+          "score": 5,
+          "reason": "No GPU is used or needed: the smoke batch ran on the CPU-only PyTorch build with CUDA unavailable.",
+          "basis": [
+            "LOC-04",
+            "LOC-02"
+          ]
+        },
+        "F14": {
+          "score": 5,
+          "reason": "Executed on Python 3.14.5 with numpy 2.4.6 and OpenCV 4.13.0.92 without changes.",
+          "basis": [
+            "LOC-02"
+          ]
+        },
+        "F15": {
+          "score": 5,
+          "reason": "Already implemented behind the generator interface.",
+          "basis": [
+            "LOC-03"
+          ]
+        },
+        "F16": {
+          "score": 5,
+          "reason": "There is no learned component, so no training data is required.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F17": {
+          "score": 3,
+          "reason": "Any configured class can be produced, but low fidelity limits the value for rare classes.",
+          "basis": [
+            "LOC-05",
+            "ANALYSIS"
+          ]
+        },
+        "F18": {
+          "score": 3,
+          "reason": "No licence conflict seen, but internal approvals are missing.",
+          "basis": [
+            "LOC-03"
+          ]
+        },
+        "F19": {
+          "score": 5,
+          "reason": "Per-image metadata, hashes, seeds and a batch manifest are written.",
+          "basis": [
+            "LOC-04"
+          ]
+        }
+      },
+      "group_scores": {
+        "license_client": 3.0,
+        "controllability_labels": 4.5,
+        "realism": 2.0,
+        "data_readiness": 4.5,
+        "integration": 5.0,
+        "runtime": 5.0,
+        "reproducibility_audit": 4.6667
+      },
+      "weighted_score": 3.8583,
+      "rank_among_generators": 1,
+      "eligible_use_if_blockers_cleared": "DEVELOPMENT_ONLY",
+      "eligible_use_now": "DEVELOPMENT_ONLY"
+    },
+    {
+      "id": "C2",
+      "name": "CycleGAN (official junyanz/pytorch-CycleGAN-and-pix2pix)",
+      "short": "CycleGAN",
+      "category": "gan",
+      "official_name": "pytorch-CycleGAN-and-pix2pix (CycleGAN)",
+      "official_url": "https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix",
+      "owner": "junyanz (Jun-Yan Zhu, Taesung Park)",
+      "rankable_as_generator": true,
+      "executable_now": false,
+      "model_unselected": false,
+      "software": {
+        "license_name": "BSD-style composite licence file (CycleGAN, pix2pix and DCGAN sections); GitHub reports NOASSERTION",
+        "license_url": "https://raw.githubusercontent.com/junyanz/pytorch-CycleGAN-and-pix2pix/master/LICENSE",
+        "copyright_attribution": "Retain the copyright notice, conditions and disclaimer in source; reproduce them in documentation or other materials with binaries. Holders named: Jun-Yan Zhu and Taesung Park (2017), Phillip Isola and Jun-Yan Zhu (2016), Facebook (2015).",
+        "redistribution": "Allowed with or without modification when the conditions are kept.",
+        "commercial_use": "No commercial-use restriction in the text read.",
+        "patent_terms": "None stated in the text read.",
+        "trademark": "DCGAN section: Facebook's name may not be used to endorse derived products. No other trademark text.",
+        "basis": [
+          "SRC-01",
+          "SRC-02"
+        ],
+        "assessment": "PERMISSIVE_BUT_REVIEW_REQUIRED"
+      },
+      "model_weights": {
+        "license": "NOT STATED. Pretrained weights are fetched over HTTP from efrosgans.eecs.berkeley.edu with no licence text in the script or README.",
+        "assessment": "UNKNOWN",
+        "model_card_url": null,
+        "basis": [
+          "SRC-03",
+          "SRC-05"
+        ]
+      },
+      "training_data": {
+        "summary": "Pretrained models were trained on third-party datasets (ImageNet, Flickr, WikiArt, CMP Facades, Cityscapes, ...). Some datasets are collected by other researchers and the repository says Cityscapes cannot be provided due to a licence issue. Custom Suzlon training would use Suzlon data, whose rights are UNKNOWN.",
+        "assessment": "UNKNOWN",
+        "basis": [
+          "SRC-06"
+        ]
+      },
+      "outputs": {
+        "summary": "No output restriction is stated in the repository files read.",
+        "assessment": "UNKNOWN",
+        "basis": [
+          "SRC-02",
+          "SRC-03"
+        ]
+      },
+      "responsible_use": "None stated in the files read.",
+      "maintenance": {
+        "summary": "Not archived. Last push 2025-08-06. 2025 update added Python 3.11 / PyTorch 2.4 support.",
+        "basis": [
+          "SRC-01",
+          "SRC-03"
+        ]
+      },
+      "runtime_support": {
+        "python": "Tested stack Python 3.11 (environment.yml); README says Python 3",
+        "pytorch": "PyTorch 2.4+ (pinned 2.4.0)",
+        "gpu": "CPU or NVIDIA GPU + CUDA/CuDNN; environment.yml pins pytorch-cuda 12.1; Linux or macOS listed",
+        "basis": [
+          "SRC-03",
+          "SRC-04"
+        ]
+      },
+      "citation": "Zhu, Park, Isola, Efros. Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks. ICCV 2017 (https://arxiv.org/pdf/1703.10593.pdf).",
+      "third_party": [
+        "wandb (optional, enabled by --use_wandb; listed in environment.yml)"
+      ],
+      "license_assessment": "PERMISSIVE_BUT_REVIEW_REQUIRED",
+      "license_assessment_reason": "Software is under a BSD-style composite licence. That says nothing about pretrained weights, training datasets, Suzlon training data or outputs, so a review is still required. Not approved.",
+      "license_assessment_basis": [
+        "SRC-02",
+        "SRC-05",
+        "SRC-06"
+      ],
+      "method_assessment": [
+        "Needs unpaired healthy and defective image domains, per target class. Neither is verified in the 79 images.",
+        "Risk of geometry changes and hallucinated structure; outputs need difference-map and geometry checks.",
+        "Class-specific training means one model per defect class.",
+        "Quality with very small datasets is expected to be poor (unmeasured here).",
+        "No mask is produced. Difference maps could suggest boxes but are unreliable without human review.",
+        "Training needs an NVIDIA GPU; training time is unmeasured and no figures are claimed."
+      ],
+      "data_readiness": {
+        "status": "NOT_READY",
+        "scope": "TRAINING",
+        "needed": [
+          "A verified healthy-blade image domain.",
+          "A verified defect image domain for each target class.",
+          "Authoritative reviewed labels to define the domains (US-GAN-01 dependency).",
+          "Client rights to use the images for training.",
+          "A locked real hold-out kept apart from training."
+        ]
+      },
+      "runtime": {
+        "local_machine": "NOT_FEASIBLE for training (CPU-only, Python 3.14, no weights).",
+        "gpu_environment": "Linux, Python 3.11, PyTorch 2.4+ with CUDA; NVIDIA GPU."
+      },
+      "blockers": [
+        {
+          "id": "C2-B1",
+          "category": "DATA",
+          "severity": "HARD",
+          "prohibits_client_production": false,
+          "description": "No verified healthy and per-class defect domains exist.",
+          "open": true,
+          "basis": [
+            "LOC-06",
+            "SRC-06"
+          ]
+        },
+        {
+          "id": "C2-B2",
+          "category": "LICENSE",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "Pretrained weights and dataset terms are UNKNOWN; Suzlon training-data rights are UNKNOWN.",
+          "open": true,
+          "basis": [
+            "SRC-05",
+            "SRC-06"
+          ]
+        },
+        {
+          "id": "C2-B3",
+          "category": "RUNTIME",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "No GPU environment; Python 3.14 unproven.",
+          "open": true,
+          "basis": [
+            "LOC-02",
+            "SRC-04"
+          ]
+        },
+        {
+          "id": "C2-B4",
+          "category": "PRIVACY",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "Client rights over training use and derived images are UNKNOWN.",
+          "open": true,
+          "basis": [
+            "LOC-06"
+          ]
+        }
+      ],
+      "recommendation": "Not recommended now. Revisit only if verified healthy and defect domains exist and a GPU environment is approved.",
+      "scores": {
+        "F01": {
+          "score": 2,
+          "reason": "79 unlabeled frames, no verified healthy/defective split. Unpaired training needs two verified domains.",
+          "basis": [
+            "SRC-06",
+            "LOC-06"
+          ]
+        },
+        "F02": {
+          "score": 5,
+          "reason": "Designed for unpaired domains (folders trainA / trainB).",
+          "basis": [
+            "SRC-06"
+          ]
+        },
+        "F03": {
+          "score": 3,
+          "reason": "One model per target class is possible, but each needs its own verified defective domain.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F04": {
+          "score": 2,
+          "reason": "Translates the whole image; component placement needs cropping to a component first.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F05": {
+          "score": 3,
+          "reason": "Cycle consistency encourages content preservation but gives no guarantee; the docs warn it fails on dissimilar domains.",
+          "basis": [
+            "SRC-06",
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F06": {
+          "score": 2,
+          "reason": "Produces no mask; a difference map would be needed.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F07": {
+          "score": 2,
+          "reason": "Labels would come from noisy difference maps and need human QC.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F08": {
+          "score": 3,
+          "reason": "Inference is a fixed feed-forward pass for given weights; hardware differences can change outputs.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F09": {
+          "score": 2,
+          "reason": "Adversarial training on a tiny dataset is hard to reproduce.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F10": {
+          "score": 2,
+          "reason": "Expected low with so little data; unverified.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F11": {
+          "score": 2,
+          "reason": "No per-instance control of location, size or severity.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F12": {
+          "score": 2,
+          "reason": "README allows CPU, but training on CPU is impractical (unmeasured).",
+          "basis": [
+            "SRC-03",
+            "ANALYSIS"
+          ]
+        },
+        "F13": {
+          "score": 2,
+          "reason": "Training realistically needs an NVIDIA GPU.",
+          "basis": [
+            "SRC-03",
+            "SRC-04"
+          ]
+        },
+        "F14": {
+          "score": 2,
+          "reason": "Tested stack is Python 3.11 / PyTorch 2.4; Python 3.14 is unproven.",
+          "basis": [
+            "SRC-03",
+            "SRC-04"
+          ]
+        },
+        "F15": {
+          "score": 3,
+          "reason": "Image-to-image maps onto the interface but training, checkpoints and mask derivation must be built.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F16": {
+          "score": 2,
+          "reason": "Needs two image domains of a size the project does not have.",
+          "basis": [
+            "SRC-06",
+            "LOC-06"
+          ]
+        },
+        "F17": {
+          "score": 1,
+          "reason": "Rare classes lack even a handful of verified examples.",
+          "basis": [
+            "LOC-06"
+          ]
+        },
+        "F18": {
+          "score": 3,
+          "reason": "Permissive-style software licence, but weights, datasets and Suzlon data are unresolved.",
+          "basis": [
+            "SRC-02",
+            "SRC-05"
+          ]
+        },
+        "F19": {
+          "score": 2,
+          "reason": "Learned black box; per-pixel origin is not delimited.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        }
+      },
+      "group_scores": {
+        "license_client": 3.0,
+        "controllability_labels": 2.3333,
+        "realism": 2.0,
+        "data_readiness": 2.5,
+        "integration": 3.0,
+        "runtime": 2.0,
+        "reproducibility_audit": 2.3333
+      },
+      "weighted_score": 2.5083,
+      "rank_among_generators": 4,
+      "eligible_use_if_blockers_cleared": "NOT_RECOMMENDED",
+      "eligible_use_now": "NOT_RECOMMENDED"
+    },
+    {
+      "id": "C3",
+      "name": "pix2pix (official junyanz/pytorch-CycleGAN-and-pix2pix)",
+      "short": "pix2pix",
+      "category": "gan",
+      "official_name": "pytorch-CycleGAN-and-pix2pix (pix2pix)",
+      "official_url": "https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix",
+      "owner": "junyanz (Jun-Yan Zhu, Phillip Isola)",
+      "rankable_as_generator": true,
+      "executable_now": false,
+      "model_unselected": false,
+      "software": {
+        "license_name": "Same composite BSD-style licence file as CycleGAN (includes a pix2pix section, Isola and Zhu 2016)",
+        "license_url": "https://raw.githubusercontent.com/junyanz/pytorch-CycleGAN-and-pix2pix/master/LICENSE",
+        "copyright_attribution": "As for CycleGAN: retain the notices and conditions; reproduce them with binaries.",
+        "redistribution": "Allowed with the conditions kept.",
+        "commercial_use": "No commercial-use restriction in the text read.",
+        "patent_terms": "None stated in the text read.",
+        "trademark": "DCGAN section: no use of Facebook's name to endorse derived products.",
+        "basis": [
+          "SRC-01",
+          "SRC-02"
+        ],
+        "assessment": "PERMISSIVE_BUT_REVIEW_REQUIRED"
+      },
+      "model_weights": {
+        "license": "NOT STATED for the pretrained pix2pix models listed by the download scripts.",
+        "assessment": "UNKNOWN",
+        "model_card_url": null,
+        "basis": [
+          "SRC-03",
+          "SRC-05"
+        ]
+      },
+      "training_data": {
+        "summary": "Pretrained pix2pix models use third-party datasets (CMP Facades, Cityscapes, UT Zappos50K, Transient Attributes, ...). Aligned Suzlon pairs do not exist.",
+        "assessment": "UNKNOWN",
+        "basis": [
+          "SRC-06"
+        ]
+      },
+      "outputs": {
+        "summary": "No output restriction stated in the files read.",
+        "assessment": "UNKNOWN",
+        "basis": [
+          "SRC-02",
+          "SRC-03"
+        ]
+      },
+      "responsible_use": "None stated in the files read.",
+      "maintenance": {
+        "summary": "Same repository as CycleGAN: not archived, last push 2025-08-06.",
+        "basis": [
+          "SRC-01"
+        ]
+      },
+      "runtime_support": {
+        "python": "Python 3.11 tested stack",
+        "pytorch": "PyTorch 2.4+",
+        "gpu": "CPU or NVIDIA GPU + CUDA/CuDNN",
+        "basis": [
+          "SRC-03",
+          "SRC-04"
+        ]
+      },
+      "citation": "Isola, Zhu, Zhou, Efros. Image-to-Image Translation with Conditional Adversarial Networks. CVPR 2017 (https://arxiv.org/pdf/1611.07004.pdf).",
+      "third_party": [
+        "wandb (optional)"
+      ],
+      "license_assessment": "PERMISSIVE_BUT_REVIEW_REQUIRED",
+      "license_assessment_reason": "Same BSD-style software licence as CycleGAN. Weights, datasets, Suzlon data and outputs are separate and unresolved. Not approved.",
+      "license_assessment_basis": [
+        "SRC-02",
+        "SRC-05",
+        "SRC-06"
+      ],
+      "method_assessment": [
+        "Needs paired data: healthy/defective pairs or mask-to-image pairs. Aligned real pairs are not obtainable from drone video frames.",
+        "Mask-to-image conditional generation is the only plausible route, and it needs reviewed masks plus matching real defect images.",
+        "Class and component control come from the conditioning input.",
+        "The current 79 unlabeled images cannot support it."
+      ],
+      "data_readiness": {
+        "status": "NOT_READY",
+        "scope": "TRAINING",
+        "needed": [
+          "Aligned source/target pairs, or reviewed mask/image training pairs, per target class.",
+          "Authoritative reviewed labels (US-GAN-01 dependency).",
+          "Client rights to use images for training.",
+          "A locked real hold-out kept apart from training."
+        ]
+      },
+      "runtime": {
+        "local_machine": "NOT_FEASIBLE for training.",
+        "gpu_environment": "Linux, Python 3.11, PyTorch 2.4+ with CUDA; NVIDIA GPU."
+      },
+      "blockers": [
+        {
+          "id": "C3-B1",
+          "category": "DATA",
+          "severity": "HARD",
+          "prohibits_client_production": false,
+          "description": "No aligned pairs or reviewed mask/image pairs exist.",
+          "open": true,
+          "basis": [
+            "SRC-06",
+            "LOC-06"
+          ]
+        },
+        {
+          "id": "C3-B2",
+          "category": "LICENSE",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "Pretrained weights and dataset terms UNKNOWN; Suzlon training-data rights UNKNOWN.",
+          "open": true,
+          "basis": [
+            "SRC-05",
+            "SRC-06"
+          ]
+        },
+        {
+          "id": "C3-B3",
+          "category": "RUNTIME",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "No GPU environment; Python 3.14 unproven.",
+          "open": true,
+          "basis": [
+            "LOC-02",
+            "SRC-04"
+          ]
+        },
+        {
+          "id": "C3-B4",
+          "category": "PRIVACY",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "Client rights over training use and derived images UNKNOWN.",
+          "open": true,
+          "basis": [
+            "LOC-06"
+          ]
+        }
+      ],
+      "recommendation": "Not recommended now. A mask-conditioned variant is the only plausible use and needs reviewed masks first.",
+      "scores": {
+        "F01": {
+          "score": 1,
+          "reason": "Needs aligned image pairs or mask/image pairs; none exist for the 79 unlabeled frames.",
+          "basis": [
+            "SRC-06",
+            "LOC-06"
+          ]
+        },
+        "F02": {
+          "score": 1,
+          "reason": "Requires paired data by design (same-size, same-name A/B images).",
+          "basis": [
+            "SRC-06"
+          ]
+        },
+        "F03": {
+          "score": 3,
+          "reason": "A class can be targeted by training on that class's pairs.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F04": {
+          "score": 4,
+          "reason": "A mask-conditioned input can place the defect where the mask is.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F05": {
+          "score": 4,
+          "reason": "Conditioned on the input structure, so layout is largely fixed by the input.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F06": {
+          "score": 4,
+          "reason": "The conditioning mask is the generation mask and can be stored as provenance.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F07": {
+          "score": 4,
+          "reason": "YOLO boxes can come from the conditioning mask.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F08": {
+          "score": 3,
+          "reason": "Fixed feed-forward inference for given weights.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F09": {
+          "score": 2,
+          "reason": "Adversarial training is hard to reproduce.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F10": {
+          "score": 3,
+          "reason": "Paired supervision can give locally plausible texture, but the data here is far too small to expect it.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE",
+            "ANALYSIS"
+          ]
+        },
+        "F11": {
+          "score": 4,
+          "reason": "Mask-driven control of location and extent.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F12": {
+          "score": 2,
+          "reason": "CPU is allowed by the README; training on CPU is impractical (unmeasured).",
+          "basis": [
+            "SRC-03",
+            "ANALYSIS"
+          ]
+        },
+        "F13": {
+          "score": 2,
+          "reason": "Training realistically needs an NVIDIA GPU.",
+          "basis": [
+            "SRC-03",
+            "SRC-04"
+          ]
+        },
+        "F14": {
+          "score": 2,
+          "reason": "Python 3.14 is unproven; the repository documents and pins a Python 3.11 / PyTorch 2.4 stack.",
+          "basis": [
+            "SRC-04"
+          ]
+        },
+        "F15": {
+          "score": 3,
+          "reason": "Conditional model fits the interface; training, masks and checkpoints must be built.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F16": {
+          "score": 1,
+          "reason": "Needs aligned training pairs; none exist and creating them needs manual masks plus real defect imagery.",
+          "basis": [
+            "SRC-06",
+            "LOC-06"
+          ]
+        },
+        "F17": {
+          "score": 2,
+          "reason": "Mask conditioning could draw rare classes, but real rare-class examples to learn from are scarce.",
+          "basis": [
+            "LOC-06"
+          ]
+        },
+        "F18": {
+          "score": 3,
+          "reason": "Same software licence position as CycleGAN.",
+          "basis": [
+            "SRC-02"
+          ]
+        },
+        "F19": {
+          "score": 3,
+          "reason": "The conditioning mask and inputs can be recorded; the generator itself is a black box.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        }
+      },
+      "group_scores": {
+        "license_client": 3.0,
+        "controllability_labels": 3.8333,
+        "realism": 3.0,
+        "data_readiness": 1.25,
+        "integration": 3.0,
+        "runtime": 2.0,
+        "reproducibility_audit": 2.6667
+      },
+      "weighted_score": 2.7875,
+      "rank_among_generators": 3,
+      "eligible_use_if_blockers_cleared": "NOT_RECOMMENDED",
+      "eligible_use_now": "NOT_RECOMMENDED"
+    },
+    {
+      "id": "C4",
+      "name": "NVIDIA StyleGAN2-ADA PyTorch (official NVlabs/stylegan2-ada-pytorch)",
+      "short": "StyleGAN2-ADA",
+      "category": "gan",
+      "official_name": "StyleGAN2-ADA - Official PyTorch implementation",
+      "official_url": "https://github.com/NVlabs/stylegan2-ada-pytorch",
+      "owner": "NVIDIA / NVlabs",
+      "rankable_as_generator": true,
+      "executable_now": false,
+      "model_unselected": false,
+      "software": {
+        "license_name": "NVIDIA Source Code License for StyleGAN2 with Adaptive Discriminator Augmentation (ADA)",
+        "license_url": "https://raw.githubusercontent.com/NVlabs/stylegan2-ada-pytorch/main/LICENSE.txt",
+        "copyright_attribution": "Copyright (c) 2021, NVIDIA Corporation. Redistribute only under this licence, with a complete copy, keeping all notices unmodified.",
+        "redistribution": "Only under this licence with a complete copy (3.1). Derivative-work terms must carry the use limitation (3.2).",
+        "commercial_use": "Not allowed. Work and derivatives may only be used for non-commercial purposes, defined as research or evaluation only; NVIDIA and affiliates may use it commercially (3.3).",
+        "patent_terms": "Rights terminate if you bring or threaten a patent claim against a licensor (3.4).",
+        "trademark": "No rights to NVIDIA names, logos or trademarks (3.5).",
+        "basis": [
+          "SRC-07",
+          "SRC-08",
+          "SRC-09"
+        ],
+        "assessment": "NOT_SUITABLE_FOR_CLIENT_PRODUCTION"
+      },
+      "model_weights": {
+        "license": "NOT STATED. Pretrained .pkl networks are hosted on an NVIDIA CDN; the README gives no weight licence.",
+        "assessment": "UNKNOWN",
+        "model_card_url": null,
+        "basis": [
+          "SRC-10"
+        ]
+      },
+      "training_data": {
+        "summary": "Pretrained networks are trained on third-party datasets (FFHQ, MetFaces, AFHQ, CIFAR-10, BreCaHAD, ...) whose terms are not stated in the README.",
+        "assessment": "UNKNOWN",
+        "basis": [
+          "SRC-10"
+        ]
+      },
+      "outputs": {
+        "summary": "Not stated. The licence limits use of the Work and derivative works to non-commercial purposes.",
+        "assessment": "UNKNOWN",
+        "basis": [
+          "SRC-08"
+        ]
+      },
+      "responsible_use": "None stated.",
+      "maintenance": {
+        "summary": "Not archived. Last push 2024-05-10. README calls it a one-time code drop and accepts no outside pull requests.",
+        "basis": [
+          "SRC-07",
+          "SRC-10"
+        ]
+      },
+      "runtime_support": {
+        "python": "64-bit Python 3.7",
+        "pytorch": "PyTorch 1.7.1",
+        "gpu": "1-8 high-end NVIDIA GPUs, at least 12 GB each; CUDA toolkit 11.0+; custom extensions compiled with NVCC",
+        "basis": [
+          "SRC-10"
+        ]
+      },
+      "citation": "Karras, Aittala, Hellsten, Laine, Lehtinen, Aila. Training Generative Adversarial Networks with Limited Data. NeurIPS 2020 (https://arxiv.org/abs/2006.06676).",
+      "third_party": [
+        "pickle-based network files"
+      ],
+      "license_assessment": "NOT_SUITABLE_FOR_CLIENT_PRODUCTION",
+      "license_assessment_reason": "The public licence limits use to research or evaluation. Client production or commercial deployment is not allowed under it. The README points to NVIDIA Research Licensing for business inquiries, but no commercial terms are published, so none can be assumed. Not approved.",
+      "license_assessment_basis": [
+        "SRC-08",
+        "SRC-09",
+        "SRC-10"
+      ],
+      "method_assessment": [
+        "Limited-data claims refer to a few thousand images; the project has 79, unlabeled.",
+        "It creates whole images, not controlled defect edits on a given blade or tower view.",
+        "Class conditioning needs a labelled dataset and training effort.",
+        "It cannot preserve a specific source turbine view without extra projection or editing steps.",
+        "Needs high-end GPUs and an old Python/PyTorch stack with compiled CUDA code.",
+        "The licence prohibits commercial use. This alone rules it out for client production."
+      ],
+      "data_readiness": {
+        "status": "NOT_READY",
+        "scope": "TRAINING",
+        "needed": [
+          "A materially larger, quality-controlled defect dataset (thousands of images per README framing).",
+          "Class labels for conditional training.",
+          "Client rights to use images for training.",
+          "A commercial licence from NVIDIA, if production use is ever pursued (no terms are public)."
+        ]
+      },
+      "runtime": {
+        "local_machine": "NOT_FEASIBLE.",
+        "gpu_environment": "Linux; Python 3.7 / PyTorch 1.7.1 / CUDA 11+ as documented; compatibility with newer stacks UNKNOWN."
+      },
+      "blockers": [
+        {
+          "id": "C4-B1",
+          "category": "LICENSE",
+          "severity": "HARD",
+          "prohibits_client_production": true,
+          "description": "Non-commercial (research or evaluation only) licence; client production not permitted under the public licence.",
+          "open": true,
+          "basis": [
+            "SRC-08",
+            "SRC-09"
+          ]
+        },
+        {
+          "id": "C4-B2",
+          "category": "DATA",
+          "severity": "HARD",
+          "prohibits_client_production": false,
+          "description": "Dataset far smaller than the method's stated regime.",
+          "open": true,
+          "basis": [
+            "SRC-10",
+            "LOC-06"
+          ]
+        },
+        {
+          "id": "C4-B3",
+          "category": "RUNTIME",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "Old documented stack and custom CUDA extensions; modern-stack compatibility is UNKNOWN.",
+          "open": true,
+          "basis": [
+            "SRC-10"
+          ]
+        }
+      ],
+      "recommendation": "Reject for client production. Do not pursue unless NVIDIA grants a commercial licence and a larger dataset exists.",
+      "scores": {
+        "F01": {
+          "score": 1,
+          "reason": "README frames 'a few thousand training images' as limited data; 79 unlabeled frames are far below that.",
+          "basis": [
+            "SRC-10",
+            "LOC-06"
+          ]
+        },
+        "F02": {
+          "score": 4,
+          "reason": "Unconditional training needs no image pairs, though class-conditional use needs labels.",
+          "basis": [
+            "SRC-10"
+          ]
+        },
+        "F03": {
+          "score": 2,
+          "reason": "Class conditioning needs a labelled dataset (--cond=1).",
+          "basis": [
+            "SRC-10"
+          ]
+        },
+        "F04": {
+          "score": 1,
+          "reason": "Generates whole images; no component placement.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F05": {
+          "score": 1,
+          "reason": "Creates new images and cannot preserve a specific turbine view by default.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F06": {
+          "score": 1,
+          "reason": "The generator outputs whole images only and produces no mask.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F07": {
+          "score": 1,
+          "reason": "No labels; would need a separate annotation step.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F08": {
+          "score": 3,
+          "reason": "Seeded generation is supported by the sample scripts.",
+          "basis": [
+            "SRC-10"
+          ]
+        },
+        "F09": {
+          "score": 2,
+          "reason": "Training-run reproducibility is poor on tiny data; README says metrics use a different seed each time.",
+          "basis": [
+            "SRC-10"
+          ]
+        },
+        "F10": {
+          "score": 2,
+          "reason": "Limited-data claims do not extend to 79 images; expectation low.",
+          "basis": [
+            "SRC-10",
+            "ANALYSIS"
+          ]
+        },
+        "F11": {
+          "score": 2,
+          "reason": "Latent-space control only; no localized control.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F12": {
+          "score": 1,
+          "reason": "Needs NVIDIA GPUs and compiled CUDA extensions.",
+          "basis": [
+            "SRC-10"
+          ]
+        },
+        "F13": {
+          "score": 1,
+          "reason": "README requires high-end NVIDIA GPUs with at least 12 GB.",
+          "basis": [
+            "SRC-10"
+          ]
+        },
+        "F14": {
+          "score": 1,
+          "reason": "Documented stack is Python 3.7 / PyTorch 1.7.1 with custom CUDA code; no newer support is stated.",
+          "basis": [
+            "SRC-10"
+          ]
+        },
+        "F15": {
+          "score": 1,
+          "reason": "Whole-image unconditional output does not fit a source-preserving defect interface.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F16": {
+          "score": 1,
+          "reason": "Needs a materially larger quality-controlled dataset.",
+          "basis": [
+            "SRC-10"
+          ]
+        },
+        "F17": {
+          "score": 1,
+          "reason": "Rare classes cannot be learned from a handful of examples.",
+          "basis": [
+            "LOC-06"
+          ]
+        },
+        "F18": {
+          "score": 1,
+          "reason": "Non-commercial licence: not usable for client production.",
+          "basis": [
+            "SRC-08"
+          ]
+        },
+        "F19": {
+          "score": 2,
+          "reason": "Weights are pickles and outputs have no source-image lineage.",
+          "basis": [
+            "SRC-10",
+            "ANALYSIS"
+          ]
+        }
+      },
+      "group_scores": {
+        "license_client": 1.0,
+        "controllability_labels": 1.3333,
+        "realism": 2.0,
+        "data_readiness": 1.75,
+        "integration": 1.0,
+        "runtime": 1.0,
+        "reproducibility_audit": 2.3333
+      },
+      "weighted_score": 1.3958,
+      "rank_among_generators": 5,
+      "eligible_use_if_blockers_cleared": "NOT_RECOMMENDED",
+      "eligible_use_now": "NOT_RECOMMENDED"
+    },
+    {
+      "id": "C5",
+      "name": "Hugging Face Diffusers (software library)",
+      "short": "Diffusers",
+      "category": "library",
+      "official_name": "huggingface/diffusers",
+      "official_url": "https://github.com/huggingface/diffusers",
+      "owner": "Hugging Face",
+      "rankable_as_generator": false,
+      "executable_now": false,
+      "model_unselected": false,
+      "software": {
+        "license_name": "Apache License 2.0",
+        "license_url": "https://raw.githubusercontent.com/huggingface/diffusers/main/LICENSE",
+        "copyright_attribution": "Keep the licence copy, change notices and retained notices when redistributing; include NOTICE text if a NOTICE file ships.",
+        "redistribution": "Allowed in source or object form under Section 4.",
+        "commercial_use": "No commercial-use restriction in the licence text.",
+        "patent_terms": "Express patent licence from contributors, terminating if you sue over patents in the Work (Section 3).",
+        "trademark": "Section 6 (trademarks) was not individually re-read in this run; it is part of the standard Apache-2.0 text.",
+        "basis": [
+          "SRC-11",
+          "SRC-12"
+        ],
+        "assessment": "PERMISSIVE_BUT_REVIEW_REQUIRED"
+      },
+      "model_weights": {
+        "license": "NOT COVERED by the library licence. Each model on the Hub carries its own licence; the library loads 'any' checkpoint.",
+        "assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED",
+        "model_card_url": null,
+        "basis": [
+          "SRC-15",
+          "SRC-17",
+          "SRC-21",
+          "SRC-22"
+        ]
+      },
+      "training_data": {
+        "summary": "Not applicable to the library. Training data is model-specific.",
+        "assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED",
+        "basis": [
+          "SRC-15",
+          "SRC-18"
+        ]
+      },
+      "outputs": {
+        "summary": "Not governed by the library licence. Output terms are model-specific.",
+        "assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED",
+        "basis": [
+          "SRC-12",
+          "SRC-20"
+        ]
+      },
+      "responsible_use": "Library: none in the licence. Model-specific restrictions apply per model.",
+      "maintenance": {
+        "summary": "Very active: last push 2026-11-12, version 0.42.0.dev0 on main.",
+        "basis": [
+          "SRC-11",
+          "SRC-13"
+        ]
+      },
+      "runtime_support": {
+        "python": "setup.py on main: >=3.11.0; installation docs say 3.10+ (inconsistent); Python 3.14 not stated",
+        "pytorch": "Docs: tested with PyTorch 2.6+",
+        "gpu": "Any PyTorch accelerator including cpu; large pipelines are impractical on CPU (unmeasured)",
+        "basis": [
+          "SRC-13",
+          "SRC-14"
+        ]
+      },
+      "citation": "von Platen et al. Diffusers: State-of-the-art diffusion models. GitHub repository, 2022 (https://github.com/huggingface/diffusers).",
+      "third_party": [
+        "huggingface_hub (telemetry on by default)",
+        "transformers, safetensors, accelerate (not installed here)"
+      ],
+      "license_assessment": "PERMISSIVE_BUT_REVIEW_REQUIRED",
+      "license_assessment_reason": "The library is Apache-2.0, which is permissive. That licence does not govern any model weights, training data or outputs, and it is not an approval. Needs internal open-source review, a pin, a telemetry-off policy and Python 3.14 compatibility proof.",
+      "license_assessment_basis": [
+        "SRC-12",
+        "SRC-15",
+        "SRC-16"
+      ],
+      "method_assessment": [
+        "Diffusers is a software library. It generates nothing without a model and carries a different licence from any model.",
+        "Scores are neutral (3) wherever the outcome depends on the model; this row is not ranked as a generator.",
+        "A specific model ID, revision and weight hash are required before any weight can be approved.",
+        "Do not group Diffusers with 'Stable Diffusion': one is a library licence, the other is model-specific."
+      ],
+      "data_readiness": {
+        "status": "PARTIALLY_READY",
+        "scope": "LIBRARY",
+        "needed": [
+          "An approved model with its own review record.",
+          "A GPU runtime and a pinned, scanned environment.",
+          "Offline operation with telemetry disabled."
+        ]
+      },
+      "runtime": {
+        "local_machine": "NOT_READY: not installed; Python 3.14 support unproven; no approved model.",
+        "gpu_environment": "Python 3.11 with a pinned PyTorch; install only after compatibility proof."
+      },
+      "blockers": [
+        {
+          "id": "C5-B1",
+          "category": "LEGAL",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "No specific model has passed a model-level licence review; the library licence cannot stand in for it.",
+          "open": true,
+          "basis": [
+            "SRC-12",
+            "SRC-15"
+          ]
+        },
+        {
+          "id": "C5-B2",
+          "category": "RUNTIME",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "Python 3.14 support not stated; docs and setup.py disagree on the minimum version.",
+          "open": true,
+          "basis": [
+            "SRC-13",
+            "SRC-14"
+          ]
+        },
+        {
+          "id": "C5-B3",
+          "category": "PRIVACY",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "Telemetry is on by default and must be disabled; offline mode must be enforced.",
+          "open": true,
+          "basis": [
+            "SRC-16"
+          ]
+        }
+      ],
+      "recommendation": "Acceptable as a dependency candidate after internal open-source review, only together with an approved model.",
+      "scores": {
+        "F01": {
+          "score": 3,
+          "reason": "Neutral: depends entirely on the model loaded; library alone generates nothing.",
+          "basis": [
+            "SRC-15"
+          ]
+        },
+        "F02": {
+          "score": 3,
+          "reason": "Neutral: whether pairs are needed depends on the model loaded, not on the library.",
+          "basis": [
+            "SRC-15"
+          ]
+        },
+        "F03": {
+          "score": 3,
+          "reason": "Neutral: class control comes from the model and pipeline.",
+          "basis": [
+            "SRC-15"
+          ]
+        },
+        "F04": {
+          "score": 3,
+          "reason": "Neutral: depends on the pipeline (e.g. mask input).",
+          "basis": [
+            "SRC-15"
+          ]
+        },
+        "F05": {
+          "score": 3,
+          "reason": "Neutral: preservation of source geometry depends on the pipeline and model, not on the library.",
+          "basis": [
+            "SRC-15"
+          ]
+        },
+        "F06": {
+          "score": 3,
+          "reason": "Neutral: mask generation depends on the pipeline and model, not on the library.",
+          "basis": [
+            "SRC-15"
+          ]
+        },
+        "F07": {
+          "score": 3,
+          "reason": "Neutral: label generation depends on the pipeline and model, not on the library.",
+          "basis": [
+            "SRC-15"
+          ]
+        },
+        "F08": {
+          "score": 3,
+          "reason": "Neutral: depends on model, scheduler and hardware.",
+          "basis": [
+            "SRC-15"
+          ]
+        },
+        "F09": {
+          "score": 3,
+          "reason": "Neutral: depends on pinned versions and hardware.",
+          "basis": [
+            "SRC-14"
+          ]
+        },
+        "F10": {
+          "score": 3,
+          "reason": "Neutral: realism depends entirely on the model loaded, not on the library.",
+          "basis": [
+            "SRC-15"
+          ]
+        },
+        "F11": {
+          "score": 3,
+          "reason": "Neutral: controls such as masks and strength depend on the pipeline, not on the library.",
+          "basis": [
+            "SRC-15"
+          ]
+        },
+        "F12": {
+          "score": 2,
+          "reason": "Supports cpu, but practical speed depends on the model (unmeasured).",
+          "basis": [
+            "SRC-14"
+          ]
+        },
+        "F13": {
+          "score": 2,
+          "reason": "Mainly used with an accelerator; need depends on the model.",
+          "basis": [
+            "SRC-14"
+          ]
+        },
+        "F14": {
+          "score": 2,
+          "reason": "main requires >=3.11; docs say 3.10+; Python 3.14 is not stated.",
+          "basis": [
+            "SRC-13",
+            "SRC-14"
+          ]
+        },
+        "F15": {
+          "score": 4,
+          "reason": "A Python API that can sit behind the generator interface.",
+          "basis": [
+            "SRC-15",
+            "ANALYSIS"
+          ]
+        },
+        "F16": {
+          "score": 3,
+          "reason": "Neutral: pretrained inference needs none; training is optional and model-dependent.",
+          "basis": [
+            "SRC-15"
+          ]
+        },
+        "F17": {
+          "score": 3,
+          "reason": "Neutral: suitability for rare classes depends on the model loaded, not on the library.",
+          "basis": [
+            "SRC-15"
+          ]
+        },
+        "F18": {
+          "score": 4,
+          "reason": "Apache-2.0 library; models are separate and need their own review.",
+          "basis": [
+            "SRC-12"
+          ]
+        },
+        "F19": {
+          "score": 3,
+          "reason": "Neutral: logging is ours to build; telemetry must be switched off.",
+          "basis": [
+            "SRC-16"
+          ]
+        }
+      },
+      "group_scores": {
+        "license_client": 4.0,
+        "controllability_labels": 3.0,
+        "realism": 3.0,
+        "data_readiness": 3.0,
+        "integration": 4.0,
+        "runtime": 2.0,
+        "reproducibility_audit": 3.0
+      },
+      "weighted_score": 3.25,
+      "rank_among_generators": null,
+      "eligible_use_if_blockers_cleared": "RESEARCH_ONLY",
+      "eligible_use_now": "RESEARCH_ONLY"
+    },
+    {
+      "id": "C6",
+      "name": "Mask-guided diffusion inpainting (architecture)",
+      "short": "Diffusion inpainting",
+      "category": "architecture",
+      "official_name": "Mask-guided latent-diffusion inpainting (method, implemented e.g. via Diffusers pipelines)",
+      "official_url": null,
+      "owner": "method (no single owner)",
+      "rankable_as_generator": true,
+      "executable_now": false,
+      "model_unselected": true,
+      "software": {
+        "license_name": "Not applicable: an architecture has no single licence. The implementation (e.g. Diffusers, Apache-2.0) and the model are licensed separately.",
+        "license_url": null,
+        "copyright_attribution": "Depends on the implementation and model chosen.",
+        "redistribution": "Depends on the model.",
+        "commercial_use": "Depends on the model; UNKNOWN until a model is chosen.",
+        "patent_terms": "Depends on implementation and model.",
+        "trademark": "Depends on the model.",
+        "basis": [
+          "SRC-12",
+          "SRC-20"
+        ],
+        "assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED"
+      },
+      "model_weights": {
+        "license": "MODEL_SPECIFIC. Observed examples differ: creativeml-openrail-m, openrail++, a non-commercial licence name, and one unreadable card.",
+        "assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED",
+        "model_card_url": null,
+        "basis": [
+          "SRC-17",
+          "SRC-21",
+          "SRC-22",
+          "SRC-23"
+        ]
+      },
+      "training_data": {
+        "summary": "Model-specific. The SD 1.5 inpainting card names LAION-2B (en) subsets and warns the data 'contains adult material and is not fit for product use without additional safety mechanisms'.",
+        "assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED",
+        "basis": [
+          "SRC-18"
+        ]
+      },
+      "outputs": {
+        "summary": "Model-specific. The OpenRAIL-M text gives the licensor no rights in Output but makes the user accountable for it and defines models trained on its synthetic output as Derivatives of the Model.",
+        "assessment": "BLOCKED_PENDING_LEGAL_REVIEW",
+        "basis": [
+          "SRC-20"
+        ]
+      },
+      "responsible_use": "Model-specific (e.g. the OpenRAIL-M Attachment A list; acceptable-use policies on gated models).",
+      "maintenance": {
+        "summary": "Depends on the implementation and model; Hub IDs and owners change (observed).",
+        "basis": [
+          "SRC-17",
+          "SRC-18",
+          "SRC-19"
+        ]
+      },
+      "runtime_support": {
+        "python": "Depends on library; Diffusers on main needs >=3.11",
+        "pytorch": "PyTorch 2.6+ per Diffusers docs",
+        "gpu": "GPU expected; CPU impractical (unmeasured)",
+        "basis": [
+          "SRC-13",
+          "SRC-14"
+        ]
+      },
+      "citation": "Latent diffusion: Rombach et al., CVPR 2022 (https://arxiv.org/abs/2112.10752), cited by the SD 1.5 inpainting card.",
+      "third_party": [
+        "Diffusers (Apache-2.0)",
+        "a reviewed model with safetensors weights"
+      ],
+      "license_assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED",
+      "license_assessment_reason": "The method has no licence. Everything depends on an exact model, its revision, weights, training-data statement, acceptable-use terms and output terms, none of which is selected.",
+      "license_assessment_basis": [
+        "SRC-17",
+        "SRC-20",
+        "SRC-21",
+        "SRC-22"
+      ],
+      "method_assessment": [
+        "Mask-controlled placement: the reviewed mask decides where the defect appears.",
+        "Non-masked pixels can be preserved by compositing the original back after generation.",
+        "Prompt/class control is indirect and unverified for this domain.",
+        "The input mask can be saved as label provenance, as procedural-v2 already does.",
+        "Licensing is model-specific; some model licences define a detector trained on their synthetic output as a derivative.",
+        "A GPU is required for inference; CPU use is expected to be impractical (unmeasured).",
+        "Seeded generation is only reproducible on fixed hardware, drivers and library versions.",
+        "Safety checkers and model-card dependencies add extra weights that need their own review."
+      ],
+      "data_readiness": {
+        "status": "PARTIALLY_READY",
+        "scope": "INFERENCE",
+        "needed": [
+          "An approved pretrained model with exact ID, revision, hash and completed review template.",
+          "Approved weights stored internally (safetensors only).",
+          "GPU runtime.",
+          "A client-safe prompting, logging and storage process.",
+          "Human-reviewed masks and reference examples for each target class.",
+          "A locked real hold-out and an agreed source-frame rule."
+        ]
+      },
+      "runtime": {
+        "local_machine": "NOT_FEASIBLE: CPU-only, no model, no library.",
+        "gpu_environment": "Python 3.11, pinned PyTorch (CUDA wheels), offline model mirror; GPU memory class set by the chosen model."
+      },
+      "blockers": [
+        {
+          "id": "C6-B1",
+          "category": "LEGAL",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "No exact model has passed a licence, acceptable-use, output and derivative-of-model review.",
+          "open": true,
+          "basis": [
+            "SRC-20",
+            "SRC-22"
+          ]
+        },
+        {
+          "id": "C6-B2",
+          "category": "PRIVACY",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "Real client images must stay in an approved internal environment; no data-processing approval exists.",
+          "open": true,
+          "basis": [
+            "LOC-06"
+          ]
+        },
+        {
+          "id": "C6-B3",
+          "category": "DATA",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "No reviewed masks or reference examples; no authoritative labels or locked hold-out.",
+          "open": true,
+          "basis": [
+            "LOC-06"
+          ]
+        },
+        {
+          "id": "C6-B4",
+          "category": "RUNTIME",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "No GPU environment; CUDA is unavailable locally.",
+          "open": true,
+          "basis": [
+            "LOC-02"
+          ]
+        },
+        {
+          "id": "C6-B5",
+          "category": "QUALITY",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "Realism and label fidelity in this domain are unverified and no quality gate exists.",
+          "open": true,
+          "basis": [
+            "SRC-18",
+            "LOC-05"
+          ]
+        }
+      ],
+      "recommendation": "Best technical production candidate, pending a model that passes review. Do not run anything until then.",
+      "scores": {
+        "F01": {
+          "score": 4,
+          "reason": "Works per real frame with a pretrained model; needs masks but no training set.",
+          "basis": [
+            "SRC-17",
+            "ANALYSIS"
+          ]
+        },
+        "F02": {
+          "score": 5,
+          "reason": "Pretrained inpainting needs no healthy/defective pairs; only a mask and a prompt per image.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F03": {
+          "score": 3,
+          "reason": "Class is steered by prompt; fidelity for erosion, shoe mark or crack on blades is unverified.",
+          "basis": [
+            "SRC-18",
+            "ANALYSIS"
+          ]
+        },
+        "F04": {
+          "score": 4,
+          "reason": "The mask confines edits to a chosen region, e.g. a reviewed blade area.",
+          "basis": [
+            "SRC-17"
+          ]
+        },
+        "F05": {
+          "score": 4,
+          "reason": "Unmasked pixels can be composited back from the original; the autoencoder alone is lossy.",
+          "basis": [
+            "SRC-18"
+          ]
+        },
+        "F06": {
+          "score": 4,
+          "reason": "The input mask is the generation mask and can be stored as provenance.",
+          "basis": [
+            "SRC-17"
+          ]
+        },
+        "F07": {
+          "score": 4,
+          "reason": "Boxes come from the mask, but the defect may not fill it exactly, so QC is needed.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F08": {
+          "score": 3,
+          "reason": "Seeds give repeatability on fixed hardware and versions; GPU non-determinism is possible.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F09": {
+          "score": 3,
+          "reason": "Needs pinned model revision, weight hash, library and driver versions.",
+          "basis": [
+            "SRC-17",
+            "ANALYSIS"
+          ]
+        },
+        "F10": {
+          "score": 4,
+          "reason": "Likely the highest of the candidates, unverified; the card admits imperfect photorealism and a general (non-domain) training set.",
+          "basis": [
+            "SRC-18",
+            "ANALYSIS"
+          ]
+        },
+        "F11": {
+          "score": 4,
+          "reason": "Mask, prompt, strength and seed are all controllable.",
+          "basis": [
+            "SRC-17",
+            "ANALYSIS"
+          ]
+        },
+        "F12": {
+          "score": 1,
+          "reason": "CPU is expected to be impractical; not measured.",
+          "basis": [
+            "SRC-14",
+            "ANALYSIS"
+          ]
+        },
+        "F13": {
+          "score": 2,
+          "reason": "GPU required; memory depends on the model (an 11.9B-parameter inpainting model exists).",
+          "basis": [
+            "SRC-22",
+            "ANALYSIS"
+          ]
+        },
+        "F14": {
+          "score": 2,
+          "reason": "Library and PyTorch can support 3.14 in principle but the stack is unproven.",
+          "basis": [
+            "SRC-13",
+            "SRC-26"
+          ]
+        },
+        "F15": {
+          "score": 3,
+          "reason": "New backend on the existing interface plus GPU runtime, model storage, hash checks and mask handling.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F16": {
+          "score": 4,
+          "reason": "Pretrained inference needs no training set; reference examples and reviewed masks are still needed.",
+          "basis": [
+            "SRC-17",
+            "ANALYSIS"
+          ]
+        },
+        "F17": {
+          "score": 3,
+          "reason": "Any class can be prompted, but plausibility for rare, domain-specific defects is unverified.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F18": {
+          "score": 2,
+          "reason": "Licence outcome is unresolved: model-specific terms, OpenRAIL-M derivative clause and update clause.",
+          "basis": [
+            "SRC-20"
+          ]
+        },
+        "F19": {
+          "score": 4,
+          "reason": "Model ID, revision, weight hash, prompt, mask and seed can all be recorded.",
+          "basis": [
+            "SRC-17",
+            "ANALYSIS"
+          ]
+        }
+      },
+      "group_scores": {
+        "license_client": 2.0,
+        "controllability_labels": 3.8333,
+        "realism": 4.0,
+        "data_readiness": 4.0,
+        "integration": 3.0,
+        "runtime": 1.6667,
+        "reproducibility_audit": 3.3333
+      },
+      "weighted_score": 3.1,
+      "rank_among_generators": 2,
+      "eligible_use_if_blockers_cleared": "PRODUCTION_CANDIDATE_PENDING_APPROVAL",
+      "eligible_use_now": "RESEARCH_ONLY"
+    },
+    {
+      "id": "C7",
+      "name": "Stable Diffusion inpainting model candidates (model class; no model selected)",
+      "short": "SD inpainting models",
+      "category": "model_class",
+      "official_name": "Per-model Hub repositories (none selected)",
+      "official_url": null,
+      "owner": "model-specific",
+      "rankable_as_generator": false,
+      "executable_now": false,
+      "model_unselected": true,
+      "software": {
+        "license_name": "Not applicable: these are model weights, not software.",
+        "license_url": null,
+        "copyright_attribution": "Model-specific.",
+        "redistribution": "Model-specific.",
+        "commercial_use": "Model-specific.",
+        "patent_terms": "Model-specific.",
+        "trademark": "Model-specific.",
+        "basis": [
+          "SRC-20"
+        ],
+        "assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED"
+      },
+      "model_weights": {
+        "license": "No standard licence. Observed: creativeml-openrail-m (SD 1.5 inpainting), openrail++ (an SDXL inpainting fine-tune), 'flux-1-dev-non-commercial-license' (FLUX.1 Fill dev, gated), and an unreadable card (SD 2 inpainting).",
+        "assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED",
+        "model_card_url": null,
+        "basis": [
+          "SRC-17",
+          "SRC-21",
+          "SRC-22",
+          "SRC-23"
+        ]
+      },
+      "training_data": {
+        "summary": "SD 1.5 inpainting: LAION-2B (en) subsets, unfiltered adult content warning, no deduplication, memorisation observed. Others not reviewed.",
+        "assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED",
+        "basis": [
+          "SRC-18"
+        ]
+      },
+      "outputs": {
+        "summary": "OpenRAIL-M: licensor claims no rights in Output; user accountable; Derivatives of the Model include models trained on the Model's synthetic data. Others unread.",
+        "assessment": "BLOCKED_PENDING_LEGAL_REVIEW",
+        "basis": [
+          "SRC-20"
+        ]
+      },
+      "responsible_use": "OpenRAIL-M Attachment A restrictions must be passed on; gated models require accepting an acceptable-use policy.",
+      "maintenance": {
+        "summary": "Hub IDs and owners change; the SD 1.5 inpainting card is a mirror of a deprecated repository.",
+        "basis": [
+          "SRC-17",
+          "SRC-18",
+          "SRC-19"
+        ]
+      },
+      "runtime_support": {
+        "python": "Via Diffusers",
+        "pytorch": "Via Diffusers",
+        "gpu": "GPU expected",
+        "basis": [
+          "SRC-14"
+        ]
+      },
+      "citation": "Rombach et al., CVPR 2022 (https://arxiv.org/abs/2112.10752).",
+      "third_party": [
+        "safety-checker and text-encoder weights bundled in the repositories"
+      ],
+      "license_assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED",
+      "license_assessment_reason": "Do not choose or approve a model without its exact ID, revision, weight hash and a completed review template. Generic 'Stable Diffusion' is not an approvable item.",
+      "license_assessment_basis": [
+        "SRC-17",
+        "SRC-20",
+        "SRC-21",
+        "SRC-22",
+        "SRC-23"
+      ],
+      "method_assessment": [
+        "Each model needs its own review: exact model ID, owner, revision, weight hash, licence, acceptable-use policy, training data, client-use terms, redistribution, output and safety restrictions, approval evidence.",
+        "SD 1.5 inpainting (OpenRAIL-M): the card says 'intended for research purposes only'; the licence defines models trained on its synthetic output as derivatives; the licensor may update or restrict the model remotely.",
+        "SDXL inpainting fine-tune (openrail++): licence text and base-model chain not read.",
+        "FLUX.1 Fill dev: licence name indicates non-commercial; gated; text not readable (HTTP 401).",
+        "SD 2 inpainting (stabilityai): card and metadata not readable (HTTP 401); status UNKNOWN."
+      ],
+      "data_readiness": {
+        "status": "NOT_READY",
+        "scope": "INFERENCE",
+        "needed": [
+          "A named model passing the review template.",
+          "Verified safetensors weights with SHA-256.",
+          "Written legal conclusion on the derivative-of-model clause for detector training."
+        ]
+      },
+      "runtime": {
+        "local_machine": "NOT_FEASIBLE.",
+        "gpu_environment": "Depends on the chosen model."
+      },
+      "blockers": [
+        {
+          "id": "C7-B1",
+          "category": "LEGAL",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "No model selected; every observed licence needs legal review before use.",
+          "open": true,
+          "basis": [
+            "SRC-17",
+            "SRC-20",
+            "SRC-22"
+          ]
+        },
+        {
+          "id": "C7-B2",
+          "category": "LEGAL",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "OpenRAIL-M derivative clause may cover a YOLO detector trained on generated images.",
+          "open": true,
+          "basis": [
+            "SRC-20"
+          ]
+        },
+        {
+          "id": "C7-B3",
+          "category": "LICENSE",
+          "severity": "PENDING",
+          "prohibits_client_production": false,
+          "description": "The SD 2 inpainting card and metadata and the FLUX.1 Fill dev licence text could not be read (HTTP 401).",
+          "open": true,
+          "basis": [
+            "SRC-23",
+            "SRC-24",
+            "SRC-25"
+          ]
+        }
+      ],
+      "recommendation": "Do not choose or approve a model yet. Fill in the model review template for each shortlisted model ID.",
+      "scores": {
+        "F01": {
+          "score": 4,
+          "reason": "Works per frame once a model is approved.",
+          "basis": [
+            "SRC-17"
+          ]
+        },
+        "F02": {
+          "score": 5,
+          "reason": "No image pairs are needed for pretrained inpainting; masks and prompts are supplied per image.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F03": {
+          "score": 3,
+          "reason": "Prompt-steered class control is unverified for blade defects.",
+          "basis": [
+            "SRC-18"
+          ]
+        },
+        "F04": {
+          "score": 4,
+          "reason": "A mask confines edits to a chosen region such as a reviewed blade area.",
+          "basis": [
+            "SRC-17"
+          ]
+        },
+        "F05": {
+          "score": 3,
+          "reason": "The card says the autoencoding part is lossy; compositing back is required.",
+          "basis": [
+            "SRC-18"
+          ]
+        },
+        "F06": {
+          "score": 4,
+          "reason": "The input mask can be stored and saved as the generation mask.",
+          "basis": [
+            "SRC-17"
+          ]
+        },
+        "F07": {
+          "score": 4,
+          "reason": "Boxes can be derived from the stored mask, with QC that the defect actually fills it.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F08": {
+          "score": 3,
+          "reason": "Seeded, but results can vary across hardware, drivers and library versions.",
+          "basis": [
+            "GENERAL_METHOD_KNOWLEDGE"
+          ]
+        },
+        "F09": {
+          "score": 3,
+          "reason": "Needs pinned revision and hashes; IDs are mutable.",
+          "basis": [
+            "SRC-17",
+            "SRC-18",
+            "SRC-19"
+          ]
+        },
+        "F10": {
+          "score": 3,
+          "reason": "Card: no perfect photorealism; general training data.",
+          "basis": [
+            "SRC-18"
+          ]
+        },
+        "F11": {
+          "score": 4,
+          "reason": "Mask, prompt, strength and seed can all be set per image.",
+          "basis": [
+            "SRC-17"
+          ]
+        },
+        "F12": {
+          "score": 1,
+          "reason": "CPU expected to be impractical; unmeasured.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F13": {
+          "score": 2,
+          "reason": "GPU required; size varies by model (FLUX.1 Fill dev lists 11.9B parameters).",
+          "basis": [
+            "SRC-22"
+          ]
+        },
+        "F14": {
+          "score": 2,
+          "reason": "The Python 3.14 stack is unproven for the library and its dependencies.",
+          "basis": [
+            "SRC-13"
+          ]
+        },
+        "F15": {
+          "score": 3,
+          "reason": "Same backend work as C6: GPU runtime, model storage, hash checks and mask handling.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F16": {
+          "score": 4,
+          "reason": "Pretrained inference needs no training set; only per-image masks and prompts.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F17": {
+          "score": 3,
+          "reason": "Unverified for rare domain-specific defects.",
+          "basis": [
+            "ANALYSIS"
+          ]
+        },
+        "F18": {
+          "score": 2,
+          "reason": "Observed licences range from OpenRAIL-M to non-commercial; the derivative clause and update clause need legal review.",
+          "basis": [
+            "SRC-20",
+            "SRC-22"
+          ]
+        },
+        "F19": {
+          "score": 3,
+          "reason": "Mirrors, renamed organisations and pickle files weaken provenance unless pinned.",
+          "basis": [
+            "SRC-17",
+            "SRC-18",
+            "SRC-19"
+          ]
+        }
+      },
+      "group_scores": {
+        "license_client": 2.0,
+        "controllability_labels": 3.6667,
+        "realism": 3.0,
+        "data_readiness": 4.0,
+        "integration": 3.0,
+        "runtime": 1.6667,
+        "reproducibility_audit": 3.0
+      },
+      "weighted_score": 2.9,
+      "rank_among_generators": null,
+      "eligible_use_if_blockers_cleared": "RESEARCH_ONLY",
+      "eligible_use_now": "RESEARCH_ONLY"
+    }
+  ],
+  "model_license_examples": [
+    {
+      "model_id": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+      "also_served_as": [
+        "sd-legacy/stable-diffusion-inpainting",
+        "runwayml/stable-diffusion-inpainting"
+      ],
+      "revision_observed": "8a4288a76071f7280aedbdb3253bdb9e9d5d84bb",
+      "hub_license_tag": "creativeml-openrail-m",
+      "gated": false,
+      "assessment": "BLOCKED_PENDING_LEGAL_REVIEW",
+      "reasons": [
+        "card states the model is intended for research purposes only",
+        "licence defines models trained on its synthetic output as Derivatives of the Model",
+        "licensor may update or restrict the model remotely",
+        "repository mixes safetensors with .ckpt/.bin pickles"
+      ],
+      "status": "NOT_SELECTED",
+      "basis": [
+        "SRC-17",
+        "SRC-18",
+        "SRC-19",
+        "SRC-20"
+      ]
+    },
+    {
+      "model_id": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+      "revision_observed": "115134f363124c53c7d878647567d04daf26e41e",
+      "hub_license_tag": "openrail++",
+      "gated": false,
+      "assessment": "MODEL_SPECIFIC_REVIEW_REQUIRED",
+      "reasons": [
+        "fine-tune of stabilityai/stable-diffusion-xl-base-1.0; base-model licence chain not reviewed",
+        "openrail++ text not read in this run"
+      ],
+      "status": "NOT_SELECTED",
+      "basis": [
+        "SRC-21"
+      ]
+    },
+    {
+      "model_id": "stabilityai/stable-diffusion-2-inpainting",
+      "revision_observed": null,
+      "hub_license_tag": null,
+      "gated": null,
+      "assessment": "UNKNOWN",
+      "reasons": [
+        "metadata and card returned HTTP 401; nothing could be reviewed"
+      ],
+      "status": "NOT_SELECTED",
+      "basis": [
+        "SRC-23",
+        "SRC-24"
+      ]
+    },
+    {
+      "model_id": "black-forest-labs/FLUX.1-Fill-dev",
+      "revision_observed": "358293da0354175698b67ec8299acf928313a78a",
+      "hub_license_tag": "other (flux-1-dev-non-commercial-license)",
+      "gated": "auto",
+      "assessment": "NON_COMMERCIAL",
+      "reasons": [
+        "licence name indicates non-commercial; licence text not readable (HTTP 401), so this rests on the name only",
+        "gated; acceptable use policy referenced",
+        "11.9B BF16 parameters (about 23.8 GB of weights alone, computed as parameters x 2 bytes)"
+      ],
+      "status": "NOT_SELECTED",
+      "basis": [
+        "SRC-22",
+        "SRC-25"
+      ]
+    }
+  ],
+  "sensitivity": {
+    "rankings_among_generators": {
+      "default": [
+        "C1",
+        "C6",
+        "C3",
+        "C2",
+        "C4"
+      ],
+      "equal_weights": [
+        "C1",
+        "C6",
+        "C3",
+        "C2",
+        "C4"
+      ],
+      "licence_weight_40pct": [
+        "C1",
+        "C6",
+        "C3",
+        "C2",
+        "C4"
+      ]
+    },
+    "note": "Order of the five generator rows under default weights, equal weights and a 40% licence weight."
+  },
+  "security_privacy": [
+    {
+      "id": "SEC-01",
+      "topic": "Uploading real Suzlon images to external model hubs or hosted APIs",
+      "status": "UNKNOWN",
+      "finding": "No evidence of client authorisation or of any data-processing terms for external services. Real client images must stay in an approved internal environment unless an explicit data-processing approval exists.",
+      "requirement": "No upload. Local, offline inference and training only.",
+      "basis": [
+        "LOC-06",
+        "ANALYSIS"
+      ]
+    },
+    {
+      "id": "SEC-02",
+      "topic": "Offline operation",
+      "status": "REQUIREMENT",
+      "finding": "HF_HUB_OFFLINE=1 stops all Hub HTTP calls. The CycleGAN download script fetches weights over plain HTTP with wget, and StyleGAN README examples load networks from a URL, so both must be pre-staged and hash-checked.",
+      "requirement": "Mirror all artifacts internally before use; run with the network blocked.",
+      "basis": [
+        "SRC-16",
+        "SRC-05",
+        "SRC-10"
+      ]
+    },
+    {
+      "id": "SEC-03",
+      "topic": "Telemetry",
+      "status": "RISK",
+      "finding": "Hugging Face libraries collect usage data by default; HF_HUB_DISABLE_TELEMETRY=1 or DO_NOT_TRACK disables it. CycleGAN lists wandb in environment.yml (used only with --use_wandb). StyleGAN2-ADA states nothing about telemetry (UNKNOWN).",
+      "requirement": "Disable telemetry in the environment; do not install or enable wandb.",
+      "basis": [
+        "SRC-16",
+        "SRC-03",
+        "SRC-04",
+        "SRC-10"
+      ]
+    },
+    {
+      "id": "SEC-04",
+      "topic": "Model download provenance",
+      "status": "RISK",
+      "finding": "The same SD 1.5 inpainting content is served under several IDs; the current owner differs from the requested one and one card is a mirror of a deprecated, unaffiliated repository. Hub IDs and owners are not stable identifiers.",
+      "requirement": "Record exact revision SHA and weight SHA-256; fetch from an internal mirror only.",
+      "basis": [
+        "SRC-17",
+        "SRC-18",
+        "SRC-19"
+      ]
+    },
+    {
+      "id": "SEC-05",
+      "topic": "Weight file formats",
+      "status": "RISK",
+      "finding": "The SD 1.5 inpainting repository ships .ckpt and .bin pickle files next to safetensors; StyleGAN2-ADA networks are pickles loaded with pickle.load. Unpickling untrusted files can run arbitrary code.",
+      "requirement": "Accept safetensors only; never unpickle unreviewed files; scan artifacts.",
+      "basis": [
+        "SRC-17",
+        "SRC-10"
+      ]
+    },
+    {
+      "id": "SEC-06",
+      "topic": "Prompt and data logging",
+      "status": "UNKNOWN",
+      "finding": "No evidence about prompt or image logging by these tools.",
+      "requirement": "No logging to third-party services; local logs only, with a retention rule.",
+      "basis": [
+        "ANALYSIS"
+      ]
+    },
+    {
+      "id": "SEC-07",
+      "topic": "Artifact retention, client-data usage and derivative-image rights",
+      "status": "UNKNOWN",
+      "finding": "Rights to create, keep and use derivatives of Suzlon images are not recorded.",
+      "requirement": "Written client authorisation covering synthetic derivatives, storage and training use.",
+      "basis": [
+        "LOC-06"
+      ]
+    },
+    {
+      "id": "SEC-08",
+      "topic": "Export and storage controls",
+      "status": "REQUIREMENT",
+      "finding": "Synthetic outputs are derived from client frames and inherit their sensitivity.",
+      "requirement": "Keep under gan_data/synthetic with the .synthetic marker; no export without approval.",
+      "basis": [
+        "LOC-04"
+      ]
+    },
+    {
+      "id": "SEC-09",
+      "topic": "Model supply chain and gated models",
+      "status": "RISK",
+      "finding": "Some models are gated and need an access token and acceptance of terms (FLUX.1 Fill dev: gated auto). Tokens are sent on Hub requests by default.",
+      "requirement": "Dedicated service account; HF_HUB_DISABLE_IMPLICIT_TOKEN=1; no personal tokens.",
+      "basis": [
+        "SRC-22",
+        "SRC-16"
+      ]
+    },
+    {
+      "id": "SEC-10",
+      "topic": "Training-data safety of general-purpose models",
+      "status": "RISK",
+      "finding": "The SD 1.5 card states its LAION training data contains adult material and is not fit for product use without extra safety mechanisms.",
+      "requirement": "Define safety controls and review the safety-checker weights as part of the model review.",
+      "basis": [
+        "SRC-18"
+      ]
+    },
+    {
+      "id": "SEC-11",
+      "topic": "Remote update or restriction clause",
+      "status": "RISK",
+      "finding": "OpenRAIL-M Section 7 lets the licensor restrict or update the Model remotely and asks users to use the latest version. This conflicts with a frozen, offline, hash-pinned model.",
+      "requirement": "Legal review of how this clause applies to an offline, pinned copy.",
+      "basis": [
+        "SRC-20"
+      ]
+    }
+  ],
+  "recommendation": {
+    "outcome": "NO PRODUCTION GENERATOR CAN CURRENTLY BE APPROVED",
+    "best_development_only_option": "C1 procedural-v2 (DEVELOPMENT_ONLY)",
+    "best_technical_production_candidate_pending_approvals": "C6 mask-guided diffusion inpainting, run through a Diffusers-style pipeline with ONE exactly identified model that first passes the model review (C7). Not approved, not selected, not runnable today.",
+    "not_recommended": [
+      "C4 StyleGAN2-ADA (non-commercial licence, data and runtime mismatch)",
+      "C2 CycleGAN (needs verified healthy and defect domains; no masks)",
+      "C3 pix2pix (needs aligned pairs; none exist)"
+    ],
+    "evidence_still_needed": [
+      "Exact model ID, revision, weight SHA-256 and a completed review template for every shortlisted model.",
+      "Readable licence and model card for stabilityai/stable-diffusion-2-inpainting and the FLUX.1 Fill dev licence text (both returned HTTP 401).",
+      "Legal conclusion on the CreativeML OpenRAIL-M derivative-of-model and remote-update clauses.",
+      "Licence text of openrail++ and the base-model chain for the SDXL inpainting fine-tune.",
+      "Pretrained-weight and dataset terms for CycleGAN / pix2pix downloads, if those weights are ever used.",
+      "Any commercial terms from NVIDIA Research Licensing for StyleGAN2-ADA, if ever pursued.",
+      "Python 3.14 compatibility proof for Diffusers and its dependencies, or a decision to run in Python 3.11.",
+      "Client data-processing and derivative-rights approval.",
+      "Quality-gate definition and a measured realism check on domain imagery.",
+      "Authoritative annotations and a locked real hold-out (US-GAN-01)."
+    ],
+    "approvals_required": [
+      {
+        "owner_role": "Project owner / engineering lead",
+        "approves": [
+          "procedural-v2 source code and project licence",
+          "generator register entries",
+          "scope of synthetic data use"
+        ]
+      },
+      {
+        "owner_role": "Client (Suzlon) data owner / contract manager",
+        "approves": [
+          "use of real images to derive synthetic images",
+          "storage and training use",
+          "rights over derivative images"
+        ]
+      },
+      {
+        "owner_role": "Legal counsel",
+        "approves": [
+          "open-source licence review (BSD-style, Apache-2.0)",
+          "model licence review, including the OpenRAIL-M derivative clause for detector training",
+          "any NVIDIA commercial licence if StyleGAN2-ADA is ever pursued"
+        ]
+      },
+      {
+        "owner_role": "Information security / privacy",
+        "approves": [
+          "offline operation and telemetry-off policy",
+          "artifact provenance, SBOM and vulnerability scan results",
+          "GPU environment"
+        ]
+      },
+      {
+        "owner_role": "ML lead / quality owner",
+        "approves": [
+          "quality gate (realism, label fidelity, class plausibility)",
+          "reviewed masks and reference examples",
+          "source-frame versus hold-out rule"
+        ]
+      },
+      {
+        "owner_role": "Open-source / compliance board (if one exists)",
+        "approves": [
+          "register entries with evidence",
+          "dependency additions"
+        ]
+      }
+    ],
+    "proof_of_concept_entry_criteria": [
+      "A specific model ID shortlisted, with a completed model_review_template.json showing no UNKNOWN in a required field.",
+      "Written legal conclusion on the model licence, acceptable-use policy, output terms and the derivative-of-model question.",
+      "Written client authorisation for processing real frames in the controlled environment.",
+      "A controlled GPU environment built from a pinned, scanned container with a recorded SBOM and no outbound network.",
+      "Approved weights stored internally as safetensors with SHA-256 and revision recorded.",
+      "Reviewed masks and reference examples for at least one target class.",
+      "A defined quality gate and a rule excluding hold-out source frames.",
+      "Authoritative labels and a locked real hold-out from US-GAN-01, or an explicit decision to run the PoC without them for research only."
+    ],
+    "us_gan_09_exit_criteria": [
+      "Every candidate has a source-backed licence conclusion with an access date (done in this document).",
+      "Legal review is complete and recorded for the software, the exact model weights, training data and outputs of any chosen generator.",
+      "Approval evidence (approver, date, reference) exists for each approved item and is entered in gan/generator_approvals.json by its owner.",
+      "Client data-processing approval is recorded.",
+      "A controlled runtime exists and a PoC has passed the quality gate.",
+      "Source-frame and hold-out separation is enforced and tested for the chosen generator.",
+      "The decision (generator chosen or explicitly none) is signed off by the owners listed under required approvals."
+    ],
+    "next_actions": [
+      "Legal counsel to review SRC-20 (OpenRAIL-M) and decide whether a YOLO detector trained on generated images is a Derivative of the Model.",
+      "Shortlist at most two inpainting models by exact ID and complete the model review template for each.",
+      "Obtain access to the two unreadable cards and the FLUX licence, or drop those models.",
+      "Request written client authorisation for synthetic derivatives and training use.",
+      "Stand up the controlled GPU proof-of-concept environment described in environment_recommendation.md.",
+      "Define the quality gate with the ML lead.",
+      "Keep procedural-v2 DEVELOPMENT_ONLY; do not edit gan/generator_approvals.json until evidence exists.",
+      "Finish US-GAN-01 review so a real hold-out can exist."
+    ]
+  }
+}

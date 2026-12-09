@@ -1,0 +1,120 @@
+{
+  "frame": "vlcsnap-2025-09-30-16h40m42s018.png",
+  "partition": "train",
+  "status": "HAS_LABELS",
+  "boxes_px": [
+    {
+      "class": "erosion",
+      "x1": 1708.27,
+      "y1": 2.31,
+      "x2": 1797.13,
+      "y2": 214.42
+    },
+    {
+      "class": "erosion",
+      "x1": 1701.92,
+      "y1": 214.42,
+      "x2": 1755.87,
+      "y2": 382.22
+    },
+    {
+      "class": "erosion",
+      "x1": 1654.31,
+      "y1": 385.38,
+      "x2": 1717.79,
+      "y2": 569.0
+    },
+    {
+      "class": "erosion",
+      "x1": 1616.23,
+      "y1": 581.67,
+      "x2": 1689.22,
+      "y2": 831.78
+    },
+    {
+      "class": "erosion",
+      "x1": 1581.32,
+      "y1": 838.11,
+      "x2": 1647.97,
+      "y2": 1119.87
+    },
+    {
+      "class": "erosion",
+      "x1": 1524.2,
+      "y1": 1126.21,
+      "x2": 1613.06,
+      "y2": 1385.81
+    },
+    {
+      "class": "erosion",
+      "x1": 1495.64,
+      "y1": 1400.59,
+      "x2": 1552.76,
+      "y2": 1549.38
+    },
+    {
+      "class": "erosion",
+      "x1": 1457.55,
+      "y1": 1552.55,
+      "x2": 1527.37,
+      "y2": 1742.51
+    },
+    {
+      "class": "erosion",
+      "x1": 1406.77,
+      "y1": 1739.34,
+      "x2": 1489.29,
+      "y2": 1938.79
+    },
+    {
+      "class": "erosion",
+      "x1": 1400.43,
+      "y1": 1945.12,
+      "x2": 1451.21,
+      "y2": 2147.74
+    },
+    {
+      "class": "erosion",
+      "x1": 3183.98,
+      "y1": 1590.54,
+      "x2": 3336.32,
+      "y2": 1663.36
+    },
+    {
+      "class": "erosion",
+      "x1": 3069.74,
+      "y1": 1941.96,
+      "x2": 3133.21,
+      "y2": 2160.0
+    },
+    {
+      "class": "erosion",
+      "x1": 3606.07,
+      "y1": 2059.1,
+      "x2": 3672.72,
+      "y2": 2160.0
+    },
+    {
+      "class": "erosion",
+      "x1": 2825.37,
+      "y1": 2005.28,
+      "x2": 2866.63,
+      "y2": 2147.74
+    }
+  ],
+  "frame_sha256": "9c6d00e130dbab696011b8312b22ac335bfc6dc82e51084dcf81a47a66e5470a",
+  "label_sha256": "0583fc3999d6f1ca97d1004653cd78d29de973ec17f66d3e4b335143524bf57f",
+  "label_status": "POC_HUMAN_LABEL",
+  "markers": [
+    "POC_HUMAN_LABEL",
+    "POC_DEMO_NOT_PRODUCTION"
+  ],
+  "reviewer": "sravani",
+  "label_validation": {
+    "validator": "gan.synthetic_labels.validate_yolo_text",
+    "status": "PASSED"
+  },
+  "authoritative": false,
+  "production_use_allowed": false,
+  "empty_label_means": "a human confirmed no defect (NOT verified-clean ground truth)"
+}

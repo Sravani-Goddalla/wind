@@ -1,0 +1,65 @@
+{
+    "success": true,
+    "image_name": "051dfc1526c39e4ec98a3abc778874d8",
+    "total_detections": 5,
+    "counts": {
+        "erosion": 3,
+        "corrosion": 2
+    },
+    "detections": [
+        {
+            "class": "erosion",
+            "confidence": 0.67,
+            "bbox": [
+                270,
+                32,
+                286,
+                72
+            ]
+        },
+        {
+            "class": "erosion",
+            "confidence": 0.39,
+            "bbox": [
+                253,
+                139,
+                267,
+                163
+            ]
+        },
+        {
+            "class": "erosion",
+            "confidence": 0.33,
+            "bbox": [
+                273,
+                0,
+                305,
+                18
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.31,
+            "bbox": [
+                207,
+                391,
+                223,
+                444
+            ]
+        },
+        {
+            "class": "corrosion",
+            "confidence": 0.27,
+            "bbox": [
+                211,
+                366,
+                224,
+                439
+            ]
+        }
+    ],
+    "output_paths": {
+        "json_results": "C:\\Users\\anitra.koner\\OneDrive - Accenture\\angular project\\wind-defect-app\\ml-api-python\\outputs_new\\051dfc1526c39e4ec98a3abc778874d8_results.json",
+        "annotated_image": "C:\\Users\\anitra.koner\\OneDrive - Accenture\\angular project\\wind-defect-app\\ml-api-python\\outputs_new\\051dfc1526c39e4ec98a3abc778874d8_annotated.jpg"
+    }
+}

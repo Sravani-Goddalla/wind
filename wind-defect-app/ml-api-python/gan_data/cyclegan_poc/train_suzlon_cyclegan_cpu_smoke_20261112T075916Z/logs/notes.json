@@ -1,0 +1,4 @@
+﻿[
+    "ATTEMPT 1 FAILED BEFORE TRAINING: the official train.py rejected \u0027--gpu_ids -1\u0027 (unrecognized argument). Option does not exist at pinned commit 2a7afba2. No model was built and no iteration ran. This is an argument-compatibility finding, NOT a CPU-performance or model failure.",
+    "start/end times are approximate (taken from the run id and the RUNNER_END line)."
+]

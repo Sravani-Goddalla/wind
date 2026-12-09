@@ -1,0 +1,12 @@
+{
+  "poc": true,
+  "purpose": "DEMO_EXPERIMENT_ONLY",
+  "stage": "CYCLEGAN_CLIENT_DEMO_HUMAN_REVIEW",
+  "data_classification": "POC_SYNTHETIC_WORKING_DATA",
+  "derived_from_run": "demo_infer_cgdemo_20261115T144909Z",
+  "not_ground_truth": true,
+  "not_training_data": true,
+  "not_evaluation_data": true,
+  "not_holdout": true,
+  "not_inspection_result": true
+}

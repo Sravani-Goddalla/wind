@@ -1,0 +1,31 @@
+{
+  "mode": "PRODUCTION",
+  "active": {
+    "anomaly": "anomaly-c9337dbfa5f2",
+    "components": "components-ed837966e801"
+  },
+  "previous_active": {
+    "anomaly": null,
+    "components": null
+  },
+  "history": {
+    "anomaly": [
+      {
+        "version_id": "anomaly-c9337dbfa5f2",
+        "activated_at": "2026-11-16T04:51:45+00:00",
+        "by": "Sravani Goddalla (bootstrap by reference)",
+        "reason": "bootstrap"
+      }
+    ],
+    "components": [
+      {
+        "version_id": "components-ed837966e801",
+        "activated_at": "2026-11-16T04:51:45+00:00",
+        "by": "Sravani Goddalla (bootstrap by reference)",
+        "reason": "bootstrap"
+      }
+    ]
+  },
+  "activation_policy": "SERVICE_RESTART_ONLY",
+  "updated_at": "2026-11-16T04:51:45+00:00"
+}

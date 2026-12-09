@@ -1,0 +1,416 @@
+{
+  "schema": 1,
+  "id": "SYN_V2P1_012",
+  "markers": [
+    "SYNTHETIC",
+    "POC_DEMO_NOT_PRODUCTION",
+    "NOT_GROUND_TRUTH"
+  ],
+  "synthetic": true,
+  "label_source": "generation_mask",
+  "purpose": "POC_DEMO_NOT_PRODUCTION",
+  "training_eligible": false,
+  "evaluation_eligible": false,
+  "ground_truth": false,
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "accepted": false,
+  "method": "OpenCV Poisson seamless cloning restricted to an explicit mask + hard composite",
+  "source": {
+    "crop_id": "CRP-066fc14ac6cf2ab3",
+    "frame": "vlcsnap-2025-09-30-16h39m58s783.png",
+    "frame_sha256": "7d4b4486e401052e3a27c1836b75b0fc032fe66ed656db06227d366f0ed0d24b",
+    "crop_xyxy": [
+      1061,
+      1068,
+      1573,
+      1580
+    ],
+    "source_crop_sha256_png": "722516aa952afe304fa0ebe87ec7aef6ea59aa4270f4ce8150ac69a6370ad863",
+    "source_crop_pixels_sha256": "98c4098926ce5303d25e85d6607f17c47924b6876689a6f86112242eec15d6d0",
+    "healthy_evidence": "two-reviewer consensus healthy_blade_verified (Ram, Sravani Goddalla) under BLADE_EROSION_REVIEW_V1 (PROJECT_REVIEW_REQUIRED, so not formally verified)",
+    "training_side": true,
+    "is_evaluation_frame": false
+  },
+  "erosion_patch": {
+    "frame": "vlcsnap-2025-09-30-16h39m58s783.png",
+    "frame_sha256": "7d4b4486e401052e3a27c1836b75b0fc032fe66ed656db06227d366f0ed0d24b",
+    "human_box_index": 0,
+    "patch_xyxy_in_frame": [
+      290,
+      860,
+      730,
+      1300
+    ],
+    "patch_sha256_png": "12de2a25d3fc1d85763214e1b88fd174d66c35a5c18831fe7da3e60e0bb8fcdc",
+    "donor_mask_sha256_png": "ce1abd9119bb4f88d5edad796fa2b42ceddf7fc8e196c5dcb703dad4355ee232",
+    "label_basis": "human POC_HUMAN_LABEL erosion box (training frame)",
+    "donor_mask_rule": "pixel-contrast (Lab) inside the human box, dilated 5 px",
+    "is_evaluation_frame": false
+  },
+  "mask": {
+    "file": "mask.png",
+    "sha256_png": "354cd81b4096ea12db90f39c1d735d4833a970662a933475758c2ff6f1f00310",
+    "pixels": 27519,
+    "offset_xy_in_crop": [
+      57,
+      26
+    ],
+    "size_class": "large",
+    "blade_position": "centre",
+    "region_box": [
+      57,
+      26,
+      497,
+      466
+    ],
+    "dropped_small_components": [
+      [
+        274,
+        26,
+        290,
+        32
+      ],
+      [
+        359,
+        26,
+        368,
+        41
+      ],
+      [
+        410,
+        26,
+        418,
+        32
+      ],
+      [
+        57,
+        55,
+        67,
+        92
+      ],
+      [
+        373,
+        60,
+        383,
+        90
+      ],
+      [
+        140,
+        73,
+        150,
+        87
+      ],
+      [
+        492,
+        105,
+        497,
+        144
+      ],
+      [
+        57,
+        115,
+        65,
+        131
+      ],
+      [
+        494,
+        164,
+        497,
+        171
+      ],
+      [
+        335,
+        295,
+        345,
+        321
+      ],
+      [
+        126,
+        424,
+        136,
+        437
+      ],
+      [
+        474,
+        443,
+        482,
+        462
+      ],
+      [
+        111,
+        447,
+        125,
+        458
+      ],
+      [
+        444,
+        459,
+        456,
+        466
+      ]
+    ]
+  },
+  "blend": {
+    "function": "cv2.seamlessClone",
+    "flag": "MIXED_CLONE",
+    "center_xy": [
+      277,
+      246
+    ],
+    "composite": "out = source outside mask, blend inside mask (byte-identical outside)",
+    "opencv": "4.13.0"
+  },
+  "seed": {
+    "value": 20261201,
+    "use": "numpy default_rng: placement offset inside the chosen blade zone",
+    "slot": 11
+  },
+  "output": {
+    "file": "synthetic.png",
+    "sha256_png": "41a24121c4a7d4edb41f7b6d848073d61315325ab36471fe1b31fa30167d819b",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "yolo": {
+    "class": "erosion",
+    "class_id": 2,
+    "tight": {
+      "file": "labels_tight.txt",
+      "boxes_px": [
+        [
+          156,
+          26,
+          235,
+          194
+        ],
+        [
+          339,
+          26,
+          359,
+          121
+        ],
+        [
+          483,
+          26,
+          497,
+          102
+        ],
+        [
+          100,
+          36,
+          122,
+          56
+        ],
+        [
+          408,
+          37,
+          420,
+          55
+        ],
+        [
+          127,
+          40,
+          153,
+          61
+        ],
+        [
+          259,
+          52,
+          272,
+          69
+        ],
+        [
+          434,
+          52,
+          448,
+          90
+        ],
+        [
+          235,
+          74,
+          263,
+          118
+        ],
+        [
+          407,
+          102,
+          444,
+          371
+        ],
+        [
+          86,
+          120,
+          101,
+          140
+        ],
+        [
+          223,
+          120,
+          238,
+          141
+        ],
+        [
+          339,
+          127,
+          360,
+          233
+        ],
+        [
+          430,
+          135,
+          443,
+          153
+        ],
+        [
+          57,
+          146,
+          86,
+          202
+        ],
+        [
+          434,
+          162,
+          453,
+          211
+        ],
+        [
+          188,
+          185,
+          201,
+          198
+        ],
+        [
+          235,
+          204,
+          277,
+          397
+        ],
+        [
+          71,
+          209,
+          96,
+          309
+        ],
+        [
+          160,
+          209,
+          187,
+          246
+        ],
+        [
+          437,
+          216,
+          455,
+          250
+        ],
+        [
+          336,
+          245,
+          351,
+          290
+        ],
+        [
+          111,
+          248,
+          153,
+          291
+        ],
+        [
+          444,
+          253,
+          478,
+          433
+        ],
+        [
+          287,
+          255,
+          300,
+          280
+        ],
+        [
+          183,
+          293,
+          207,
+          313
+        ],
+        [
+          220,
+          309,
+          236,
+          326
+        ],
+        [
+          329,
+          324,
+          353,
+          456
+        ],
+        [
+          200,
+          326,
+          215,
+          348
+        ],
+        [
+          67,
+          328,
+          92,
+          360
+        ],
+        [
+          418,
+          372,
+          447,
+          391
+        ],
+        [
+          57,
+          377,
+          69,
+          399
+        ],
+        [
+          416,
+          404,
+          432,
+          437
+        ],
+        [
+          440,
+          442,
+          453,
+          457
+        ]
+      ],
+      "validation": "PASSED"
+    },
+    "region": {
+      "file": "labels_region.txt",
+      "boxes_px": [
+        [
+          57,
+          26,
+          497,
+          466
+        ]
+      ],
+      "validation": "PASSED"
+    },
+    "validator": "gan.synthetic_labels.validate_yolo_text (US-GAN-03)",
+    "convention_note": "both conventions are written because BLADE_DEFECT_LABEL_GUIDELINE_V2_DRAFT is PROJECT_REVIEW_REQUIRED"
+  },
+  "qc": {
+    "outside_mask_identical": true,
+    "mean_abs_L_change_in_mask": 3.86,
+    "seam_gradient_ratio": 2.411,
+    "mean_chroma_in_mask": 6.76,
+    "mask_on_blade_fraction": 1.0,
+    "flags": [
+      "LOW_VISIBLE_CHANGE"
+    ],
+    "note": "automatic QC flags only; a named human decides"
+  },
+  "created_at": "2026-12-01T09:11:31+00:00"
+}

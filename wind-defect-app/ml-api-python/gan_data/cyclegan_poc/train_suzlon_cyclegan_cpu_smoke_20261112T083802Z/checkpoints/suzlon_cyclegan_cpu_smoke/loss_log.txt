@@ -1,0 +1,9 @@
+================ Training Loss (Thu Nov 12 14:08:26 2026) ================
+[Rank 0] (epoch: 1, iters: 1, time: 1.916, data: 0.198) , D_A: 0.657, G_A: 0.864, cycle_A: 4.967, idt_A: 2.208, D_B: 1.103, G_B: 1.957, cycle_B: 4.372, idt_B: 2.519
+
+[Rank 0] (epoch: 1, iters: 2, time: 1.675, data: 0.088) , D_A: 0.548, G_A: 0.692, cycle_A: 3.958, idt_A: 2.930, D_B: 0.644, G_B: 1.322, cycle_B: 5.874, idt_B: 2.023
+
+[Rank 0] (epoch: 2, iters: 1, time: 1.375, data: 0.012) , D_A: 0.391, G_A: 0.560, cycle_A: 4.153, idt_A: 2.720, D_B: 0.531, G_B: 1.169, cycle_B: 5.445, idt_B: 2.095
+
+[Rank 0] (epoch: 2, iters: 2, time: 1.279, data: 0.012) , D_A: 0.404, G_A: 0.576, cycle_A: 3.292, idt_A: 2.598, D_B: 0.375, G_B: 0.887, cycle_B: 5.148, idt_B: 1.692
+

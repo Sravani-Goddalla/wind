@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "batch_id": "b_20261111_060335_9c0dfe",
+  "status": "COMPLETED",
+  "purpose": "GENERATION",
+  "replicates_batch_id": null,
+  "requested_quantity": 3,
+  "produced_quantity": 3,
+  "failed_quantity": 0,
+  "complete": true,
+  "shortfall": 0,
+  "generator": {
+    "key": "procedural-v2",
+    "name": "procedural",
+    "version": "v2",
+    "technique": "PROCEDURAL_RENDERING",
+    "generation_modes": [
+      "MASK_GUIDED_SYNTHESIS"
+    ],
+    "requires_gpu": false,
+    "requires_weights": false,
+    "registry_license_status": "INTERNAL_CODE_PENDING_PROJECT_APPROVAL",
+    "is_gan_or_diffusion": false
+  },
+  "gan_diffusion_status": "GATED_BY_US_GAN_09",
+  "target_class": "erosion",
+  "class_id": 2,
+  "component": "blade",
+  "component_source": "model_predicted_hint",
+  "batch_seed": 42,
+  "class_source": {
+    "type": "approved_class_mapping",
+    "path": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\class_mapping.json",
+    "authoritative": true,
+    "approved_by": "Sravani Goddalla",
+    "mapping_hash": "2063e04f19b894615622501e7488cdd450d606ceaa7914ac5a28cae2c4ae8711"
+  },
+  "class_names": [
+    "crack",
+    "damage",
+    "erosion",
+    "corrosion",
+    "shoe mark"
+  ],
+  "created_at": "2026-11-11T06:03:35+00:00",
+  "started_at": "2026-11-11T06:03:35+00:00",
+  "completed_at": "2026-11-11T06:03:41+00:00",
+  "license_gate_status": "DEVELOPMENT_ONLY",
+  "license_registry_sha256": "53c6342f9e34299519bc10e34d50e2e1959ba92dec0122d92205d4a01eeb760f",
+  "license_registry_record": {
+    "license_status": "INTERNAL_CODE_PENDING_PROJECT_APPROVAL",
+    "development_only_allowed": true,
+    "approved_by": null
+  },
+  "production_use_allowed": false,
+  "source_eligibility": {
+    "considered": 79,
+    "excluded_holdout": 0,
+    "excluded_no_component_hint": 2,
+    "excluded_unreadable": 0,
+    "eligible": 77
+  },
+  "source_set_sha256": "ad1f34bba9fb756f566369175a4087955761e52aa19be185ae7bbeefaeb4b0dc",
+  "source_frames": [
+    {
+      "path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m08s241.png",
+      "sha256": "a8f470ea2fe35cd8ad5083ebd35ab345af80b3698ec1defb42aa18874537d7cd",
+      "used_by": [
+        "syn_b_20261111_060335_9c0dfe_0000"
+      ]
+    },
+    {
+      "path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m30s948.png",
+      "sha256": "ced0a5e7a37994347ffa3649de64e335239d6bf1a14253ba3a9b6eab25c86acb",
+      "used_by": [
+        "syn_b_20261111_060335_9c0dfe_0001"
+      ]
+    },
+    {
+      "path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m38s400.png",
+      "sha256": "6f2a736d383abf86a1190128fdf947c1382173939eba4ec7fd34100e148efac2",
+      "used_by": [
+        "syn_b_20261111_060335_9c0dfe_0002"
+      ]
+    }
+  ],
+  "source_frames_verified_unchanged": true,
+  "files": [
+    {
+      "kind": "image",
+      "path": "images/syn_b_20261111_060335_9c0dfe_0000.png",
+      "sha256": "3551546babfefa309951d928d43bcf87ec1527d7306621b0b8283fe0d26be7ef",
+      "bytes": 995779
+    },
+    {
+      "kind": "mask",
+      "path": "masks/syn_b_20261111_060335_9c0dfe_0000.png",
+      "sha256": "aac418546ee38e7de30f195bf45e6fc1b124f040d39cc4f35a5ca94e81a85144",
+      "bytes": 10993
+    },
+    {
+      "kind": "label",
+      "path": "labels/syn_b_20261111_060335_9c0dfe_0000.txt",
+      "sha256": "e3243e70632fb55768c69f7c09ee2d8e156f53aa30c5e50210d7ff6207aa5ed6",
+      "bytes": 38
+    },
+    {
+      "kind": "meta",
+      "path": "meta/syn_b_20261111_060335_9c0dfe_0000.json",
+      "sha256": "ac396edc5d9679f50d37b578da392d3b709e78750da7be8fb78223d91a9ed461",
+      "bytes": 3890
+    },
+    {
+      "kind": "image",
+      "path": "images/syn_b_20261111_060335_9c0dfe_0001.png",
+      "sha256": "0b1f54bddcbe3fa51b5825a243f4bc67f54d42d72ec6d920b93f3411568dcb49",
+      "bytes": 1373372
+    },
+    {
+      "kind": "mask",
+      "path": "masks/syn_b_20261111_060335_9c0dfe_0001.png",
+      "sha256": "528ad076298cfab80c33ab54fbca478daa5d99f2db7bbed8a309039fd73b6cfa",
+      "bytes": 15970
+    },
+    {
+      "kind": "label",
+      "path": "labels/syn_b_20261111_060335_9c0dfe_0001.txt",
+      "sha256": "2e13dae9a2849070a07f096625dcb444265a48421eb5cbde297793a3aba6f0eb",
+      "bytes": 38
+    },
+    {
+      "kind": "meta",
+      "path": "meta/syn_b_20261111_060335_9c0dfe_0001.json",
+      "sha256": "c42bfa772b6bc480ff10006bf1224706dac97128c5eb9b22e4a1e3ab3f7eb63f",
+      "bytes": 3941
+    },
+    {
+      "kind": "image",
+      "path": "images/syn_b_20261111_060335_9c0dfe_0002.png",
+      "sha256": "6e9368f8fe660b961c37de0e394e25cf0d81aa933404c95566b812a579f2431c",
+      "bytes": 948638
+    },
+    {
+      "kind": "mask",
+      "path": "masks/syn_b_20261111_060335_9c0dfe_0002.png",
+      "sha256": "77211950829193ea8a9c809da7a7766588505c6999867c67a1b4f8b41ef5f36f",
+      "bytes": 12164
+    },
+    {
+      "kind": "label",
+      "path": "labels/syn_b_20261111_060335_9c0dfe_0002.txt",
+      "sha256": "fc6c456c069dc19c4e58860f3ffc098094c3d12b054afda310f7f10520681925",
+      "bytes": 38
+    },
+    {
+      "kind": "meta",
+      "path": "meta/syn_b_20261111_060335_9c0dfe_0002.json",
+      "sha256": "d1304283bb6ada3a4c445b027af6c13efd4343aae54bbe3d0064769185ab80c5",
+      "bytes": 3938
+    }
+  ],
+  "failures": [],
+  "error": null,
+  "parameters": {
+    "crop_size": 1024,
+    "patch_size": 400,
+    "surface_window": 200,
+    "surface_tries": 150,
+    "other_component_overlap_max": 0.2,
+    "avoid_predicted_defects": true,
+    "label_alpha_threshold": 0.1,
+    "min_mask_pixels": 20,
+    "field_conditions": false,
+    "max_attempts": 8
+  },
+  "environment": {
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "opencv": "4.13.0",
+    "platform": "Windows"
+  },
+  "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+  "holdout_conflicts": [],
+  "holdout_manifest": null,
+  "training_eligible": false,
+  "evaluation_eligible": false,
+  "eligibility_reasons": [
+    "LICENSE_GATE_DEVELOPMENT_ONLY",
+    "HOLDOUT_NOT_AVAILABLE"
+  ],
+  "equivalent_request_fingerprint": "609362091944504f2c414eaa74a43c995c147c99087a6db67b9ddbcd2e693b59"
+}

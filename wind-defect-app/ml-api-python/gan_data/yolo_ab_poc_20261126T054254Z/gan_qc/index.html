@@ -1,0 +1,67 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><title>A/B POC - human QC of GAN erosion boxes</title><style>body{font-family:sans-serif;margin:16px}h1{color:#b00;font-size:20px}.item{border:1px solid #bbb;padding:8px;margin:12px 0}.wm{position:fixed;top:40%;left:5%;font-size:56px;color:rgba(200,0,0,.07);transform:rotate(-20deg);pointer-events:none}.bar{position:sticky;top:0;background:#fff;padding:6px;border-bottom:2px solid #b00;z-index:2}#problems{color:#b00;white-space:pre-line}td,th{vertical-align:top;padding:4px}canvas{border:1px solid #444}.facts{margin:6px 0}</style></head><body><div class='wm'>POC_DEMO_NOT_PRODUCTION</div><h1>CYCLEGAN POC - DEMO EXPERIMENT ONLY<br>POC_DEMO_NOT_PRODUCTION - QC OF HUMAN EROSION BOXES</h1><p>Cyan boxes are the <b>existing human boxes</b>. No model prediction is shown and nothing is accepted automatically. Choose <b>ACCEPT_LABELS</b>, <b>REJECT_LABELS</b> (note required; the image leaves Dataset B) or <b>NEEDS_BOX_CORRECTION</b> (redraw the erosion region; your new boxes replace the old ones). Large boxes and 'unclear' notes are flagged here for your attention only. The CycleGAN outputs are never modified.</p><div class='bar'><label>Reviewer (full name) <input id='reviewer' size='30'></label> <button id='export'>Export QC JSON</button><div id='problems'></div></div><div id='cards'></div><script>const CFG={"kind": "AB_POC_GAN_QC", "experiment_id": "20261126T054254Z", "manifest_sha256": "73550295059eeb8512209fc76d72fcb397b03f05903083af44be6cf414a965bf", "items": [{"id": "CRP-79aa146738d60d87__cyclegan_demo_fakeB", "crop_id": "CRP-79aa146738d60d87", "src_rel": "../gan_review/images/source/CRP-79aa146738d60d87.png", "out_rel": "../gan_review/images/output/CRP-79aa146738d60d87__cyclegan_demo_fakeB.png", "boxes": [{"x1": 154.03, "y1": 9.85, "x2": 251.88, "y2": 248.62}], "n_boxes": 1, "largest_area_pct": 35.7, "note": "Image is unclear", "flags": ["LARGE_BOX", "NOTE_SAYS_UNCLEAR"]}, {"id": "CRP-8b7a40eeefa9c671__cyclegan_demo_fakeB", "crop_id": "CRP-8b7a40eeefa9c671", "src_rel": "../gan_review/images/source/CRP-8b7a40eeefa9c671.png", "out_rel": "../gan_review/images/output/CRP-8b7a40eeefa9c671__cyclegan_demo_fakeB.png", "boxes": [{"x1": 81.16, "y1": 0.0, "x2": 256.0, "y2": 256.0}], "n_boxes": 1, "largest_area_pct": 68.3, "note": "Image is unclear", "flags": ["LARGE_BOX", "NOTE_SAYS_UNCLEAR"]}, {"id": "CRP-a4f79ffcd0a06f0c__cyclegan_demo_fakeB", "crop_id": "CRP-a4f79ffcd0a06f0c", "src_rel": "../gan_review/images/source/CRP-a4f79ffcd0a06f0c.png", "out_rel": "../gan_review/images/output/CRP-a4f79ffcd0a06f0c__cyclegan_demo_fakeB.png", "boxes": [{"x1": 26.06, "y1": 3.41, "x2": 204.92, "y2": 246.25}], "n_boxes": 1, "largest_area_pct": 66.3, "note": "Image is unclear", "flags": ["LARGE_BOX", "NOTE_SAYS_UNCLEAR"]}, {"id": "CRP-b6d2769ee2a12f2f__cyclegan_demo_fakeB", "crop_id": "CRP-b6d2769ee2a12f2f", "src_rel": "../gan_review/images/source/CRP-b6d2769ee2a12f2f.png", "out_rel": "../gan_review/images/output/CRP-b6d2769ee2a12f2f__cyclegan_demo_fakeB.png", "boxes": [{"x1": 14.16, "y1": 3.39, "x2": 222.69, "y2": 238.02}], "n_boxes": 1, "largest_area_pct": 74.7, "note": "Image is unclear", "flags": ["LARGE_BOX", "NOTE_SAYS_UNCLEAR"]}, {"id": "CRP-cdcc15ae4953c66a__cyclegan_demo_fakeB", "crop_id": "CRP-cdcc15ae4953c66a", "src_rel": "../gan_review/images/source/CRP-cdcc15ae4953c66a.png", "out_rel": "../gan_review/images/output/CRP-cdcc15ae4953c66a__cyclegan_demo_fakeB.png", "boxes": [{"x1": 11.9, "y1": 31.33, "x2": 169.39, "y2": 163.37}, {"x1": 19.63, "y1": 180.72, "x2": 151.04, "y2": 250.12}], "n_boxes": 2, "largest_area_pct": 31.7, "note": "Image is unclear", "flags": ["LARGE_BOX", "NOTE_SAYS_UNCLEAR"]}, {"id": "CRP-f37e4af0079c5011__cyclegan_demo_fakeB", "crop_id": "CRP-f37e4af0079c5011", "src_rel": "../gan_review/images/source/CRP-f37e4af0079c5011.png", "out_rel": "../gan_review/images/output/CRP-f37e4af0079c5011__cyclegan_demo_fakeB.png", "boxes": [{"x1": 0.01, "y1": 0.0, "x2": 136.27, "y2": 206.76}, {"x1": 178.96, "y1": 0.0, "x2": 235.28, "y2": 114.33}], "n_boxes": 2, "largest_area_pct": 43.0, "note": "Image is unclear", "flags": ["LARGE_BOX", "NOTE_SAYS_UNCLEAR"]}, {"id": "CRP-fe9a88d8a2be5b89__cyclegan_demo_fakeB", "crop_id": "CRP-fe9a88d8a2be5b89", "src_rel": "../gan_review/images/source/CRP-fe9a88d8a2be5b89.png", "out_rel": "../gan_review/images/output/CRP-fe9a88d8a2be5b89__cyclegan_demo_fakeB.png", "boxes": [{"x1": 34.25, "y1": 0.0, "x2": 104.44, "y2": 253.78}, {"x1": 152.75, "y1": 164.67, "x2": 256.0, "y2": 256.0}], "n_boxes": 2, "largest_area_pct": 27.2, "note": "Image is unclear", "flags": ["LARGE_BOX", "NOTE_SAYS_UNCLEAR"]}], "size": 256, "decisions": ["ACCEPT_LABELS", "REJECT_LABELS", "NEEDS_BOX_CORRECTION"], "min_box_px": 4, "reserved": ["ai", "auto", "automatic", "bot", "model", "script", "system", "yolo"]};
+/*QC_CORE_START*/
+function qClamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function qR2(v){return Math.round(v*100)/100;}
+function qBox(x1,y1,x2,y2,S){return {x1:qR2(qClamp(Math.min(x1,x2),0,S)),y1:qR2(qClamp(Math.min(y1,y2),0,S)),x2:qR2(qClamp(Math.max(x1,x2),0,S)),y2:qR2(qClamp(Math.max(y1,y2),0,S))};}
+function qBoxOk(b,m){return (b.x2-b.x1)>=m&&(b.y2-b.y1)>=m;}
+function qcProblems(cfg,ann,reviewer){var p=[],rv=(reviewer||'').trim();
+ if(rv.length<2||!/[A-Za-z]/.test(rv)||cfg.reserved.indexOf(rv.toLowerCase())>=0){p.push('Enter your full name as reviewer.');}
+ cfg.items.forEach(function(it){var a=ann[it.id];
+  if(!a||!a.decision){p.push('No decision for '+it.crop_id);return;}
+  if(cfg.decisions.indexOf(a.decision)<0){p.push('Invalid decision for '+it.crop_id);return;}
+  if(a.decision==='REJECT_LABELS'&&!(a.notes||'').trim()){p.push('A note is required to reject '+it.crop_id);}
+  if(a.decision==='NEEDS_BOX_CORRECTION'&&(!a.boxes||a.boxes.length===0)){p.push('Redraw at least one erosion box for '+it.crop_id);}});
+ return p;}
+function qcExport(cfg,ann,reviewer,nowIso){
+ return {schema:1,kind:cfg.kind,experiment_id:cfg.experiment_id,manifest_sha256:cfg.manifest_sha256,reviewer:(reviewer||'').trim(),exported_at:nowIso,
+  items:cfg.items.map(function(it){var a=ann[it.id];
+   return {id:it.id,decision:a.decision,notes:(a.notes||''),boxes:a.decision==='NEEDS_BOX_CORRECTION'?a.boxes.map(function(b){return {class:'erosion',x1:b.x1,y1:b.y1,x2:b.x2,y2:b.y2};}):[]};})};}
+/*QC_CORE_END*/
+
+(function(){
+var S=CFG.size,Z=2,ann={},KEY='abpocqc:'+CFG.manifest_sha256;
+CFG.items.forEach(function(it){ann[it.id]={decision:null,notes:'',boxes:[]};});
+try{var s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.ann){CFG.items.forEach(function(it){if(s.ann[it.id]){ann[it.id]=s.ann[it.id];}});document.getElementById('reviewer').value=s.reviewer||'';}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({ann:ann,reviewer:document.getElementById('reviewer').value}));}catch(e){}}
+function rect(ctx,b,col,dash,lab){ctx.strokeStyle=col;ctx.lineWidth=2;ctx.setLineDash(dash?[6,4]:[]);ctx.strokeRect(b.x1*Z,b.y1*Z,(b.x2-b.x1)*Z,(b.y2-b.y1)*Z);ctx.setLineDash([]);
+ if(lab){ctx.fillStyle=col;ctx.font='12px sans-serif';ctx.fillText(lab,b.x1*Z+2,Math.max(12,b.y1*Z-3));}}
+function paint(it,cv,img,mode,drag){var ctx=cv.getContext('2d');ctx.imageSmoothingEnabled=false;ctx.drawImage(img,0,0,S*Z,S*Z);
+ if(mode==='overlay'){it.boxes.forEach(function(b,i){rect(ctx,b,'#00e5ff',false,'human #'+(i+1));});}
+ else{it.boxes.forEach(function(b){rect(ctx,b,'#ff5252',true,null);});ann[it.id].boxes.forEach(function(b,i){rect(ctx,b,'#ffea00',false,'new #'+(i+1));});
+  if(drag){ctx.strokeStyle='#ff4081';ctx.setLineDash([5,3]);ctx.strokeRect(drag.sx,drag.sy,drag.cx-drag.sx,drag.cy-drag.sy);ctx.setLineDash([]);}}}
+var host=document.getElementById('cards');
+CFG.items.forEach(function(it,n){
+ var div=document.createElement('div');div.className='item';div.id='c_'+it.id;
+ var opts=CFG.decisions.map(function(d){return '<label><input type="radio" name="d_'+it.id+'" value="'+d+'"> '+d+'</label><br>';}).join('');
+ div.innerHTML='<h3>#'+(n+1)+'  '+it.crop_id+'</h3>'+
+  '<table><tr><th>Original healthy source</th><th>CycleGAN output + existing human box(es)</th><th class="rd" style="display:none">Redraw erosion region (original boxes dashed red)</th></tr><tr>'+
+  '<td><img class="src" width="'+S*Z+'" height="'+S*Z+'" style="image-rendering:pixelated"></td>'+
+  '<td><canvas class="ov" width="'+S*Z+'" height="'+S*Z+'"></canvas></td>'+
+  '<td class="rd" style="display:none"><canvas class="rc" width="'+S*Z+'" height="'+S*Z+'" style="cursor:crosshair"></canvas><br>'+
+  '<button class="undo">Undo last box</button> <button class="clr">Clear new boxes</button> <span class="cnt"></span></td></tr></table>'+
+  '<div class="facts"><b>Crop ID:</b> '+it.crop_id+' &nbsp; <b>Boxes:</b> '+it.n_boxes+' &nbsp; <b>Largest box:</b> '+it.largest_area_pct+'% of the image &nbsp; '+
+  '<b>QC flags:</b> '+(it.flags.length?it.flags.join(', '):'none')+'<br><b>Existing note:</b> '+(it.note?it.note.replace(/&/g,'&amp;').replace(/</g,'&lt;'):'(none)')+'</div>'+
+  '<fieldset><legend>QC decision (required, nothing pre-selected)</legend>'+opts+'<label>Notes (required for REJECT_LABELS)<br><textarea rows="2" cols="70"></textarea></label></fieldset>';
+ host.appendChild(div);
+ var si=div.querySelector('.src'),ov=div.querySelector('.ov'),rc=div.querySelector('.rc'),rds=div.querySelectorAll('.rd'),ta=div.querySelector('textarea'),cnt=div.querySelector('.cnt');
+ var out=new Image(),drag=null;si.src=it.src_rel;
+ function show(){var on=ann[it.id].decision==='NEEDS_BOX_CORRECTION';for(var i=0;i<rds.length;i++){rds[i].style.display=on?'':'none';}cnt.textContent=ann[it.id].boxes.length+' new box(es)';if(out.complete&&out.naturalWidth){paint(it,rc,out,'redraw',drag);}}
+ out.onload=function(){paint(it,ov,out,'overlay',null);show();};out.src=it.out_rel;
+ ta.value=ann[it.id].notes||'';
+ div.querySelectorAll('input[type=radio]').forEach(function(r){if(ann[it.id].decision===r.value){r.checked=true;}
+  r.addEventListener('change',function(){ann[it.id].decision=r.value;save();show();});});
+ ta.addEventListener('input',function(){ann[it.id].notes=ta.value;save();});
+ function pos(e){var r=rc.getBoundingClientRect();return {x:(e.clientX-r.left)*rc.width/r.width,y:(e.clientY-r.top)*rc.height/r.height};}
+ rc.addEventListener('mousedown',function(e){if(e.button!==0){return;}var p=pos(e);drag={sx:p.x,sy:p.y,cx:p.x,cy:p.y};});
+ rc.addEventListener('mousemove',function(e){if(drag){var p=pos(e);drag.cx=p.x;drag.cy=p.y;show();}});
+ window.addEventListener('mouseup',function(){if(!drag){return;}var d=drag;drag=null;var b=qBox(d.sx/Z,d.sy/Z,d.cx/Z,d.cy/Z,S);
+  if(qBoxOk(b,CFG.min_box_px)){ann[it.id].boxes.push(b);save();}else if(Math.abs(d.cx-d.sx)+Math.abs(d.cy-d.sy)>=5){alert('Box too small (minimum '+CFG.min_box_px+' px in the 256 px image).');}show();});
+ div.querySelector('.undo').onclick=function(){ann[it.id].boxes.pop();save();show();};
+ div.querySelector('.clr').onclick=function(){ann[it.id].boxes=[];save();show();};
+});
+document.getElementById('export').onclick=function(){var rv=document.getElementById('reviewer').value,p=qcProblems(CFG,ann,rv),box=document.getElementById('problems');
+ if(p.length){box.textContent=p.join('\n');return;}box.textContent='';var now=new Date().toISOString(),o=qcExport(CFG,ann,rv,now);
+ var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(o,null,2)],{type:'application/json'}));a.download='ab_poc_gan_qc_'+now.replace(/[:.]/g,'-')+'.json';a.click();};
+document.getElementById('reviewer').addEventListener('input',save);
+})();
+</script></body></html>

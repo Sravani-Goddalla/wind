@@ -1,0 +1,36 @@
+{
+  "frame": "vlcsnap-2025-09-30-16h41m20s850.png",
+  "partition": "eval",
+  "status": "HAS_LABELS",
+  "boxes_px": [
+    {
+      "class": "erosion",
+      "x1": 2101.43,
+      "y1": 339.12,
+      "x2": 2627.79,
+      "y2": 1484.75
+    },
+    {
+      "class": "erosion",
+      "x1": 1796.39,
+      "y1": 1988.95,
+      "x2": 2424.42,
+      "y2": 2153.04
+    }
+  ],
+  "frame_sha256": "8adb0873594e0d0deee910c04da9865332ba7ef4245915d8308f4df3a8aeadfa",
+  "label_sha256": "e024a198215723789f61168f8ab6c3dccca1a19efc090b512ce25ebd87e407a1",
+  "label_status": "POC_HUMAN_LABEL",
+  "markers": [
+    "POC_HUMAN_LABEL",
+    "POC_DEMO_NOT_PRODUCTION"
+  ],
+  "reviewer": "sravani",
+  "label_validation": {
+    "validator": "gan.synthetic_labels.validate_yolo_text",
+    "status": "PASSED"
+  },
+  "authoritative": false,
+  "production_use_allowed": false,
+  "empty_label_means": "a human confirmed no defect (NOT verified-clean ground truth)"
+}

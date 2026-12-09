@@ -1,0 +1,18 @@
+{
+  "package_id": "pkg_cset_6ec0b49164e3_adj_52a0e0b3",
+  "allowed_verdicts": [
+    "healthy_blade_verified",
+    "erosion_blade_verified",
+    "other_defect",
+    "uncertain_unusable",
+    "not_blade"
+  ],
+  "items": [
+    {
+      "crop_id": "CRP-52a0e0b31f0b4848",
+      "crop_image": "crops/CRP-52a0e0b31f0b4848.png",
+      "context_image": "context/CRP-52a0e0b31f0b4848.jpg",
+      "crop_size": 512
+    }
+  ]
+}

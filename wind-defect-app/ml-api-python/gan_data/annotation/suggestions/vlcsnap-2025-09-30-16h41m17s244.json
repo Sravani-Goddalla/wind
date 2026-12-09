@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "image_id": "vlcsnap-2025-09-30-16h41m17s244",
+  "image_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m17s244.png",
+  "image_rel": "BN_10592\\vlcsnap-2025-09-30-16h41m17s244.png",
+  "image_sha256": "9e15efd8e12da5b24151dc1ce44d1fd25cc6bbe5f0d165c173475cd63f64b328",
+  "width": 3840,
+  "height": 2160,
+  "annotation_status": "model_predicted",
+  "model_predicted": true,
+  "ground_truth": false,
+  "generated": "2026-11-10T06:59:51+00:00",
+  "models": {
+    "anomaly": {
+      "path": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\best_data_patch_v8s.pt",
+      "sha256": "c9337dbfa5f229f51f2a81689681428113a78de930bd084a7968db43cf488a47"
+    },
+    "components": {
+      "path": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\parts_model.pt",
+      "sha256": "ed837966e80196e2826dbfbf8c95a351e2ed828dec7bc236883696cdb7ea6673"
+    }
+  },
+  "thresholds": {
+    "anomaly_conf": 0.25,
+    "components_conf": 0.5
+  },
+  "class_names": [
+    "crack",
+    "damage",
+    "erosion",
+    "corrosion",
+    "shoe mark"
+  ],
+  "class_source": {
+    "type": "model_checkpoint",
+    "path": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\best_data_patch_v8s.pt",
+    "authoritative": false
+  },
+  "defects": [
+    {
+      "index": 0,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.59,
+      "bbox_xyxy": [
+        1708.478515625,
+        1243.119155883789,
+        1740.560546875,
+        1263.5970306396484
+      ],
+      "yolo": [
+        0.449094,
+        0.580258,
+        0.008355,
+        0.00948
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.937,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 1,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.47,
+      "bbox_xyxy": [
+        1533.1841430664062,
+        1947.164306640625,
+        1577.8255004882812,
+        1984.088134765625
+      ],
+      "yolo": [
+        0.405079,
+        0.910012,
+        0.011625,
+        0.017094
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.937,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 2,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.39,
+      "bbox_xyxy": [
+        1661.021484375,
+        536.8641967773438,
+        1688.005615234375,
+        617.2774047851562
+      ],
+      "yolo": [
+        0.436071,
+        0.267162,
+        0.007027,
+        0.037228
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.937,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 3,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.37,
+      "bbox_xyxy": [
+        1647.5687255859375,
+        1195.8778991699219,
+        1683.4344482421875,
+        1239.4464721679688
+      ],
+      "yolo": [
+        0.433724,
+        0.563732,
+        0.00934,
+        0.020171
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.937,
+        "method": "inside"
+      }
+    },
+    {
+      "index": 4,
+      "class": "erosion",
+      "class_id": 2,
+      "confidence": 0.33,
+      "bbox_xyxy": [
+        1533.1583251953125,
+        1833.6705932617188,
+        1564.0770263671875,
+        1896.4990844726562
+      ],
+      "yolo": [
+        0.403286,
+        0.863465,
+        0.008052,
+        0.029087
+      ],
+      "component": {
+        "class": "blade",
+        "confidence": 0.937,
+        "method": "inside"
+      }
+    }
+  ],
+  "components": [
+    {
+      "class": "blade",
+      "confidence": 0.937,
+      "bbox_xyxy": [
+        1485.500244140625,
+        28.63929557800293,
+        2863.197998046875,
+        2160.0
+      ]
+    }
+  ],
+  "suggested_component": {
+    "class": "blade",
+    "confidence": 0.937
+  }
+}

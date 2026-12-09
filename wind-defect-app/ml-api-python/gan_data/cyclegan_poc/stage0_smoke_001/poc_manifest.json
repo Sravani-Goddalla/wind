@@ -1,0 +1,3781 @@
+{
+  "schema": 1,
+  "stage": "STAGE_0_SMOKE_PREP",
+  "run_id": "stage0_smoke_001",
+  "created_at": "2026-11-12T06:20:41+00:00",
+  "purpose": "INTEGRATION_ONLY: checks that a CycleGAN-style dataset folder can be built. The A/B partitions are arbitrary; this data must not be used for meaningful training or evaluation.",
+  "source_root": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592",
+  "source_roots": [
+    "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592"
+  ],
+  "split_rule": "eligible frames sorted by source sha256 ascending; one representative per similarity group (first eligible in that order); the first 8 representatives take partitions [trainA,trainA,trainB,trainB,testA,testA,testB,testB] by rank. Hints and predictions are not inputs.",
+  "selection_rule": "eligible frames sorted by source sha256 ascending; one representative per similarity group (first eligible in that order); the first 8 representatives take partitions [trainA,trainA,trainB,trainB,testA,testA,testB,testB] by rank. Hints and predictions are not inputs.",
+  "similarity": {
+    "algorithm": "dhash_9x8_gray_INTER_AREA_64bit",
+    "threshold_hamming_bits": 10,
+    "grouping": "union-find over ALL frame pairs with hamming <= threshold (includes consecutive frames); one group per connected component, so chains of near-duplicates stay together",
+    "group_count": 29,
+    "groups": [
+      {
+        "group_id": "G06dadd1b8ed6",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h39m59s924.png"
+        ],
+        "member_sha256": [
+          "06dadd1b8ed6167de5ab0bac85316392638c6613a50e2a2c3cb0fb42100db7f2"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": "06dadd1b8ed6167de5ab0bac85316392638c6613a50e2a2c3cb0fb42100db7f2"
+      },
+      {
+        "group_id": "G0729d3c43f97",
+        "size": 15,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m20s914.png",
+          "vlcsnap-2025-09-30-16h40m21s674.png",
+          "vlcsnap-2025-09-30-16h40m22s700.png",
+          "vlcsnap-2025-09-30-16h40m23s746.png",
+          "vlcsnap-2025-09-30-16h40m24s812.png",
+          "vlcsnap-2025-09-30-16h40m25s913.png",
+          "vlcsnap-2025-09-30-16h40m27s139.png",
+          "vlcsnap-2025-09-30-16h40m28s370.png",
+          "vlcsnap-2025-09-30-16h40m29s507.png",
+          "vlcsnap-2025-09-30-16h40m30s948.png",
+          "vlcsnap-2025-09-30-16h40m32s344.png",
+          "vlcsnap-2025-09-30-16h40m33s415.png",
+          "vlcsnap-2025-09-30-16h40m34s496.png",
+          "vlcsnap-2025-09-30-16h40m35s528.png",
+          "vlcsnap-2025-09-30-16h40m36s929.png"
+        ],
+        "member_sha256": [
+          "6d6b2be166eea0fed0751dd3de62d296efc01b924412586a1f74a5e6df21824c",
+          "80a6466927108401f5a37632d41fd435903aac483f41c0187fb47ba4080c8cda",
+          "89fe730381377c78c2dd2aa85e671894541eaa0ac0f0b8401dda8007941e91f8",
+          "ff086b062530a5c65c3357d5e4958f7eceab0f079d5eb34ff94c4a28960ef263",
+          "705e5d5a240cda83a69292168b8f81e0d0b61eef3a624b8d1fd21770218f81c5",
+          "0729d3c43f974c8f25fcfb617ef88fd90b30375005fb4ffe5769f392d94a3f79",
+          "b751dcfdc9d6e3e95aa2742ce3c72e16ea676eef863f0b9fa96fa4b485b09d02",
+          "dd5a681b2d135fcd0a42f806a5aac7f45bd9c2f9dbbecac8cb4e0b838518b660",
+          "dd00e3127f94486eaf822ec72c2ad7798889308c431844d8aa9080c421fac619",
+          "ced0a5e7a37994347ffa3649de64e335239d6bf1a14253ba3a9b6eab25c86acb",
+          "0cd988f04c728269c2f415810e403e8e28493b84e16c96386325fb4afa7dfeba",
+          "cb34a4941020b2d1abaff8e11cd34addc3e60ee065680de8c1e063ecfe432a31",
+          "7b9e6ee66743dadab9ca1d2dda7465afd9f141e1b8a84c142d5e304e34612ef1",
+          "3d3bac000083800fbf02d95676b5f5e001c5de8924e76e935cb7277f5630e8da",
+          "94630d4145a09536cec4e92630078bbfd58ac6c2e742aefaf6b1e785e1ec0051"
+        ],
+        "consecutive_hamming_by_filename": [
+          5,
+          2,
+          7,
+          4,
+          9,
+          4,
+          6,
+          10,
+          5,
+          2,
+          12,
+          10,
+          9,
+          8
+        ],
+        "max_pairwise_hamming": 36,
+        "selected_sha256": "0cd988f04c728269c2f415810e403e8e28493b84e16c96386325fb4afa7dfeba"
+      },
+      {
+        "group_id": "G07999bd68f52",
+        "size": 15,
+        "members": [
+          "vlcsnap-2025-09-30-16h41m12s533.png",
+          "vlcsnap-2025-09-30-16h41m14s521.png",
+          "vlcsnap-2025-09-30-16h41m15s948.png",
+          "vlcsnap-2025-09-30-16h41m17s244.png",
+          "vlcsnap-2025-09-30-16h41m19s363.png",
+          "vlcsnap-2025-09-30-16h41m20s850.png",
+          "vlcsnap-2025-09-30-16h41m22s532.png",
+          "vlcsnap-2025-09-30-16h41m24s514.png",
+          "vlcsnap-2025-09-30-16h41m26s047.png",
+          "vlcsnap-2025-09-30-16h41m27s683.png",
+          "vlcsnap-2025-09-30-16h41m28s954.png",
+          "vlcsnap-2025-09-30-16h41m30s721.png",
+          "vlcsnap-2025-09-30-16h41m32s322.png",
+          "vlcsnap-2025-09-30-16h41m34s706.png",
+          "vlcsnap-2025-09-30-16h41m35s933.png"
+        ],
+        "member_sha256": [
+          "8fea456c0aa5199ca1e2c3dc10308c955846c14d1c21a6690fa772c4dac5c8cc",
+          "adde9eff34c46ee008433610f18b584999c5374a32c83724c3543bf5d6ee684f",
+          "d2375b9f4e4015f9fa06f22457254de3c053ae8c8c84eebdcbd8c44701e35e3d",
+          "9e15efd8e12da5b24151dc1ce44d1fd25cc6bbe5f0d165c173475cd63f64b328",
+          "9375b7b7adff802ec0e4e02464fc33751f6a02fe9a8240289b2e077f9bd348a3",
+          "8adb0873594e0d0deee910c04da9865332ba7ef4245915d8308f4df3a8aeadfa",
+          "60996d52779afffea6373a06fd2948ac9c4226701896fc88e8470c392fba11d9",
+          "7a297ebf195b64500ef07307dd03e8d278215d96626cf32d0b26178dfe156604",
+          "07999bd68f52316dddeb3e7555267171f200a0423a7c4fa7871961a1c816c73b",
+          "feea9004c4a30f52359d5af692b8d8aad8a9af7cf369e148e91c755cc8043445",
+          "0b1a3514f372f139b6bc89877833d4ec2a19582387795eddd2c09d6c804dce37",
+          "87fbf3ed674ede8770873f7245619370abd53a52cd9a92f4ffbdc8cdb11997c9",
+          "ff16760bc639400a8bf0ebc8b4754a7a69e777fcdcf8491a4ad65845965daa71",
+          "2c42657729994534a5867d1ac89eaa5c5d304b39ef90fea2a9288fa6d840fef9",
+          "ccd0055a78b8dea9cf8b5311db5cdbd4e71c204917d70dc4565ccbaeeb00321c"
+        ],
+        "consecutive_hamming_by_filename": [
+          3,
+          3,
+          7,
+          10,
+          5,
+          8,
+          5,
+          7,
+          9,
+          10,
+          7,
+          6,
+          3,
+          2
+        ],
+        "max_pairwise_hamming": 28,
+        "selected_sha256": "07999bd68f52316dddeb3e7555267171f200a0423a7c4fa7871961a1c816c73b"
+      },
+      {
+        "group_id": "G0911735d6f12",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m11s615.png"
+        ],
+        "member_sha256": [
+          "0911735d6f1288da8554ce8a10acdf6ec820fb01d21c4110ddd64fc18538d398"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": "0911735d6f1288da8554ce8a10acdf6ec820fb01d21c4110ddd64fc18538d398"
+      },
+      {
+        "group_id": "G0e3c95ed5711",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m45s564.png"
+        ],
+        "member_sha256": [
+          "0e3c95ed5711324530e4c9977290db3c5829381a2382b95ac7e8b02dc875f89f"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": "0e3c95ed5711324530e4c9977290db3c5829381a2382b95ac7e8b02dc875f89f"
+      },
+      {
+        "group_id": "G0eb32bb5b3d2",
+        "size": 3,
+        "members": [
+          "vlcsnap-2025-09-30-16h39m29s298.png",
+          "vlcsnap-2025-09-30-16h39m30s176.png",
+          "vlcsnap-2025-09-30-16h39m31s264.png"
+        ],
+        "member_sha256": [
+          "f1b107165a753f4258b6574eda5368ca508998458f936a7307c071b5fc7730c9",
+          "0eb32bb5b3d2ebd73ad6fad1abcfee992a82464b4229a75ce517bcb51f51fb9b",
+          "4545ff3b0043e7d519bd68c53c36d11dcd9d8a0835ef981788bc906d19ad6155"
+        ],
+        "consecutive_hamming_by_filename": [
+          4,
+          1
+        ],
+        "max_pairwise_hamming": 5,
+        "selected_sha256": "0eb32bb5b3d2ebd73ad6fad1abcfee992a82464b4229a75ce517bcb51f51fb9b"
+      },
+      {
+        "group_id": "G0f82af9220b3",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m58s931.png"
+        ],
+        "member_sha256": [
+          "0f82af9220b3903c5f731145100f7700bbc3c53265696659e26f4c08cd9e50f5"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": "0f82af9220b3903c5f731145100f7700bbc3c53265696659e26f4c08cd9e50f5"
+      },
+      {
+        "group_id": "G0fce9b82048b",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h39m34s823.png"
+        ],
+        "member_sha256": [
+          "0fce9b82048b747daae7c186634ce949cb56468894ae791ccc4b9a0131d1362f"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": "0fce9b82048b747daae7c186634ce949cb56468894ae791ccc4b9a0131d1362f"
+      },
+      {
+        "group_id": "G212f65366a6d",
+        "size": 12,
+        "members": [
+          "vlcsnap-2025-09-30-16h39m37s036.png",
+          "vlcsnap-2025-09-30-16h39m39s164.png",
+          "vlcsnap-2025-09-30-16h39m41s006.png",
+          "vlcsnap-2025-09-30-16h39m42s262.png",
+          "vlcsnap-2025-09-30-16h39m43s493.png",
+          "vlcsnap-2025-09-30-16h39m44s414.png",
+          "vlcsnap-2025-09-30-16h39m45s545.png",
+          "vlcsnap-2025-09-30-16h39m47s392.png",
+          "vlcsnap-2025-09-30-16h39m48s555.png",
+          "vlcsnap-2025-09-30-16h39m49s936.png",
+          "vlcsnap-2025-09-30-16h39m51s187.png",
+          "vlcsnap-2025-09-30-16h39m52s478.png"
+        ],
+        "member_sha256": [
+          "75b46dd75942df967c0402c3d97a13c2b337a29c4d0fd67695ffd0f7f559ad14",
+          "c74b3b4aa683892212ff8a68ccf57fb8353c79d5a9e5e92140ee3274845bac58",
+          "721368643654ae87df455dd72fee97fff30ebceb7ead4ff4db3c2ed114b35754",
+          "483e31c0a62e4dc9dfbe5cb401af0d7ec9b8f6998baa7b77d7baf522529a1fe2",
+          "212f65366a6d6c75f749a92a51641574e494ea793794cd5aecddb154bc924a0b",
+          "a559a7022f31ce80d0f80cd94609b85d8181493db768cfdff123e808ac59ad5d",
+          "ab725d8af17522735171f603b2858270d5c4f1b6e27b2eca6347ed1484bc58a8",
+          "5b8cd2d01f54d35d76d6f11058b0719ab2b3092f7faf155904c0e50fc46910ea",
+          "5218b383d2b4e3b6611c9c1032b70058c83852a0248c034afc338b6d4bda4a57",
+          "f5247276e94330aff124030faa93d99110561905bd90713b7794ccac2ec61d73",
+          "a75ae0c936e8e2d639458c495de42106a5b692bfdaf8620ad105bab12de2af9f",
+          "eb19b18e97452dbc61494e19056dbfe22d1598abcc4dd147d8c19657e696e3f9"
+        ],
+        "consecutive_hamming_by_filename": [
+          0,
+          10,
+          3,
+          7,
+          10,
+          8,
+          5,
+          6,
+          5,
+          3,
+          7
+        ],
+        "max_pairwise_hamming": 33,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G238d2f7f34b9",
+        "size": 2,
+        "members": [
+          "vlcsnap-2025-09-30-16h41m04s017.png",
+          "vlcsnap-2025-09-30-16h41m05s628.png"
+        ],
+        "member_sha256": [
+          "6f3e9d064aad4aa31a4c0559d2c29af91385fe794c1e290537384a2d2759cca8",
+          "238d2f7f34b997d015689c9f3fb14d80bd0356ec08f06537e3c0f74000f286b1"
+        ],
+        "consecutive_hamming_by_filename": [
+          10
+        ],
+        "max_pairwise_hamming": 10,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G2ab3689f5683",
+        "size": 2,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m39s064.png",
+          "vlcsnap-2025-09-30-16h40m39s940.png"
+        ],
+        "member_sha256": [
+          "7b8eca4339b135ea5cf9c576f765807bfebba7f03f7405ed7834137dd4c416c0",
+          "2ab3689f5683f701afb60b633f761b1f2cf1c38b5225c258ad20520ab4f028f8"
+        ],
+        "consecutive_hamming_by_filename": [
+          7
+        ],
+        "max_pairwise_hamming": 7,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G3b1566abd176",
+        "size": 3,
+        "members": [
+          "vlcsnap-2025-09-30-16h39m54s069.png",
+          "vlcsnap-2025-09-30-16h39m55s375.png",
+          "vlcsnap-2025-09-30-16h39m56s681.png"
+        ],
+        "member_sha256": [
+          "fbbd81bc5269449eecc4d5c0610678a2fb5a6ab02d0d4bd9ab089d7be572d69b",
+          "3b1566abd1764d70f81c5744aab435779267ead03d93d70781b8aa7af377bc2e",
+          "a622657cba724eaeb9cda3ae236be5751ce898a8a20fe3927cb5f1ad511f5e6c"
+        ],
+        "consecutive_hamming_by_filename": [
+          7,
+          4
+        ],
+        "max_pairwise_hamming": 11,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G448713f336a1",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h41m10s832.png"
+        ],
+        "member_sha256": [
+          "448713f336a19173b4890673c8cfe3388748ecc626e560c187eb4e101d064ced"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G5183b95aec6d",
+        "size": 3,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m14s922.png",
+          "vlcsnap-2025-09-30-16h40m15s669.png",
+          "vlcsnap-2025-09-30-16h40m17s160.png"
+        ],
+        "member_sha256": [
+          "76e82a707a5fe52f107ac202935dc75f2c0f3dd81eacb8ede2bb7a05b86fd6fb",
+          "5183b95aec6dc73d8b34bd1aec369984ed0354c048c1802cd83fba82c3d30e70",
+          "6924aedae6f111d628f2f9b5a65b383465135d4b92286738803925a7314eda92"
+        ],
+        "consecutive_hamming_by_filename": [
+          9,
+          3
+        ],
+        "max_pairwise_hamming": 12,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G586f75a50cf9",
+        "size": 3,
+        "members": [
+          "vlcsnap-2025-09-30-16h41m37s124.png",
+          "vlcsnap-2025-09-30-16h41m38s400.png",
+          "vlcsnap-2025-09-30-16h41m39s801.png"
+        ],
+        "member_sha256": [
+          "d633a2b350302c57a0baef18aacb39963ac085ae1655f3f087b459f463ef6fcb",
+          "6f2a736d383abf86a1190128fdf947c1382173939eba4ec7fd34100e148efac2",
+          "586f75a50cf9078748dc2efbeb45d585d972a58bf158ed200e731753a4614ca2"
+        ],
+        "consecutive_hamming_by_filename": [
+          7,
+          9
+        ],
+        "max_pairwise_hamming": 14,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G5e11d917f8c8",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h41m01s384.png"
+        ],
+        "member_sha256": [
+          "5e11d917f8c80ee6f36c0363ab21aba9f49300b9a73b2dfe7cb5229a40a98faf"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G5e7d99b333e9",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m02s446.png"
+        ],
+        "member_sha256": [
+          "5e7d99b333e9b111e397ff9a10116f751adbc32dffb0d57e9a0e6a6f52611275"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G61f6ebe154e6",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h39m32s581.png"
+        ],
+        "member_sha256": [
+          "61f6ebe154e6a2e5f7d97925b15730a28b34f11fbe1f3833c16fd824eaecbc86"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G637689066f4f",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h39m25s311.png"
+        ],
+        "member_sha256": [
+          "637689066f4f5a7cb711971ca7e2a9bfbb91e50e95134265103ca21e09f1a2df"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G6776efc060e6",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m48s437.png"
+        ],
+        "member_sha256": [
+          "6776efc060e657052fb5bb0167879f0baf4b144ba7fdf2f55620de4774f54544"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G7405cba9c9cf",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m55s067.png"
+        ],
+        "member_sha256": [
+          "7405cba9c9cf63efe3c100a807e74e70c8844175cae4dead14ba3cefab63b467"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G74a687ba61e8",
+        "size": 2,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m40s967.png",
+          "vlcsnap-2025-09-30-16h40m42s018.png"
+        ],
+        "member_sha256": [
+          "74a687ba61e83a5a1360fb0bf6e2c106709cac612d045f8039a7377a97d3c0c1",
+          "9c6d00e130dbab696011b8312b22ac335bfc6dc82e51084dcf81a47a66e5470a"
+        ],
+        "consecutive_hamming_by_filename": [
+          5
+        ],
+        "max_pairwise_hamming": 5,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "G7d4b4486e401",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h39m58s783.png"
+        ],
+        "member_sha256": [
+          "7d4b4486e401052e3a27c1836b75b0fc032fe66ed656db06227d366f0ed0d24b"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "Ga746e12ec140",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m07s920.png"
+        ],
+        "member_sha256": [
+          "a746e12ec14048c5ea219f30861b5b271c36853276662f31b643df08217a9caa"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "Ga8f470ea2fe3",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h41m08s241.png"
+        ],
+        "member_sha256": [
+          "a8f470ea2fe35cd8ad5083ebd35ab345af80b3698ec1defb42aa18874537d7cd"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "Gb0b504150470",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m47s126.png"
+        ],
+        "member_sha256": [
+          "b0b504150470da3703e9faadfa5b99a743f80df3369818ccf07ce0d90375f7a0"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "Gb673ed348ea7",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m44s036.png"
+        ],
+        "member_sha256": [
+          "b673ed348ea79c81bf902413e0d845709de7bc7a1ae52fb4d714dc49ab7d8774"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "Gca7969861362",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m38s052.png"
+        ],
+        "member_sha256": [
+          "ca7969861362dac962b7bff4dd9cc8fed9f509e7fe3de8048e0afea911dd96b5"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      },
+      {
+        "group_id": "Gcda8321e286a",
+        "size": 1,
+        "members": [
+          "vlcsnap-2025-09-30-16h40m01s080.png"
+        ],
+        "member_sha256": [
+          "cda8321e286abb1f5c0f21a9d31a0fd79610d604fcbc92946534d8b59ea98fee"
+        ],
+        "consecutive_hamming_by_filename": [],
+        "max_pairwise_hamming": 0,
+        "selected_sha256": null
+      }
+    ]
+  },
+  "resize_method": "cv2.INTER_AREA",
+  "output_size": 128,
+  "crop_rule": "square crop, side = min(blade_w, blade_h) of the clipped blade hint box; offset along the long axis = round(int(sha256[:8],16)/0xFFFFFFFF * (long - side))",
+  "component_source": "model_predicted_hint",
+  "hint_used_for": "crop_placement_only",
+  "hint_min_confidence": 0.5,
+  "hint_provider": "annotation_suggestions",
+  "partition_counts": {
+    "trainA": 2,
+    "trainB": 2,
+    "testA": 2,
+    "testB": 2
+  },
+  "images": [
+    {
+      "name": "trainA_06dadd1b8ed6167d.png",
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m59s924.png",
+      "source_sha256": "06dadd1b8ed6167de5ab0bac85316392638c6613a50e2a2c3cb0fb42100db7f2",
+      "source_width": 3840,
+      "source_height": 2160,
+      "working_file": "dataset/trainA/trainA_06dadd1b8ed6167d.png",
+      "working_sha256": "b149089ca21379f5abc0f2154b2b27363b26e75a44736dc99276f6af355f0de1",
+      "perceptual_hash": "7730333172727272",
+      "phash_algorithm": "dhash_9x8_gray_INTER_AREA_64bit",
+      "similarity_group": "G06dadd1b8ed6",
+      "partition": "trainA",
+      "selection_rank": 0,
+      "crop_xyxy": [
+        882,
+        52,
+        2270,
+        1440
+      ],
+      "crop_rule": "square crop, side = min(blade_w, blade_h) of the clipped blade hint box; offset along the long axis = round(int(sha256[:8],16)/0xFFFFFFFF * (long - side))",
+      "resize_method": "cv2.INTER_AREA",
+      "output_size": 128,
+      "component_hint": {
+        "class": "blade",
+        "confidence": 0.915,
+        "bbox_xyxy": [
+          882.7053833007812,
+          32.75459289550781,
+          2270.66748046875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          882,
+          32,
+          2270,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m59s924.json",
+        "hint_file_sha256": "4c0086048fff4978d1b6dd913438599215f8e0e919c78b2b73ee91e621ea2eb3"
+      },
+      "component_source": "model_predicted_hint",
+      "hint_used_for": "crop_placement_only",
+      "split_rule": "eligible frames sorted by source sha256 ascending; one representative per similarity group (first eligible in that order); the first 8 representatives take partitions [trainA,trainA,trainB,trainB,testA,testA,testB,testB] by rank. Hints and predictions are not inputs.",
+      "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+      "run_id": "stage0_smoke_001",
+      "created_at": "2026-11-12T06:20:41+00:00",
+      "domain_semantics": "UNVERIFIED_NONE",
+      "split_status": "UNVERIFIED_SPLIT_SMOKE_ONLY",
+      "training_eligible": false,
+      "evaluation_eligible": false,
+      "production_use_allowed": false,
+      "license_gate_status": "NOT_APPROVED",
+      "label_source": "none"
+    },
+    {
+      "name": "trainA_07999bd68f52316d.png",
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m26s047.png",
+      "source_sha256": "07999bd68f52316dddeb3e7555267171f200a0423a7c4fa7871961a1c816c73b",
+      "source_width": 3840,
+      "source_height": 2160,
+      "working_file": "dataset/trainA/trainA_07999bd68f52316d.png",
+      "working_sha256": "82941022ff8547a420d4b350bfe9cd861889a7f70bdf4dd75f61ea7c0ddc6dec",
+      "perceptual_hash": "0691b9b93212f171",
+      "phash_algorithm": "dhash_9x8_gray_INTER_AREA_64bit",
+      "similarity_group": "G07999bd68f52",
+      "partition": "trainA",
+      "selection_rank": 1,
+      "crop_xyxy": [
+        1633,
+        62,
+        2905,
+        1334
+      ],
+      "crop_rule": "square crop, side = min(blade_w, blade_h) of the clipped blade hint box; offset along the long axis = round(int(sha256[:8],16)/0xFFFFFFFF * (long - side))",
+      "resize_method": "cv2.INTER_AREA",
+      "output_size": 128,
+      "component_hint": {
+        "class": "blade",
+        "confidence": 0.92,
+        "bbox_xyxy": [
+          1633.6016845703125,
+          37.21366500854492,
+          2905.3193359375,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1633,
+          37,
+          2905,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m26s047.json",
+        "hint_file_sha256": "673795a1564b898da48fcf9596d4899fdb3b876e69a4087a94f3d618a03c7539"
+      },
+      "component_source": "model_predicted_hint",
+      "hint_used_for": "crop_placement_only",
+      "split_rule": "eligible frames sorted by source sha256 ascending; one representative per similarity group (first eligible in that order); the first 8 representatives take partitions [trainA,trainA,trainB,trainB,testA,testA,testB,testB] by rank. Hints and predictions are not inputs.",
+      "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+      "run_id": "stage0_smoke_001",
+      "created_at": "2026-11-12T06:20:41+00:00",
+      "domain_semantics": "UNVERIFIED_NONE",
+      "split_status": "UNVERIFIED_SPLIT_SMOKE_ONLY",
+      "training_eligible": false,
+      "evaluation_eligible": false,
+      "production_use_allowed": false,
+      "license_gate_status": "NOT_APPROVED",
+      "label_source": "none"
+    },
+    {
+      "name": "trainB_0911735d6f1288da.png",
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m11s615.png",
+      "source_sha256": "0911735d6f1288da8554ce8a10acdf6ec820fb01d21c4110ddd64fc18538d398",
+      "source_width": 3840,
+      "source_height": 2160,
+      "working_file": "dataset/trainB/trainB_0911735d6f1288da.png",
+      "working_sha256": "61799be3b0f6eb7c29fc9402768ca5efbde42874da02b05d9a23a736b9f2e3cb",
+      "perceptual_hash": "302766616164e666",
+      "phash_algorithm": "dhash_9x8_gray_INTER_AREA_64bit",
+      "similarity_group": "G0911735d6f12",
+      "partition": "trainB",
+      "selection_rank": 2,
+      "crop_xyxy": [
+        1076,
+        113,
+        2070,
+        1107
+      ],
+      "crop_rule": "square crop, side = min(blade_w, blade_h) of the clipped blade hint box; offset along the long axis = round(int(sha256[:8],16)/0xFFFFFFFF * (long - side))",
+      "resize_method": "cv2.INTER_AREA",
+      "output_size": 128,
+      "component_hint": {
+        "class": "blade",
+        "confidence": 0.91,
+        "bbox_xyxy": [
+          1076.1075439453125,
+          74.28954315185547,
+          2070.14599609375,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1076,
+          74,
+          2070,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m11s615.json",
+        "hint_file_sha256": "8e48a153576851ee458ee98f7dc8042e1a769dc0eb11447ff87438e549100b76"
+      },
+      "component_source": "model_predicted_hint",
+      "hint_used_for": "crop_placement_only",
+      "split_rule": "eligible frames sorted by source sha256 ascending; one representative per similarity group (first eligible in that order); the first 8 representatives take partitions [trainA,trainA,trainB,trainB,testA,testA,testB,testB] by rank. Hints and predictions are not inputs.",
+      "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+      "run_id": "stage0_smoke_001",
+      "created_at": "2026-11-12T06:20:41+00:00",
+      "domain_semantics": "UNVERIFIED_NONE",
+      "split_status": "UNVERIFIED_SPLIT_SMOKE_ONLY",
+      "training_eligible": false,
+      "evaluation_eligible": false,
+      "production_use_allowed": false,
+      "license_gate_status": "NOT_APPROVED",
+      "label_source": "none"
+    },
+    {
+      "name": "trainB_0cd988f04c728269.png",
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m32s344.png",
+      "source_sha256": "0cd988f04c728269c2f415810e403e8e28493b84e16c96386325fb4afa7dfeba",
+      "source_width": 3840,
+      "source_height": 2160,
+      "working_file": "dataset/trainB/trainB_0cd988f04c728269.png",
+      "working_sha256": "f5f7db25deb1c975c5d0be8ced8e68cb712913c8a59d58744df8f45869595015",
+      "perceptual_hash": "5cdc5cdcdcdcdcdc",
+      "phash_algorithm": "dhash_9x8_gray_INTER_AREA_64bit",
+      "similarity_group": "G0729d3c43f97",
+      "partition": "trainB",
+      "selection_rank": 3,
+      "crop_xyxy": [
+        684,
+        73,
+        1403,
+        792
+      ],
+      "crop_rule": "square crop, side = min(blade_w, blade_h) of the clipped blade hint box; offset along the long axis = round(int(sha256[:8],16)/0xFFFFFFFF * (long - side))",
+      "resize_method": "cv2.INTER_AREA",
+      "output_size": 128,
+      "component_hint": {
+        "class": "blade",
+        "confidence": 0.638,
+        "bbox_xyxy": [
+          684.4946899414062,
+          1.4625548124313354,
+          1403.3204345703125,
+          2155.771728515625
+        ],
+        "clipped_bbox_xyxy": [
+          684,
+          1,
+          1403,
+          2155
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m32s344.json",
+        "hint_file_sha256": "2c32f58252a6f67e1762b0a22519c82a7077d8b250f0ea5d33a702ed2ba3799d"
+      },
+      "component_source": "model_predicted_hint",
+      "hint_used_for": "crop_placement_only",
+      "split_rule": "eligible frames sorted by source sha256 ascending; one representative per similarity group (first eligible in that order); the first 8 representatives take partitions [trainA,trainA,trainB,trainB,testA,testA,testB,testB] by rank. Hints and predictions are not inputs.",
+      "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+      "run_id": "stage0_smoke_001",
+      "created_at": "2026-11-12T06:20:41+00:00",
+      "domain_semantics": "UNVERIFIED_NONE",
+      "split_status": "UNVERIFIED_SPLIT_SMOKE_ONLY",
+      "training_eligible": false,
+      "evaluation_eligible": false,
+      "production_use_allowed": false,
+      "license_gate_status": "NOT_APPROVED",
+      "label_source": "none"
+    },
+    {
+      "name": "testA_0e3c95ed57113245.png",
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m45s564.png",
+      "source_sha256": "0e3c95ed5711324530e4c9977290db3c5829381a2382b95ac7e8b02dc875f89f",
+      "source_width": 3840,
+      "source_height": 2160,
+      "working_file": "dataset/testA/testA_0e3c95ed57113245.png",
+      "working_sha256": "96234834e27d984d81812e550dc3870e25ac90faa152987b4e6cf7524c0d4026",
+      "perceptual_hash": "57d973438985c189",
+      "phash_algorithm": "dhash_9x8_gray_INTER_AREA_64bit",
+      "similarity_group": "G0e3c95ed5711",
+      "partition": "testA",
+      "selection_rank": 4,
+      "crop_xyxy": [
+        659,
+        87,
+        1346,
+        774
+      ],
+      "crop_rule": "square crop, side = min(blade_w, blade_h) of the clipped blade hint box; offset along the long axis = round(int(sha256[:8],16)/0xFFFFFFFF * (long - side))",
+      "resize_method": "cv2.INTER_AREA",
+      "output_size": 128,
+      "component_hint": {
+        "class": "blade",
+        "confidence": 0.859,
+        "bbox_xyxy": [
+          659.5714111328125,
+          5.954131603240967,
+          1346.8798828125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          659,
+          5,
+          1346,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m45s564.json",
+        "hint_file_sha256": "f2e3944a7de127d413b3a071e9ae00e3ade2616b97d35584fe23cc0c0a7ac589"
+      },
+      "component_source": "model_predicted_hint",
+      "hint_used_for": "crop_placement_only",
+      "split_rule": "eligible frames sorted by source sha256 ascending; one representative per similarity group (first eligible in that order); the first 8 representatives take partitions [trainA,trainA,trainB,trainB,testA,testA,testB,testB] by rank. Hints and predictions are not inputs.",
+      "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+      "run_id": "stage0_smoke_001",
+      "created_at": "2026-11-12T06:20:41+00:00",
+      "domain_semantics": "UNVERIFIED_NONE",
+      "split_status": "UNVERIFIED_SPLIT_SMOKE_ONLY",
+      "training_eligible": false,
+      "evaluation_eligible": false,
+      "production_use_allowed": false,
+      "license_gate_status": "NOT_APPROVED",
+      "label_source": "none"
+    },
+    {
+      "name": "testA_0eb32bb5b3d2ebd7.png",
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m30s176.png",
+      "source_sha256": "0eb32bb5b3d2ebd73ad6fad1abcfee992a82464b4229a75ce517bcb51f51fb9b",
+      "source_width": 3840,
+      "source_height": 2160,
+      "working_file": "dataset/testA/testA_0eb32bb5b3d2ebd7.png",
+      "working_sha256": "7155b8b875cae39625b0bf499a3748ccf87988a7a6af7418beb7a63b922d5cef",
+      "perceptual_hash": "3b35363626292222",
+      "phash_algorithm": "dhash_9x8_gray_INTER_AREA_64bit",
+      "similarity_group": "G0eb32bb5b3d2",
+      "partition": "testA",
+      "selection_rank": 5,
+      "crop_xyxy": [
+        1292,
+        88,
+        2149,
+        945
+      ],
+      "crop_rule": "square crop, side = min(blade_w, blade_h) of the clipped blade hint box; offset along the long axis = round(int(sha256[:8],16)/0xFFFFFFFF * (long - side))",
+      "resize_method": "cv2.INTER_AREA",
+      "output_size": 128,
+      "component_hint": {
+        "class": "blade",
+        "confidence": 0.901,
+        "bbox_xyxy": [
+          1292.962158203125,
+          14.551848411560059,
+          2149.474609375,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1292,
+          14,
+          2149,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m30s176.json",
+        "hint_file_sha256": "0fd7c851ff09b0fac6aee303b1018e4e8473f6e1e813297d3527ede8e3312768"
+      },
+      "component_source": "model_predicted_hint",
+      "hint_used_for": "crop_placement_only",
+      "split_rule": "eligible frames sorted by source sha256 ascending; one representative per similarity group (first eligible in that order); the first 8 representatives take partitions [trainA,trainA,trainB,trainB,testA,testA,testB,testB] by rank. Hints and predictions are not inputs.",
+      "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+      "run_id": "stage0_smoke_001",
+      "created_at": "2026-11-12T06:20:41+00:00",
+      "domain_semantics": "UNVERIFIED_NONE",
+      "split_status": "UNVERIFIED_SPLIT_SMOKE_ONLY",
+      "training_eligible": false,
+      "evaluation_eligible": false,
+      "production_use_allowed": false,
+      "license_gate_status": "NOT_APPROVED",
+      "label_source": "none"
+    },
+    {
+      "name": "testB_0f82af9220b3903c.png",
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m58s931.png",
+      "source_sha256": "0f82af9220b3903c5f731145100f7700bbc3c53265696659e26f4c08cd9e50f5",
+      "source_width": 3840,
+      "source_height": 2160,
+      "working_file": "dataset/testB/testB_0f82af9220b3903c.png",
+      "working_sha256": "1409f6e9a4600e7e2f67d4165f355272d0f6f84ce53532f749cfbf85d9a63d53",
+      "perceptual_hash": "26c736a172354463",
+      "phash_algorithm": "dhash_9x8_gray_INTER_AREA_64bit",
+      "similarity_group": "G0f82af9220b3",
+      "partition": "testB",
+      "selection_rank": 6,
+      "crop_xyxy": [
+        2121,
+        21,
+        2867,
+        767
+      ],
+      "crop_rule": "square crop, side = min(blade_w, blade_h) of the clipped blade hint box; offset along the long axis = round(int(sha256[:8],16)/0xFFFFFFFF * (long - side))",
+      "resize_method": "cv2.INTER_AREA",
+      "output_size": 128,
+      "component_hint": {
+        "class": "blade",
+        "confidence": 0.89,
+        "bbox_xyxy": [
+          2121.8447265625,
+          0.0,
+          2867.039306640625,
+          1092.47509765625
+        ],
+        "clipped_bbox_xyxy": [
+          2121,
+          0,
+          2867,
+          1092
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m58s931.json",
+        "hint_file_sha256": "440f2f141e777f4f91bb2f6a9f7ad1f401c23085f66395a2b38ce5995cfc2376"
+      },
+      "component_source": "model_predicted_hint",
+      "hint_used_for": "crop_placement_only",
+      "split_rule": "eligible frames sorted by source sha256 ascending; one representative per similarity group (first eligible in that order); the first 8 representatives take partitions [trainA,trainA,trainB,trainB,testA,testA,testB,testB] by rank. Hints and predictions are not inputs.",
+      "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+      "run_id": "stage0_smoke_001",
+      "created_at": "2026-11-12T06:20:41+00:00",
+      "domain_semantics": "UNVERIFIED_NONE",
+      "split_status": "UNVERIFIED_SPLIT_SMOKE_ONLY",
+      "training_eligible": false,
+      "evaluation_eligible": false,
+      "production_use_allowed": false,
+      "license_gate_status": "NOT_APPROVED",
+      "label_source": "none"
+    },
+    {
+      "name": "testB_0fce9b82048b747d.png",
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m34s823.png",
+      "source_sha256": "0fce9b82048b747daae7c186634ce949cb56468894ae791ccc4b9a0131d1362f",
+      "source_width": 3840,
+      "source_height": 2160,
+      "working_file": "dataset/testB/testB_0fce9b82048b747d.png",
+      "working_sha256": "64d21a1463ba9e9aa961d04a265973acf3d11bc8587d8722800ae512ee84f525",
+      "perceptual_hash": "3a3a3b3b3b3b7879",
+      "phash_algorithm": "dhash_9x8_gray_INTER_AREA_64bit",
+      "similarity_group": "G0fce9b82048b",
+      "partition": "testB",
+      "selection_rank": 7,
+      "crop_xyxy": [
+        1338,
+        91,
+        2564,
+        1317
+      ],
+      "crop_rule": "square crop, side = min(blade_w, blade_h) of the clipped blade hint box; offset along the long axis = round(int(sha256[:8],16)/0xFFFFFFFF * (long - side))",
+      "resize_method": "cv2.INTER_AREA",
+      "output_size": 128,
+      "component_hint": {
+        "class": "blade",
+        "confidence": 0.911,
+        "bbox_xyxy": [
+          1338.8555908203125,
+          36.73324203491211,
+          2564.42626953125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1338,
+          36,
+          2564,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m34s823.json",
+        "hint_file_sha256": "51ecacbdb74f3c9266f556805ccb25faca0e88fccfeeb68dc8bd832233fed034"
+      },
+      "component_source": "model_predicted_hint",
+      "hint_used_for": "crop_placement_only",
+      "split_rule": "eligible frames sorted by source sha256 ascending; one representative per similarity group (first eligible in that order); the first 8 representatives take partitions [trainA,trainA,trainB,trainB,testA,testA,testB,testB] by rank. Hints and predictions are not inputs.",
+      "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+      "run_id": "stage0_smoke_001",
+      "created_at": "2026-11-12T06:20:41+00:00",
+      "domain_semantics": "UNVERIFIED_NONE",
+      "split_status": "UNVERIFIED_SPLIT_SMOKE_ONLY",
+      "training_eligible": false,
+      "evaluation_eligible": false,
+      "production_use_allowed": false,
+      "license_gate_status": "NOT_APPROVED",
+      "label_source": "none"
+    }
+  ],
+  "candidates": [
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m59s924.png",
+      "source_sha256": "06dadd1b8ed6167de5ab0bac85316392638c6613a50e2a2c3cb0fb42100db7f2",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "7730333172727272",
+      "similarity_group": "G06dadd1b8ed6",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.915,
+        "bbox_xyxy": [
+          882.7053833007812,
+          32.75459289550781,
+          2270.66748046875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          882,
+          32,
+          2270,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m59s924.json",
+        "hint_file_sha256": "4c0086048fff4978d1b6dd913438599215f8e0e919c78b2b73ee91e621ea2eb3"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "selected",
+      "selection_rank": 0,
+      "partition": "trainA"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m25s913.png",
+      "source_sha256": "0729d3c43f974c8f25fcfb617ef88fd90b30375005fb4ffe5769f392d94a3f79",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "29e968e9f8d9d8d9",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "no_blade_component",
+      "blade_hint": null,
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_no_usable_blade_hint"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m26s047.png",
+      "source_sha256": "07999bd68f52316dddeb3e7555267171f200a0423a7c4fa7871961a1c816c73b",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "0691b9b93212f171",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.92,
+        "bbox_xyxy": [
+          1633.6016845703125,
+          37.21366500854492,
+          2905.3193359375,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1633,
+          37,
+          2905,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m26s047.json",
+        "hint_file_sha256": "673795a1564b898da48fcf9596d4899fdb3b876e69a4087a94f3d618a03c7539"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "selected",
+      "selection_rank": 1,
+      "partition": "trainA"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m11s615.png",
+      "source_sha256": "0911735d6f1288da8554ce8a10acdf6ec820fb01d21c4110ddd64fc18538d398",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "302766616164e666",
+      "similarity_group": "G0911735d6f12",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.91,
+        "bbox_xyxy": [
+          1076.1075439453125,
+          74.28954315185547,
+          2070.14599609375,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1076,
+          74,
+          2070,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m11s615.json",
+        "hint_file_sha256": "8e48a153576851ee458ee98f7dc8042e1a769dc0eb11447ff87438e549100b76"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "selected",
+      "selection_rank": 2,
+      "partition": "trainB"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m28s954.png",
+      "source_sha256": "0b1a3514f372f139b6bc89877833d4ec2a19582387795eddd2c09d6c804dce37",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "0691b131303333f3",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.927,
+        "bbox_xyxy": [
+          1567.672607421875,
+          34.19883728027344,
+          2793.950927734375,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1567,
+          34,
+          2793,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m28s954.json",
+        "hint_file_sha256": "19def8070b395e2a93cd95e43ed325b18965f77d680cce08ae2bf0f477066af9"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m32s344.png",
+      "source_sha256": "0cd988f04c728269c2f415810e403e8e28493b84e16c96386325fb4afa7dfeba",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "5cdc5cdcdcdcdcdc",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.638,
+        "bbox_xyxy": [
+          684.4946899414062,
+          1.4625548124313354,
+          1403.3204345703125,
+          2155.771728515625
+        ],
+        "clipped_bbox_xyxy": [
+          684,
+          1,
+          1403,
+          2155
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m32s344.json",
+        "hint_file_sha256": "2c32f58252a6f67e1762b0a22519c82a7077d8b250f0ea5d33a702ed2ba3799d"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "selected",
+      "selection_rank": 3,
+      "partition": "trainB"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m45s564.png",
+      "source_sha256": "0e3c95ed5711324530e4c9977290db3c5829381a2382b95ac7e8b02dc875f89f",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "57d973438985c189",
+      "similarity_group": "G0e3c95ed5711",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.859,
+        "bbox_xyxy": [
+          659.5714111328125,
+          5.954131603240967,
+          1346.8798828125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          659,
+          5,
+          1346,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m45s564.json",
+        "hint_file_sha256": "f2e3944a7de127d413b3a071e9ae00e3ade2616b97d35584fe23cc0c0a7ac589"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "selected",
+      "selection_rank": 4,
+      "partition": "testA"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m30s176.png",
+      "source_sha256": "0eb32bb5b3d2ebd73ad6fad1abcfee992a82464b4229a75ce517bcb51f51fb9b",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "3b35363626292222",
+      "similarity_group": "G0eb32bb5b3d2",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.901,
+        "bbox_xyxy": [
+          1292.962158203125,
+          14.551848411560059,
+          2149.474609375,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1292,
+          14,
+          2149,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m30s176.json",
+        "hint_file_sha256": "0fd7c851ff09b0fac6aee303b1018e4e8473f6e1e813297d3527ede8e3312768"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "selected",
+      "selection_rank": 5,
+      "partition": "testA"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m58s931.png",
+      "source_sha256": "0f82af9220b3903c5f731145100f7700bbc3c53265696659e26f4c08cd9e50f5",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "26c736a172354463",
+      "similarity_group": "G0f82af9220b3",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.89,
+        "bbox_xyxy": [
+          2121.8447265625,
+          0.0,
+          2867.039306640625,
+          1092.47509765625
+        ],
+        "clipped_bbox_xyxy": [
+          2121,
+          0,
+          2867,
+          1092
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m58s931.json",
+        "hint_file_sha256": "440f2f141e777f4f91bb2f6a9f7ad1f401c23085f66395a2b38ce5995cfc2376"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "selected",
+      "selection_rank": 6,
+      "partition": "testB"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m34s823.png",
+      "source_sha256": "0fce9b82048b747daae7c186634ce949cb56468894ae791ccc4b9a0131d1362f",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "3a3a3b3b3b3b7879",
+      "similarity_group": "G0fce9b82048b",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.911,
+        "bbox_xyxy": [
+          1338.8555908203125,
+          36.73324203491211,
+          2564.42626953125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1338,
+          36,
+          2564,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m34s823.json",
+        "hint_file_sha256": "51ecacbdb74f3c9266f556805ccb25faca0e88fccfeeb68dc8bd832233fed034"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "selected",
+      "selection_rank": 7,
+      "partition": "testB"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m43s493.png",
+      "source_sha256": "212f65366a6d6c75f749a92a51641574e494ea793794cd5aecddb154bc924a0b",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "6345565636171012",
+      "similarity_group": "G212f65366a6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.937,
+        "bbox_xyxy": [
+          815.3246459960938,
+          38.516231536865234,
+          2140.375732421875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          815,
+          38,
+          2140,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m43s493.json",
+        "hint_file_sha256": "10ccb25051039e170a64af31364f9f729ba8bae921b08c9087dc187be0d60705"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m05s628.png",
+      "source_sha256": "238d2f7f34b997d015689c9f3fb14d80bd0356ec08f06537e3c0f74000f286b1",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "199996f36b6765c3",
+      "similarity_group": "G238d2f7f34b9",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.904,
+        "bbox_xyxy": [
+          970.3353271484375,
+          33.97613525390625,
+          1888.17822265625,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          970,
+          33,
+          1888,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m05s628.json",
+        "hint_file_sha256": "fc8048b8bc50b6947d47865ecd84344ee016ab049c8cf6683e005f20271efe2f"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m39s940.png",
+      "source_sha256": "2ab3689f5683f701afb60b633f761b1f2cf1c38b5225c258ad20520ab4f028f8",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "67c75747c747c7c7",
+      "similarity_group": "G2ab3689f5683",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.83,
+        "bbox_xyxy": [
+          891.506591796875,
+          0.0,
+          1508.744140625,
+          2158.769287109375
+        ],
+        "clipped_bbox_xyxy": [
+          891,
+          0,
+          1508,
+          2158
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m39s940.json",
+        "hint_file_sha256": "00277f1424e51ab4075cd290015719550b568382df7d9be9fabfefaa3cbb2d45"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m34s706.png",
+      "source_sha256": "2c42657729994534a5867d1ac89eaa5c5d304b39ef90fea2a9288fa6d840fef9",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "0733933333333373",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.942,
+        "bbox_xyxy": [
+          1532.7401123046875,
+          31.720731735229492,
+          2853.84423828125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1532,
+          31,
+          2853,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m34s706.json",
+        "hint_file_sha256": "2ed54cca791d4855ac56e71dedb479866bfd3f68853e33a596d11ad53d7e4baa"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m55s375.png",
+      "source_sha256": "3b1566abd1764d70f81c5744aab435779267ead03d93d70781b8aa7af377bc2e",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "e0e7e1a2a2a6a6a7",
+      "similarity_group": "G3b1566abd176",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.954,
+        "bbox_xyxy": [
+          420.6314697265625,
+          0.6317138075828552,
+          2063.504638671875,
+          2148.501220703125
+        ],
+        "clipped_bbox_xyxy": [
+          420,
+          0,
+          2063,
+          2148
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m55s375.json",
+        "hint_file_sha256": "323875464d6dae019a4fcfe4cf20635042890bac4f1242ecd50db611c7a850a5"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m35s528.png",
+      "source_sha256": "3d3bac000083800fbf02d95676b5f5e001c5de8924e76e935cb7277f5630e8da",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "9e9e5ede9ecccc8c",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.872,
+        "bbox_xyxy": [
+          785.746337890625,
+          7.760009288787842,
+          1481.9141845703125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          785,
+          7,
+          1481,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m35s528.json",
+        "hint_file_sha256": "f1f538b77f2fba878e7544b85140b3b2f72c67a02caace8c9a624770c57ce218"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m10s832.png",
+      "source_sha256": "448713f336a19173b4890673c8cfe3388748ecc626e560c187eb4e101d064ced",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "0ccd8dbc3665792b",
+      "similarity_group": "G448713f336a1",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.877,
+        "bbox_xyxy": [
+          1296.9267578125,
+          41.61506271362305,
+          2310.3486328125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1296,
+          41,
+          2310,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m10s832.json",
+        "hint_file_sha256": "153b22a3c1f47b73fa8252fd34a61aeef71b0eb953c7feb5f1022ae9c24ea758"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m31s264.png",
+      "source_sha256": "4545ff3b0043e7d519bd68c53c36d11dcd9d8a0835ef981788bc906d19ad6155",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "3335363626292222",
+      "similarity_group": "G0eb32bb5b3d2",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.925,
+        "bbox_xyxy": [
+          1261.6368408203125,
+          30.086057662963867,
+          2120.20654296875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1261,
+          30,
+          2120,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m31s264.json",
+        "hint_file_sha256": "589084a73f098c0248c9e7e2cb12750f45da838cca18aea156c0458c107e54e2"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m42s262.png",
+      "source_sha256": "483e31c0a62e4dc9dfbe5cb401af0d7ec9b8f6998baa7b77d7baf522529a1fe2",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "5375767637171012",
+      "similarity_group": "G212f65366a6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.956,
+        "bbox_xyxy": [
+          893.1600341796875,
+          27.227323532104492,
+          2148.394287109375,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          893,
+          27,
+          2148,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m42s262.json",
+        "hint_file_sha256": "8615e7ee0534410d59afe95646965f77a3ab1c432bcb278ecf90e8f07f74302e"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m15s669.png",
+      "source_sha256": "5183b95aec6dc73d8b34bd1aec369984ed0354c048c1802cd83fba82c3d30e70",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "646763e06064e763",
+      "similarity_group": "G5183b95aec6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.936,
+        "bbox_xyxy": [
+          834.93994140625,
+          32.569427490234375,
+          1883.44189453125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          834,
+          32,
+          1883,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m15s669.json",
+        "hint_file_sha256": "d6b1474faebdec4ab934f42ececc21f58cd084300bd1dff1a9246050610e6025"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m48s555.png",
+      "source_sha256": "5218b383d2b4e3b6611c9c1032b70058c83852a0248c034afc338b6d4bda4a57",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "6365647276763734",
+      "similarity_group": "G212f65366a6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.96,
+        "bbox_xyxy": [
+          650.3395385742188,
+          0.0,
+          2126.508544921875,
+          2158.278076171875
+        ],
+        "clipped_bbox_xyxy": [
+          650,
+          0,
+          2126,
+          2158
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m48s555.json",
+        "hint_file_sha256": "43ba311150892aac284edfd1b077dc306184796b9b2cbe4037593cfe035343b4"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m39s801.png",
+      "source_sha256": "586f75a50cf9078748dc2efbeb45d585d972a58bf158ed200e731753a4614ca2",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "0370525273323232",
+      "similarity_group": "G586f75a50cf9",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.911,
+        "bbox_xyxy": [
+          1549.7039794921875,
+          51.181636810302734,
+          2623.39404296875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1549,
+          51,
+          2623,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m39s801.json",
+        "hint_file_sha256": "16e05ed49611664fa7acda99735b358bd6da3fe074ad1a7c111d00d6ef919cc8"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m47s392.png",
+      "source_sha256": "5b8cd2d01f54d35d76d6f11058b0719ab2b3092f7faf155904c0e50fc46910ea",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "6365646266677736",
+      "similarity_group": "G212f65366a6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.918,
+        "bbox_xyxy": [
+          653.0262451171875,
+          0.0,
+          2075.4736328125,
+          2158.21142578125
+        ],
+        "clipped_bbox_xyxy": [
+          653,
+          0,
+          2075,
+          2158
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m47s392.json",
+        "hint_file_sha256": "5b62a471b754404c794a5b312f08ae7c78c6a013c3dbde7ee42462adf3f0bad9"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m01s384.png",
+      "source_sha256": "5e11d917f8c80ee6f36c0363ab21aba9f49300b9a73b2dfe7cb5229a40a98faf",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "bd72b0649d9233c3",
+      "similarity_group": "G5e11d917f8c8",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.909,
+        "bbox_xyxy": [
+          838.0322875976562,
+          6.481933116912842,
+          1783.5595703125,
+          920.6187744140625
+        ],
+        "clipped_bbox_xyxy": [
+          838,
+          6,
+          1783,
+          920
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m01s384.json",
+        "hint_file_sha256": "c153cd70e59e83fe2195819bf4961b52eb4fc021341533702e4af4297ede8c9d"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m02s446.png",
+      "source_sha256": "5e7d99b333e9b111e397ff9a10116f751adbc32dffb0d57e9a0e6a6f52611275",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "bd33202325363676",
+      "similarity_group": "G5e7d99b333e9",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.957,
+        "bbox_xyxy": [
+          987.6165771484375,
+          65.43571472167969,
+          2161.249267578125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          987,
+          65,
+          2161,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m02s446.json",
+        "hint_file_sha256": "4e68e286d6e4f2c898d542f533293a7151984928e1455936de2255132e9ae83b"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m22s532.png",
+      "source_sha256": "60996d52779afffea6373a06fd2948ac9c4226701896fc88e8470c392fba11d9",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "06b1b8bc3a1a5979",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.944,
+        "bbox_xyxy": [
+          1620.2825927734375,
+          31.111906051635742,
+          2885.007568359375,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1620,
+          31,
+          2885,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m22s532.json",
+        "hint_file_sha256": "24a061bf18758eeb8e6d23d994d3c555dea9be708d81a3bab4b6f1803f42eb04"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m32s581.png",
+      "source_sha256": "61f6ebe154e6a2e5f7d97925b15730a28b34f11fbe1f3833c16fd824eaecbc86",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "3331323212312a9a",
+      "similarity_group": "G61f6ebe154e6",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.884,
+        "bbox_xyxy": [
+          1477.3424072265625,
+          21.89185905456543,
+          2405.567626953125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1477,
+          21,
+          2405,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m32s581.json",
+        "hint_file_sha256": "5f5209f421f878a88792b97f672256a07a20f4122c7a18881ab52d172e196b2f"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m25s311.png",
+      "source_sha256": "637689066f4f5a7cb711971ca7e2a9bfbb91e50e95134265103ca21e09f1a2df",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "9d898a8e978a9292",
+      "similarity_group": "G637689066f4f",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.974,
+        "bbox_xyxy": [
+          2119.06298828125,
+          12.236393928527832,
+          2681.36474609375,
+          966.1654663085938
+        ],
+        "clipped_bbox_xyxy": [
+          2119,
+          12,
+          2681,
+          966
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m25s311.json",
+        "hint_file_sha256": "d04da73bf395500c77fcdb4b4ae0621e2eaedd54a8b99df671133d02d53a657c"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m48s437.png",
+      "source_sha256": "6776efc060e657052fb5bb0167879f0baf4b144ba7fdf2f55620de4774f54544",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "e93133234be1d917",
+      "similarity_group": "G6776efc060e6",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.907,
+        "bbox_xyxy": [
+          1371.756103515625,
+          0.0,
+          1877.140380859375,
+          2155.273681640625
+        ],
+        "clipped_bbox_xyxy": [
+          1371,
+          0,
+          1877,
+          2155
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m48s437.json",
+        "hint_file_sha256": "960b52624c398b57d1370e3b9fc94ec047eb6260594e0db42b388b0460c4d732"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m17s160.png",
+      "source_sha256": "6924aedae6f111d628f2f9b5a65b383465135d4b92286738803925a7314eda92",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "246761e06064e563",
+      "similarity_group": "G5183b95aec6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.912,
+        "bbox_xyxy": [
+          930.5256958007812,
+          38.777156829833984,
+          2003.5880126953125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          930,
+          38,
+          2003,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m17s160.json",
+        "hint_file_sha256": "8b8b175d232366141f2374e9117e57da7d4b935d4739a4751a3c0ad9c8c98c20"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m20s914.png",
+      "source_sha256": "6d6b2be166eea0fed0751dd3de62d296efc01b924412586a1f74a5e6df21824c",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "35b130b1a8a9e9e8",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.821,
+        "bbox_xyxy": [
+          1247.0029296875,
+          0.0,
+          2212.27197265625,
+          2158.31396484375
+        ],
+        "clipped_bbox_xyxy": [
+          1247,
+          0,
+          2212,
+          2158
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m20s914.json",
+        "hint_file_sha256": "6aa1253c17d938d17fc5dcb8493abb27b378d401d59cbc0b31c46338fe8b4e05"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m38s400.png",
+      "source_sha256": "6f2a736d383abf86a1190128fdf947c1382173939eba4ec7fd34100e148efac2",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "1434d35373323232",
+      "similarity_group": "G586f75a50cf9",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.935,
+        "bbox_xyxy": [
+          1517.4927978515625,
+          30.20576286315918,
+          2641.17626953125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1517,
+          30,
+          2641,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m38s400.json",
+        "hint_file_sha256": "c23b2ed077e230bbe61e8e208539502a71e7b0c38ebadd8ed1b363bf04c28ac5"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m04s017.png",
+      "source_sha256": "6f3e9d064aad4aa31a4c0559d2c29af91385fe794c1e290537384a2d2759cca8",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "1191b6f15a6765e6",
+      "similarity_group": "G238d2f7f34b9",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.973,
+        "bbox_xyxy": [
+          961.8699340820312,
+          0.0,
+          1689.1627197265625,
+          1323.439208984375
+        ],
+        "clipped_bbox_xyxy": [
+          961,
+          0,
+          1689,
+          1323
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m04s017.json",
+        "hint_file_sha256": "1db9af7d67c6ebb28acec2c0686d8e8e14b98bd53e2f77579041879893130888"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m24s812.png",
+      "source_sha256": "705e5d5a240cda83a69292168b8f81e0d0b61eef3a624b8d1fd21770218f81c5",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "29a928e9a8e9e8f9",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "no_blade_component",
+      "blade_hint": null,
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_no_usable_blade_hint"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m41s006.png",
+      "source_sha256": "721368643654ae87df455dd72fee97fff30ebceb7ead4ff4db3c2ed114b35754",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "5375767637133032",
+      "similarity_group": "G212f65366a6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.935,
+        "bbox_xyxy": [
+          950.8323364257812,
+          25.770719528198242,
+          2156.93408203125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          950,
+          25,
+          2156,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m41s006.json",
+        "hint_file_sha256": "c10df1c2d9734f8590451bc8dfbc7e15b7fda21d8330ad5bd2db7bb27e30d0f5"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m55s067.png",
+      "source_sha256": "7405cba9c9cf63efe3c100a807e74e70c8844175cae4dead14ba3cefab63b467",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "a3379317cff797d7",
+      "similarity_group": "G7405cba9c9cf",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.768,
+        "bbox_xyxy": [
+          668.9125366210938,
+          18.45771598815918,
+          1093.0736083984375,
+          1199.6485595703125
+        ],
+        "clipped_bbox_xyxy": [
+          668,
+          18,
+          1093,
+          1199
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m55s067.json",
+        "hint_file_sha256": "7e6ff1882fd9347bd96df20749dcfb9e0308e71773c213e6117476d3ff37a5c3"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m40s967.png",
+      "source_sha256": "74a687ba61e83a5a1360fb0bf6e2c106709cac612d045f8039a7377a97d3c0c1",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "a3a767a7afefa7a7",
+      "similarity_group": "G74a687ba61e8",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.699,
+        "bbox_xyxy": [
+          1249.711181640625,
+          0.0,
+          1825.562744140625,
+          2151.469970703125
+        ],
+        "clipped_bbox_xyxy": [
+          1249,
+          0,
+          1825,
+          2151
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m40s967.json",
+        "hint_file_sha256": "3e857cfcf44878882a8321b54f03deb363a7beb3257dcc707349dda20e0a4712"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m37s036.png",
+      "source_sha256": "75b46dd75942df967c0402c3d97a13c2b337a29c4d0fd67695ffd0f7f559ad14",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "7371323233333233",
+      "similarity_group": "G212f65366a6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.952,
+        "bbox_xyxy": [
+          1157.401123046875,
+          28.377225875854492,
+          2266.44873046875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1157,
+          28,
+          2266,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m37s036.json",
+        "hint_file_sha256": "7ad21bd4f397e10978c9158e506fcee5411cf6ea61b921218e4be07906298370"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m14s922.png",
+      "source_sha256": "76e82a707a5fe52f107ac202935dc75f2c0f3dd81eacb8ede2bb7a05b86fd6fb",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "64e762e0686ceee9",
+      "similarity_group": "G5183b95aec6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.908,
+        "bbox_xyxy": [
+          813.2132568359375,
+          29.89356803894043,
+          1879.3612060546875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          813,
+          29,
+          1879,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m14s922.json",
+        "hint_file_sha256": "180ed11d4879276fe3f3e558a535682334d014499815252088b2999067d47d02"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m24s514.png",
+      "source_sha256": "7a297ebf195b64500ef07307dd03e8d278215d96626cf32d0b26178dfe156604",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "06b1b8b032125179",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.938,
+        "bbox_xyxy": [
+          1587.163330078125,
+          29.083784103393555,
+          2817.732421875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1587,
+          29,
+          2817,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m24s514.json",
+        "hint_file_sha256": "19fbd688aa2ded65e2f14eb280eae278712832958609ca6b733098e20a350647"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m39s064.png",
+      "source_sha256": "7b8eca4339b135ea5cf9c576f765807bfebba7f03f7405ed7834137dd4c416c0",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "d7c75757d747d7c6",
+      "similarity_group": "G2ab3689f5683",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.923,
+        "bbox_xyxy": [
+          865.6704711914062,
+          0.0,
+          1456.188232421875,
+          2158.102294921875
+        ],
+        "clipped_bbox_xyxy": [
+          865,
+          0,
+          1456,
+          2158
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m39s064.json",
+        "hint_file_sha256": "246aba6274884b8bf154cd2427f8b88d2dd1a5337a805509c6f74ed2db108f1d"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m34s496.png",
+      "source_sha256": "7b9e6ee66743dadab9ca1d2dda7465afd9f141e1b8a84c142d5e304e34612ef1",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "4ccc5ede8ececc8c",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.89,
+        "bbox_xyxy": [
+          849.3880615234375,
+          0.0,
+          1535.997314453125,
+          2158.638916015625
+        ],
+        "clipped_bbox_xyxy": [
+          849,
+          0,
+          1535,
+          2158
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m34s496.json",
+        "hint_file_sha256": "b23895d637f72b92682c2dd00c03adb6d495bbb5622c73b56da14a0177ea0e0e"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m58s783.png",
+      "source_sha256": "7d4b4486e401052e3a27c1836b75b0fc032fe66ed656db06227d366f0ed0d24b",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "7073717272727273",
+      "similarity_group": "G7d4b4486e401",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.923,
+        "bbox_xyxy": [
+          828.3604125976562,
+          0.0,
+          2318.4873046875,
+          2137.9755859375
+        ],
+        "clipped_bbox_xyxy": [
+          828,
+          0,
+          2318,
+          2137
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m58s783.json",
+        "hint_file_sha256": "40dc1e96d5d97e3c7a3025fa615c811c43bb9205a09e8d2e033ff61aec0b7457"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m21s674.png",
+      "source_sha256": "80a6466927108401f5a37632d41fd435903aac483f41c0187fb47ba4080c8cda",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "b5b130e9a8a9e8e8",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.818,
+        "bbox_xyxy": [
+          1216.0108642578125,
+          0.0,
+          2132.4873046875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1216,
+          0,
+          2132,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m21s674.json",
+        "hint_file_sha256": "1ebbeec485d41b505e25690f0085295e40a1ad1e31ea1e24dc89c7bd69d6ff25"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m30s721.png",
+      "source_sha256": "87fbf3ed674ede8770873f7245619370abd53a52cd9a92f4ffbdc8cdb11997c9",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "2731b931313133f3",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.935,
+        "bbox_xyxy": [
+          1485.046142578125,
+          37.90900802612305,
+          2823.757568359375,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1485,
+          37,
+          2823,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m30s721.json",
+        "hint_file_sha256": "966060cc5fad8b09eb90997271aa0e1080661d4e016e6f8838ffa5edf422ad33"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m22s700.png",
+      "source_sha256": "89fe730381377c78c2dd2aa85e671894541eaa0ac0f0b8401dda8007941e91f8",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "b5b138f9a8a9e8e8",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.736,
+        "bbox_xyxy": [
+          1247.148193359375,
+          0.0,
+          2112.372314453125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1247,
+          0,
+          2112,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m22s700.json",
+        "hint_file_sha256": "5b6b1ad8fa0d9a7d5bafaf650b41c31f98e0e22662523899926a68b84f09d0fd"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m20s850.png",
+      "source_sha256": "8adb0873594e0d0deee910c04da9865332ba7ef4245915d8308f4df3a8aeadfa",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "06a7aebc1a1a7979",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.929,
+        "bbox_xyxy": [
+          1597.0009765625,
+          28.81599235534668,
+          3020.81298828125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1597,
+          28,
+          3020,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m20s850.json",
+        "hint_file_sha256": "b0cd2291914477c3f990f6c1cf0115040fa0371f654d73b8c66bcfd206ae0e4e"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m12s533.png",
+      "source_sha256": "8fea456c0aa5199ca1e2c3dc10308c955846c14d1c21a6690fa772c4dac5c8cc",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "04b1b1b032757933",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.894,
+        "bbox_xyxy": [
+          1489.0845947265625,
+          29.443357467651367,
+          2616.572998046875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1489,
+          29,
+          2616,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m12s533.json",
+        "hint_file_sha256": "04639cfb810558103c4c15c9a7aa3c2df4212b72701d34178c577ba713241616"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m19s363.png",
+      "source_sha256": "9375b7b7adff802ec0e4e02464fc33751f6a02fe9a8240289b2e077f9bd348a3",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "06a7aebc3a327171",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.919,
+        "bbox_xyxy": [
+          1547.219482421875,
+          23.407743453979492,
+          2919.294677734375,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1547,
+          23,
+          2919,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m19s363.json",
+        "hint_file_sha256": "8556b64301bd3eb2ceaec7654fc6c9d9f24019eb6bbdd49df3ff547df20ee5e6"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m36s929.png",
+      "source_sha256": "94630d4145a09536cec4e92630078bbfd58ac6c2e742aefaf6b1e785e1ec0051",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "aebe5e9e8ecece8e",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.884,
+        "bbox_xyxy": [
+          662.4641723632812,
+          22.062833786010742,
+          1323.1434326171875,
+          2158.86279296875
+        ],
+        "clipped_bbox_xyxy": [
+          662,
+          22,
+          1323,
+          2158
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m36s929.json",
+        "hint_file_sha256": "493bd8c3911f6774fd857a1b007bd8c115831f09613f6915463d157f446b51df"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m42s018.png",
+      "source_sha256": "9c6d00e130dbab696011b8312b22ac335bfc6dc82e51084dcf81a47a66e5470a",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "63a767a7efe7a787",
+      "similarity_group": "G74a687ba61e8",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.838,
+        "bbox_xyxy": [
+          1250.7958984375,
+          0.0,
+          1822.1092529296875,
+          2158.907958984375
+        ],
+        "clipped_bbox_xyxy": [
+          1250,
+          0,
+          1822,
+          2158
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m42s018.json",
+        "hint_file_sha256": "37f7f2fe70a9ffa37ef74d3d0c3a81ac37e63fb7ff004ff59c189825bf907135"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m17s244.png",
+      "source_sha256": "9e15efd8e12da5b24151dc1ce44d1fd25cc6bbe5f0d165c173475cd63f64b328",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "06afb1b032337171",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.937,
+        "bbox_xyxy": [
+          1485.500244140625,
+          28.63929557800293,
+          2863.197998046875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1485,
+          28,
+          2863,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m17s244.json",
+        "hint_file_sha256": "a630f29f0a806f42a7d6145bc57da68f45eae10b1d1e0b5eac71c2cffb2a4892"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m44s414.png",
+      "source_sha256": "a559a7022f31ce80d0f80cd94609b85d8181493db768cfdff123e808ac59ad5d",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "6365666656571512",
+      "similarity_group": "G212f65366a6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.924,
+        "bbox_xyxy": [
+          758.1290893554688,
+          26.793821334838867,
+          2078.9091796875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          758,
+          26,
+          2078,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m44s414.json",
+        "hint_file_sha256": "80d8b15de0e12bedf724698cd56d09398d1907d4e22ee5eda74bd8689cea9691"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m56s681.png",
+      "source_sha256": "a622657cba724eaeb9cda3ae236be5751ce898a8a20fe3927cb5f1ad511f5e6c",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "e0e7e1e6e2e6a6a7",
+      "similarity_group": "G3b1566abd176",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.961,
+        "bbox_xyxy": [
+          399.8556213378906,
+          0.0,
+          2034.0849609375,
+          2156.71337890625
+        ],
+        "clipped_bbox_xyxy": [
+          399,
+          0,
+          2034,
+          2156
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m56s681.json",
+        "hint_file_sha256": "79c5e39e59714bb7ee0f313a779c7af6932c7cdffd9b672f15dc2a30400f265a"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m07s920.png",
+      "source_sha256": "a746e12ec14048c5ea219f30861b5b271c36853276662f31b643df08217a9caa",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "58cfc4c1c0c8cec6",
+      "similarity_group": "Ga746e12ec140",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.904,
+        "bbox_xyxy": [
+          591.634765625,
+          29.94758415222168,
+          1577.6812744140625,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          591,
+          29,
+          1577,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m07s920.json",
+        "hint_file_sha256": "eef2e7ab31652a22d83b4ab3cbe39b923911d065c6e083f63c8bcf16385329ac"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m51s187.png",
+      "source_sha256": "a75ae0c936e8e2d639458c495de42106a5b692bfdaf8620ad105bab12de2af9f",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "6165646266666775",
+      "similarity_group": "G212f65366a6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.964,
+        "bbox_xyxy": [
+          493.68023681640625,
+          0.0,
+          2067.68408203125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          493,
+          0,
+          2067,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m51s187.json",
+        "hint_file_sha256": "52b68d6194d5759edc6b6f160003f448a437fe3bdd64c5e2eafc7a43ef0eac21"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m08s241.png",
+      "source_sha256": "a8f470ea2fe35cd8ad5083ebd35ab345af80b3698ec1defb42aa18874537d7cd",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "34b1ad9c0c49595c",
+      "similarity_group": "Ga8f470ea2fe3",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.908,
+        "bbox_xyxy": [
+          777.2109375,
+          0.0,
+          1652.3170166015625,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          777,
+          0,
+          1652,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m08s241.json",
+        "hint_file_sha256": "5c4968fa0bf3dcf24646dc436f5f8aa4a529d6539e6495053148ae5db4a6be81"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m45s545.png",
+      "source_sha256": "ab725d8af17522735171f603b2858270d5c4f1b6e27b2eca6347ed1484bc58a8",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "6361666266677512",
+      "similarity_group": "G212f65366a6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.929,
+        "bbox_xyxy": [
+          666.015869140625,
+          0.0,
+          2064.21337890625,
+          2159.60888671875
+        ],
+        "clipped_bbox_xyxy": [
+          666,
+          0,
+          2064,
+          2159
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m45s545.json",
+        "hint_file_sha256": "9455f60f6a19737e4d7f1998ac7cfe2be5dcccd4d6a81139edb70162a45e54bf"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m14s521.png",
+      "source_sha256": "adde9eff34c46ee008433610f18b584999c5374a32c83724c3543bf5d6ee684f",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "04b1b3b032717133",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.919,
+        "bbox_xyxy": [
+          1468.1705322265625,
+          26.539762496948242,
+          2629.402587890625,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1468,
+          26,
+          2629,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m14s521.json",
+        "hint_file_sha256": "13a14b4e39d9b33b218c8d30762c824bde688235862ffc57dc8131c822a3048b"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m47s126.png",
+      "source_sha256": "b0b504150470da3703e9faadfa5b99a743f80df3369818ccf07ce0d90375f7a0",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "3b5b73174bc3cb17",
+      "similarity_group": "Gb0b504150470",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.938,
+        "bbox_xyxy": [
+          697.7330322265625,
+          0.0,
+          1300.599853515625,
+          2157.058837890625
+        ],
+        "clipped_bbox_xyxy": [
+          697,
+          0,
+          1300,
+          2157
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m47s126.json",
+        "hint_file_sha256": "412e0bc73d2da84d97f711f705b1fd86e5bde527b87fe93decd53fa7a0f2d2a3"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m44s036.png",
+      "source_sha256": "b673ed348ea79c81bf902413e0d845709de7bc7a1ae52fb4d714dc49ab7d8774",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "67e13123a9a56149",
+      "similarity_group": "Gb673ed348ea7",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.858,
+        "bbox_xyxy": [
+          1127.0616455078125,
+          0.0,
+          1841.1322021484375,
+          2159.7451171875
+        ],
+        "clipped_bbox_xyxy": [
+          1127,
+          0,
+          1841,
+          2159
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m44s036.json",
+        "hint_file_sha256": "4695cd1970b4b10b8b05a8e252e50b0e23eabd3b9e040bf81e9cf73b7a82c83c"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m27s139.png",
+      "source_sha256": "b751dcfdc9d6e3e95aa2742ce3c72e16ea676eef863f0b9fa96fa4b485b09d02",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "69e968d9d8d9d8d9",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.645,
+        "bbox_xyxy": [
+          887.9369506835938,
+          0.0,
+          1654.301513671875,
+          2152.678466796875
+        ],
+        "clipped_bbox_xyxy": [
+          887,
+          0,
+          1654,
+          2152
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m27s139.json",
+        "hint_file_sha256": "c6d0c1a622faeb19fb30b097aa0d7a6ff977a0dbed6d4c6a9328e4a815003007"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m39s164.png",
+      "source_sha256": "c74b3b4aa683892212ff8a68ccf57fb8353c79d5a9e5e92140ee3274845bac58",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "7371323233333233",
+      "similarity_group": "G212f65366a6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.923,
+        "bbox_xyxy": [
+          1126.7578125,
+          25.169218063354492,
+          2270.907958984375,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1126,
+          25,
+          2270,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m39s164.json",
+        "hint_file_sha256": "be718c4dde12a9281c9b633c949b9a3addceab0dbbb480ecdf8abf19e77bb94a"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m38s052.png",
+      "source_sha256": "ca7969861362dac962b7bff4dd9cc8fed9f509e7fe3de8048e0afea911dd96b5",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "97d65656de4ecede",
+      "similarity_group": "Gca7969861362",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.916,
+        "bbox_xyxy": [
+          870.8749389648438,
+          0.0,
+          1493.26416015625,
+          2156.689208984375
+        ],
+        "clipped_bbox_xyxy": [
+          870,
+          0,
+          1493,
+          2156
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m38s052.json",
+        "hint_file_sha256": "bd3c54679deafc9b7b4367b18ef96c7cc098d63efd55c824b7cf27e94adb687d"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m33s415.png",
+      "source_sha256": "cb34a4941020b2d1abaff8e11cd34addc3e60ee065680de8c1e063ecfe432a31",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "6cec6ccccccccc8c",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.834,
+        "bbox_xyxy": [
+          898.9382934570312,
+          0.0,
+          1596.5567626953125,
+          2154.240478515625
+        ],
+        "clipped_bbox_xyxy": [
+          898,
+          0,
+          1596,
+          2154
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m33s415.json",
+        "hint_file_sha256": "bc54dd288c1503805b7fabbc3d68a8c7739a0d65eb8057d4697996637ae9ece9"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m35s933.png",
+      "source_sha256": "ccd0055a78b8dea9cf8b5311db5cdbd4e71c204917d70dc4565ccbaeeb00321c",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "0733931333333333",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.95,
+        "bbox_xyxy": [
+          1558.799560546875,
+          38.16123580932617,
+          2914.8310546875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1558,
+          38,
+          2914,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m35s933.json",
+        "hint_file_sha256": "62cfbf32f867590cc5b7f3bb0bca49606f724ced7b8e613ae7f03faaf68a7dba"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m01s080.png",
+      "source_sha256": "cda8321e286abb1f5c0f21a9d31a0fd79610d604fcbc92946534d8b59ea98fee",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "3132303735323272",
+      "similarity_group": "Gcda8321e286a",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.955,
+        "bbox_xyxy": [
+          1002.6458740234375,
+          0.8903502821922302,
+          2269.4189453125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1002,
+          0,
+          2269,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m01s080.json",
+        "hint_file_sha256": "ca90f21799cd5479b631c35f8af08f38b24876d6702e3a30cbcb374cd55be578"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "eligible_not_selected_quota_full"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m30s948.png",
+      "source_sha256": "ced0a5e7a37994347ffa3649de64e335239d6bf1a14253ba3a9b6eab25c86acb",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "4ccc5cdcdcdcdcdc",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.826,
+        "bbox_xyxy": [
+          831.9586791992188,
+          27.982633590698242,
+          1554.7017822265625,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          831,
+          27,
+          1554,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m30s948.json",
+        "hint_file_sha256": "afd0ba1677c82a3605be66405a6a1caee592c8f719fe3702b1c9a4305e81d961"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m15s948.png",
+      "source_sha256": "d2375b9f4e4015f9fa06f22457254de3c053ae8c8c84eebdcbd8c44701e35e3d",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "06b3b3b032717173",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.934,
+        "bbox_xyxy": [
+          1441.3125,
+          25.26740837097168,
+          2701.7041015625,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1441,
+          25,
+          2701,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m15s948.json",
+        "hint_file_sha256": "2367844ff8f282385736c2cf1fa28a2e0c8bcdb22253dd3cc3dd36c877396030"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m37s124.png",
+      "source_sha256": "d633a2b350302c57a0baef18aacb39963ac085ae1655f3f087b459f463ef6fcb",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "1537f33372323232",
+      "similarity_group": "G586f75a50cf9",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.933,
+        "bbox_xyxy": [
+          1470.307861328125,
+          38.33449935913086,
+          2758.074951171875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1470,
+          38,
+          2758,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m37s124.json",
+        "hint_file_sha256": "1a06a69599aa658257769acaae4e7fdaddcb83e8cc0d718b12a1004c8f0d921d"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m29s507.png",
+      "source_sha256": "dd00e3127f94486eaf822ec72c2ad7798889308c431844d8aa9080c421fac619",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "5cdc5cdcdcd8d8d8",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.838,
+        "bbox_xyxy": [
+          773.0015258789062,
+          4.264068603515625,
+          1517.305908203125,
+          2154.56494140625
+        ],
+        "clipped_bbox_xyxy": [
+          773,
+          4,
+          1517,
+          2154
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m29s507.json",
+        "hint_file_sha256": "0b76a423e61666f779d6e993fd67bc3c3b2ce97b6f4e54b08ed7da50e6fbca05"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m28s370.png",
+      "source_sha256": "dd5a681b2d135fcd0a42f806a5aac7f45bd9c2f9dbbecac8cb4e0b838518b660",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "59d958d9d8d9d8d9",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.793,
+        "bbox_xyxy": [
+          723.1102294921875,
+          30.187223434448242,
+          1499.149169921875,
+          2156.54931640625
+        ],
+        "clipped_bbox_xyxy": [
+          723,
+          30,
+          1499,
+          2156
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m28s370.json",
+        "hint_file_sha256": "d684b1a4484500dc9e57c980e80c60c1e6d7a0eb16dc3d21fca46c882d6f2ac6"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m52s478.png",
+      "source_sha256": "eb19b18e97452dbc61494e19056dbfe22d1598abcc4dd147d8c19657e696e3f9",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "a127606262666765",
+      "similarity_group": "G212f65366a6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.968,
+        "bbox_xyxy": [
+          486.2379150390625,
+          0.0,
+          2062.21923828125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          486,
+          0,
+          2062,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m52s478.json",
+        "hint_file_sha256": "87c47cf33f8b5014c60b7c86c3a8e8e06ec78de59a26de5e6487b57078a4c539"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m29s298.png",
+      "source_sha256": "f1b107165a753f4258b6574eda5368ca508998458f936a7307c071b5fc7730c9",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "3b3536362628020a",
+      "similarity_group": "G0eb32bb5b3d2",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.929,
+        "bbox_xyxy": [
+          1368.64990234375,
+          31.675413131713867,
+          2199.3486328125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1368,
+          31,
+          2199,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m29s298.json",
+        "hint_file_sha256": "adc690c379e1f46a57ea7b8653861f24dc58baa671592bb061658149700a8989"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m49s936.png",
+      "source_sha256": "f5247276e94330aff124030faa93d99110561905bd90713b7794ccac2ec61d73",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "6365646266667735",
+      "similarity_group": "G212f65366a6d",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.97,
+        "bbox_xyxy": [
+          534.9114990234375,
+          0.0,
+          2071.97900390625,
+          2156.70361328125
+        ],
+        "clipped_bbox_xyxy": [
+          534,
+          0,
+          2071,
+          2156
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m49s936.json",
+        "hint_file_sha256": "2545c079201910aa327428f2f992541aaa17532f96bacaf41d941547462ffc39"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m54s069.png",
+      "source_sha256": "fbbd81bc5269449eecc4d5c0610678a2fb5a6ab02d0d4bd9ab089d7be572d69b",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "e0a7a0a2a2a62737",
+      "similarity_group": "G3b1566abd176",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.96,
+        "bbox_xyxy": [
+          438.43731689453125,
+          0.0,
+          2074.93408203125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          438,
+          0,
+          2074,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h39m54s069.json",
+        "hint_file_sha256": "7d21c94db6f2e82aa403231bc23a9b7e9f3b128328621826853e830b40402dac"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m27s683.png",
+      "source_sha256": "feea9004c4a30f52359d5af692b8d8aad8a9af7cf369e148e91c755cc8043445",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "0691b939381a5353",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.948,
+        "bbox_xyxy": [
+          1693.12158203125,
+          33.64013671875,
+          2979.346923828125,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1693,
+          33,
+          2979,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m27s683.json",
+        "hint_file_sha256": "02eb75723dc06d6809f19b4edf851a13945c8fe8562f51b393a478a32102007e"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m23s746.png",
+      "source_sha256": "ff086b062530a5c65c3357d5e4958f7eceab0f079d5eb34ff94c4a28960ef263",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "25a928e9a8a9e8e9",
+      "similarity_group": "G0729d3c43f97",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.535,
+        "bbox_xyxy": [
+          1203.7467041015625,
+          37.38235092163086,
+          2003.8216552734375,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1203,
+          37,
+          2003,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h40m23s746.json",
+        "hint_file_sha256": "e78cdd7f8703101ca720c04171eec833233803fe38c9b7e24cb1c2fd606a1426"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m32s322.png",
+      "source_sha256": "ff16760bc639400a8bf0ebc8b4754a7a69e777fcdcf8491a4ad65845965daa71",
+      "source_width": 3840,
+      "source_height": 2160,
+      "perceptual_hash": "2733b333333333f3",
+      "similarity_group": "G07999bd68f52",
+      "blade_hint_status": "usable",
+      "blade_hint": {
+        "class": "blade",
+        "confidence": 0.94,
+        "bbox_xyxy": [
+          1502.65625,
+          34.706268310546875,
+          2741.591796875,
+          2160.0
+        ],
+        "clipped_bbox_xyxy": [
+          1502,
+          34,
+          2741,
+          2160
+        ],
+        "hint_source": "annotation_suggestions",
+        "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m32s322.json",
+        "hint_file_sha256": "5ac65ee39442453f43e97ac1b0c428e5d9e332c7cdc40f6f257cfc60b1f79dd1"
+      },
+      "readable": true,
+      "holdout_member": false,
+      "selection_status": "excluded_similarity_group_already_represented"
+    }
+  ],
+  "exclusions": [
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m25s913.png",
+      "source_sha256": "0729d3c43f974c8f25fcfb617ef88fd90b30375005fb4ffe5769f392d94a3f79",
+      "reason": "excluded_no_usable_blade_hint",
+      "blade_hint_status": "no_blade_component"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m28s954.png",
+      "source_sha256": "0b1a3514f372f139b6bc89877833d4ec2a19582387795eddd2c09d6c804dce37",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m34s706.png",
+      "source_sha256": "2c42657729994534a5867d1ac89eaa5c5d304b39ef90fea2a9288fa6d840fef9",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m35s528.png",
+      "source_sha256": "3d3bac000083800fbf02d95676b5f5e001c5de8924e76e935cb7277f5630e8da",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m31s264.png",
+      "source_sha256": "4545ff3b0043e7d519bd68c53c36d11dcd9d8a0835ef981788bc906d19ad6155",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m42s262.png",
+      "source_sha256": "483e31c0a62e4dc9dfbe5cb401af0d7ec9b8f6998baa7b77d7baf522529a1fe2",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m48s555.png",
+      "source_sha256": "5218b383d2b4e3b6611c9c1032b70058c83852a0248c034afc338b6d4bda4a57",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m47s392.png",
+      "source_sha256": "5b8cd2d01f54d35d76d6f11058b0719ab2b3092f7faf155904c0e50fc46910ea",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m22s532.png",
+      "source_sha256": "60996d52779afffea6373a06fd2948ac9c4226701896fc88e8470c392fba11d9",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m17s160.png",
+      "source_sha256": "6924aedae6f111d628f2f9b5a65b383465135d4b92286738803925a7314eda92",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m20s914.png",
+      "source_sha256": "6d6b2be166eea0fed0751dd3de62d296efc01b924412586a1f74a5e6df21824c",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m38s400.png",
+      "source_sha256": "6f2a736d383abf86a1190128fdf947c1382173939eba4ec7fd34100e148efac2",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m04s017.png",
+      "source_sha256": "6f3e9d064aad4aa31a4c0559d2c29af91385fe794c1e290537384a2d2759cca8",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m24s812.png",
+      "source_sha256": "705e5d5a240cda83a69292168b8f81e0d0b61eef3a624b8d1fd21770218f81c5",
+      "reason": "excluded_no_usable_blade_hint",
+      "blade_hint_status": "no_blade_component"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m41s006.png",
+      "source_sha256": "721368643654ae87df455dd72fee97fff30ebceb7ead4ff4db3c2ed114b35754",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m37s036.png",
+      "source_sha256": "75b46dd75942df967c0402c3d97a13c2b337a29c4d0fd67695ffd0f7f559ad14",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m14s922.png",
+      "source_sha256": "76e82a707a5fe52f107ac202935dc75f2c0f3dd81eacb8ede2bb7a05b86fd6fb",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m24s514.png",
+      "source_sha256": "7a297ebf195b64500ef07307dd03e8d278215d96626cf32d0b26178dfe156604",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m39s064.png",
+      "source_sha256": "7b8eca4339b135ea5cf9c576f765807bfebba7f03f7405ed7834137dd4c416c0",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m34s496.png",
+      "source_sha256": "7b9e6ee66743dadab9ca1d2dda7465afd9f141e1b8a84c142d5e304e34612ef1",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m21s674.png",
+      "source_sha256": "80a6466927108401f5a37632d41fd435903aac483f41c0187fb47ba4080c8cda",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m30s721.png",
+      "source_sha256": "87fbf3ed674ede8770873f7245619370abd53a52cd9a92f4ffbdc8cdb11997c9",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m22s700.png",
+      "source_sha256": "89fe730381377c78c2dd2aa85e671894541eaa0ac0f0b8401dda8007941e91f8",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m20s850.png",
+      "source_sha256": "8adb0873594e0d0deee910c04da9865332ba7ef4245915d8308f4df3a8aeadfa",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m12s533.png",
+      "source_sha256": "8fea456c0aa5199ca1e2c3dc10308c955846c14d1c21a6690fa772c4dac5c8cc",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m19s363.png",
+      "source_sha256": "9375b7b7adff802ec0e4e02464fc33751f6a02fe9a8240289b2e077f9bd348a3",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m36s929.png",
+      "source_sha256": "94630d4145a09536cec4e92630078bbfd58ac6c2e742aefaf6b1e785e1ec0051",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m42s018.png",
+      "source_sha256": "9c6d00e130dbab696011b8312b22ac335bfc6dc82e51084dcf81a47a66e5470a",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m17s244.png",
+      "source_sha256": "9e15efd8e12da5b24151dc1ce44d1fd25cc6bbe5f0d165c173475cd63f64b328",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m44s414.png",
+      "source_sha256": "a559a7022f31ce80d0f80cd94609b85d8181493db768cfdff123e808ac59ad5d",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m56s681.png",
+      "source_sha256": "a622657cba724eaeb9cda3ae236be5751ce898a8a20fe3927cb5f1ad511f5e6c",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m51s187.png",
+      "source_sha256": "a75ae0c936e8e2d639458c495de42106a5b692bfdaf8620ad105bab12de2af9f",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m45s545.png",
+      "source_sha256": "ab725d8af17522735171f603b2858270d5c4f1b6e27b2eca6347ed1484bc58a8",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m14s521.png",
+      "source_sha256": "adde9eff34c46ee008433610f18b584999c5374a32c83724c3543bf5d6ee684f",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m27s139.png",
+      "source_sha256": "b751dcfdc9d6e3e95aa2742ce3c72e16ea676eef863f0b9fa96fa4b485b09d02",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m39s164.png",
+      "source_sha256": "c74b3b4aa683892212ff8a68ccf57fb8353c79d5a9e5e92140ee3274845bac58",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m33s415.png",
+      "source_sha256": "cb34a4941020b2d1abaff8e11cd34addc3e60ee065680de8c1e063ecfe432a31",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m35s933.png",
+      "source_sha256": "ccd0055a78b8dea9cf8b5311db5cdbd4e71c204917d70dc4565ccbaeeb00321c",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m30s948.png",
+      "source_sha256": "ced0a5e7a37994347ffa3649de64e335239d6bf1a14253ba3a9b6eab25c86acb",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m15s948.png",
+      "source_sha256": "d2375b9f4e4015f9fa06f22457254de3c053ae8c8c84eebdcbd8c44701e35e3d",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m37s124.png",
+      "source_sha256": "d633a2b350302c57a0baef18aacb39963ac085ae1655f3f087b459f463ef6fcb",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m29s507.png",
+      "source_sha256": "dd00e3127f94486eaf822ec72c2ad7798889308c431844d8aa9080c421fac619",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m28s370.png",
+      "source_sha256": "dd5a681b2d135fcd0a42f806a5aac7f45bd9c2f9dbbecac8cb4e0b838518b660",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m52s478.png",
+      "source_sha256": "eb19b18e97452dbc61494e19056dbfe22d1598abcc4dd147d8c19657e696e3f9",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m29s298.png",
+      "source_sha256": "f1b107165a753f4258b6574eda5368ca508998458f936a7307c071b5fc7730c9",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m49s936.png",
+      "source_sha256": "f5247276e94330aff124030faa93d99110561905bd90713b7794ccac2ec61d73",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m54s069.png",
+      "source_sha256": "fbbd81bc5269449eecc4d5c0610678a2fb5a6ab02d0d4bd9ab089d7be572d69b",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m27s683.png",
+      "source_sha256": "feea9004c4a30f52359d5af692b8d8aad8a9af7cf369e148e91c755cc8043445",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m23s746.png",
+      "source_sha256": "ff086b062530a5c65c3357d5e4958f7eceab0f079d5eb34ff94c4a28960ef263",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    },
+    {
+      "source_path": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m32s322.png",
+      "source_sha256": "ff16760bc639400a8bf0ebc8b4754a7a69e777fcdcf8491a4ad65845965daa71",
+      "reason": "excluded_similarity_group_already_represented",
+      "blade_hint_status": "usable"
+    }
+  ],
+  "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+  "holdout_lineage_available": false,
+  "original_preservation": {
+    "checked": 79,
+    "unchanged": true,
+    "changed_files": [],
+    "compared": [
+      "sha256",
+      "size",
+      "mtime_ns"
+    ],
+    "method": "hashed before any read-decode and after all writes"
+  },
+  "downloads": {
+    "python": false,
+    "repository": false,
+    "packages": false,
+    "weights": false
+  },
+  "environment": {
+    "python": "3.14.5",
+    "platform": "Windows",
+    "numpy": "2.4.6",
+    "opencv": "4.13.0",
+    "torch_imported": false,
+    "network_used": false,
+    "subprocess_used": false
+  },
+  "domain_semantics": "UNVERIFIED_NONE",
+  "split_status": "UNVERIFIED_SPLIT_SMOKE_ONLY",
+  "training_eligible": false,
+  "evaluation_eligible": false,
+  "production_use_allowed": false,
+  "license_gate_status": "NOT_APPROVED",
+  "label_source": "none"
+}

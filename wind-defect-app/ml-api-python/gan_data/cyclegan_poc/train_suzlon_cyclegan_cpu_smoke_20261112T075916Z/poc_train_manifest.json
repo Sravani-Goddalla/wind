@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "stage": "STAGE_2_TRAIN_SMOKE_CPU",
+  "run_id": "train_suzlon_cyclegan_cpu_smoke_20261112T075916Z",
+  "created_at": "2026-11-12T08:37:48+00:00",
+  "run_dir": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\cyclegan_poc\\train_suzlon_cyclegan_cpu_smoke_20261112T075916Z",
+  "experiment_name": "suzlon_cyclegan_cpu_smoke",
+  "purpose": "SOFTWARE VALIDATION ONLY. The A/B domains are arbitrary software-execution partitions (UNVERIFIED_NONE); nothing here shows a healthy-to-defect translation.",
+  "execution_status": "FAILED",
+  "device": "CPU",
+  "command": [
+    "C:\\Users\\sravani.goddalla\\gan_envs\\cyclegan-poc\\Scripts\\python.exe",
+    "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan\\poc\\cyclegan_runner.py",
+    "train",
+    "--repo",
+    "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix",
+    "--seed",
+    "1234",
+    "--",
+    "--dataroot",
+    "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\cyclegan_poc\\stage0_smoke_001\\dataset",
+    "--name",
+    "suzlon_cyclegan_cpu_smoke",
+    "--model",
+    "cycle_gan",
+    "--checkpoints_dir",
+    "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\cyclegan_poc\\train_suzlon_cyclegan_cpu_smoke_20261112T075916Z\\checkpoints",
+    "--gpu_ids",
+    "-1",
+    "(remaining options as in the final run)"
+  ],
+  "seed": 1234,
+  "repository": {
+    "url": "https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix",
+    "commit": "2a7afba2895d52556dd5dfe07e8555ef657ced6f",
+    "matches_pinned_commit": true
+  },
+  "environment": {
+    "python": "3.11.9",
+    "machine": "AMD64",
+    "packages": {
+      "torch": "2.4.0",
+      "torchvision": "0.19.0",
+      "numpy": "1.24.3",
+      "Pillow": "11.3.0"
+    },
+    "network_guard": true
+  },
+  "timing": {
+    "start": "2026-11-12T07:59:16+00:00",
+    "end": "2026-11-12T07:59:28+00:00",
+    "elapsed_seconds": 12.16,
+    "cpu_seconds": null,
+    "peak_working_set_bytes": null
+  },
+  "dataset": {
+    "root": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\cyclegan_poc\\stage0_smoke_001\\dataset",
+    "stage0_manifest_sha256": "6f22d8ce7fdc80851d6a6de12d561973b97116ab5ac167b2c165e6afa93d046b",
+    "note": "arbitrary technical partitions from Stage 0; trainA/trainB are NOT healthy/defect"
+  },
+  "loss_records": [],
+  "loss_names": [],
+  "losses_finite": false,
+  "checkpoints": [],
+  "pass_criteria": {
+    "training_started": false,
+    "forward_backward_ran_and_losses_recorded": false,
+    "losses_finite": false,
+    "checkpoint_produced": false,
+    "original_images_unchanged": true
+  },
+  "software_poc_success": false,
+  "meaningful_healthy_to_defect_training_validated": false,
+  "stderr_tail": "usage: train.py [-h] --dataroot DATAROOT [--name NAME]\n                [--checkpoints_dir CHECKPOINTS_DIR] [--model MODEL]\n                [--input_nc INPUT_NC] [--output_nc OUTPUT_NC] [--ngf NGF]\n                [--ndf NDF] [--netD NETD] [--netG NETG]\n                [--n_layers_D N_LAYERS_D] [--norm NORM]\n                [--init_type INIT_TYPE] [--init_gain INIT_GAIN] [--no_dropout]\n                [--dataset_mode DATASET_MODE] [--direction DIRECTION]\n                [--serial_batches] [--num_threads NUM_THREADS]\n                [--batch_size BATCH_SIZE] [--load_size LOAD_SIZE]\n                [--crop_size CROP_SIZE] [--max_dataset_size MAX_DATASET_SIZE]\n                [--preprocess PREPROCESS] [--no_flip]\n                [--display_winsize DISPLAY_WINSIZE] [--epoch EPOCH]\n                [--load_iter LOAD_ITER] [--verbose] [--suffix SUFFIX]\n                [--use_wandb] [--wandb_project_name WANDB_PROJECT_NAME]\n                [--display_freq DISPLAY_FREQ]\n                [--update_html_freq UPDATE_HTML_FREQ]\n                [--print_freq PRINT_FREQ] [--no_html]\n                [--save_latest_freq SAVE_LATEST_FREQ]\n                [--save_epoch_freq SAVE_EPOCH_FREQ] [--save_by_iter]\n                [--continue_train] [--epoch_count EPOCH_COUNT] [--phase PHASE]\n                [--n_epochs N_EPOCHS] [--n_epochs_decay N_EPOCHS_DECAY]\n                [--beta1 BETA1] [--lr LR] [--gan_mode GAN_MODE]\n                [--pool_size POOL_SIZE] [--lr_policy LR_POLICY]\n                [--lr_decay_iters LR_DECAY_ITERS] [--lambda_A LAMBDA_A]\n                [--lambda_B LAMBDA_B] [--lambda_identity LAMBDA_IDENTITY]\ntrain.py: error: unrecognized arguments: --gpu_ids -1\n",
+  "notes": [
+    "ATTEMPT 1 FAILED BEFORE TRAINING: the official train.py rejected '--gpu_ids -1' (unrecognized argument). Option does not exist at pinned commit 2a7afba2. No model was built and no iteration ran. This is an argument-compatibility finding, NOT a CPU-performance or model failure.",
+    "start/end times are approximate (taken from the run id and the RUNNER_END line)."
+  ],
+  "synthetic": true,
+  "generator": "CycleGAN",
+  "status": "POC_ONLY",
+  "license_gate_status": "NOT_APPROVED",
+  "domain_semantics": "UNVERIFIED_NONE",
+  "split_status": "UNVERIFIED_SPLIT_SMOKE_ONLY",
+  "label_source": "none",
+  "training_eligible": false,
+  "evaluation_eligible": false,
+  "production_use_allowed": false,
+  "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+  "data_classification": "POC_SYNTHETIC_WORKING_DATA"
+}

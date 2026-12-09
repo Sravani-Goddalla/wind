@@ -1,0 +1,213 @@
+{
+  "status": "PROPOSED_NEEDS_USER_APPROVAL",
+  "purpose": "POC_DEMO_NOT_PRODUCTION",
+  "experiment_id": "20261126T054254Z",
+  "note": "ONE fixed seed per arm (user decision 4). Everything below is IDENTICAL for Model A and Model B; the only difference is the GAN training images (A: 0, B: the human-reviewed and human-boxed copies).",
+  "base_model": {
+    "version_id": "anomaly-c9337dbfa5f2",
+    "weights_file": "best_data_patch_v8s.pt",
+    "weights_sha256": "c9337dbfa5f229f51f2a81689681428113a78de930bd084a7968db43cf488a47",
+    "provenance": "UNKNOWN (no training provenance, data rights or licence recorded)",
+    "both_arms_start_from_this_exact_file": true,
+    "never_overwritten": true,
+    "checkpoint_train_args": {
+      "imgsz": 1024,
+      "epochs": 200,
+      "batch": 16,
+      "optimizer": "auto",
+      "lr0": 0.01,
+      "lrf": 0.01,
+      "momentum": 0.937,
+      "weight_decay": 0.0005,
+      "warmup_epochs": 3.0,
+      "seed": 0,
+      "mosaic": 1.0,
+      "close_mosaic": 10,
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.7,
+      "hsv_v": 0.4,
+      "scale": 0.5,
+      "translate": 0.1,
+      "degrees": 0.0,
+      "freeze": null,
+      "cos_lr": false,
+      "amp": true,
+      "task": "detect",
+      "names": {
+        "0": "crack",
+        "1": "damage",
+        "2": "erosion",
+        "3": "corrosion",
+        "4": "shoe mark"
+      }
+    }
+  },
+  "class_mapping": {
+    "names": [
+      "crack",
+      "damage",
+      "erosion",
+      "corrosion",
+      "shoe mark"
+    ],
+    "mapping_hash": "2063e04f19b894615622501e7488cdd450d606ceaa7914ac5a28cae2c4ae8711",
+    "approved_production": false
+  },
+  "training_common": {
+    "seed": 0,
+    "deterministic": true,
+    "imgsz": 1024,
+    "epochs": 30,
+    "batch": 4,
+    "device": "cpu",
+    "workers": 0,
+    "optimizer": "AdamW",
+    "lr0": 0.0005,
+    "lrf": 0.1,
+    "momentum": 0.937,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 1.0,
+    "cos_lr": false,
+    "freeze_backbone_layers": 10,
+    "patience": 0,
+    "amp": false,
+    "val": false,
+    "use_last_checkpoint": true,
+    "rationale": "optimizer is set explicitly because Ultralytics 'auto' ignores lr0; backbone frozen to limit over-fitting on ~100 tiles and to cut CPU time; last.pt is used (no checkpoint selection on any image set, so no selection bias); training-time validation points at the training tiles and is never used; the evaluation tiles are never given to the trainer"
+  },
+  "online_augmentation": {
+    "policy": "DISABLED_EXPLICITLY (existing US-GAN-06 engineering default)",
+    "params": {
+      "hsv_h": 0.0,
+      "hsv_s": 0.0,
+      "hsv_v": 0.0,
+      "degrees": 0.0,
+      "translate": 0.0,
+      "scale": 0.0,
+      "shear": 0.0,
+      "perspective": 0.0,
+      "flipud": 0.0,
+      "fliplr": 0.0,
+      "mosaic": 0.0,
+      "mixup": 0.0,
+      "copy_paste": 0.0
+    }
+  },
+  "offline_field_augmentation": {
+    "enabled": false,
+    "label": "NOT_CONFIGURED",
+    "note": "identical (none) for A and B so the GAN effect is not mixed with augmentation"
+  },
+  "tiling": {
+    "tile": 1024,
+    "grid": "4 x 3 (application slicing)",
+    "min_content_fraction": 0.5,
+    "eligible_tiles_per_frame": 8,
+    "deviation_from_application": "the bottom row (112 px, 11% content) is not used in training or evaluation",
+    "box_rule": "a box is kept in a tile when >= 50% of its area lies in that tile's real content; split boxes appear in both tiles",
+    "training_tiles": "every tile containing a human box, plus 2 deterministic negative tiles per frame chosen by SHA-256 order among eligible tiles with grey std >= 15 (same rule for A and B)",
+    "evaluation_tiles": "all eligible tiles of every evaluation frame (FPPI is per 1024 px tile)",
+    "frame_size": [
+      3840,
+      2160
+    ]
+  },
+  "gan_training_copies": {
+    "source": "256x256 CycleGAN outputs that you select (copies; originals unchanged)",
+    "operations": [
+      {
+        "op": "RESIZE",
+        "from": [
+          256,
+          256
+        ],
+        "to": [
+          512,
+          512
+        ],
+        "method": "BICUBIC",
+        "scale": 2,
+        "note": "Upscaling does NOT create new image detail. It only restores the native pixel scale of the original 512 px source crop so erosion box sizes match the real 1024 px tiles."
+      },
+      {
+        "op": "PLACE",
+        "canvas": [
+          1024,
+          1024
+        ],
+        "offset_xy": [
+          256,
+          256
+        ],
+        "pad_rgb": [
+          114,
+          114,
+          114
+        ],
+        "note": "centred on a uniform grey canvas; no synthetic or borrowed context is added"
+      },
+      {
+        "op": "BOX_TRANSFORM",
+        "formula": "x' = 2*x + offset, y' = 2*y + offset, then normalised by 1024"
+      }
+    ],
+    "upscaling_creates_detail": false,
+    "background": "uniform grey (114,114,114)",
+    "max_images": 13,
+    "added_to": "training set of Model B only"
+  },
+  "evaluation": {
+    "conf_operating_point": 0.25,
+    "conf_for_map": 0.001,
+    "nms_iou_predict": 0.7,
+    "match_iou": 0.5,
+    "map_thresholds": "0.50:0.05:0.95",
+    "same_images_for_A_and_B": true,
+    "gan_images_in_evaluation": 0,
+    "metrics": [
+      "precision",
+      "false_positives_by_class",
+      "recall",
+      "f1",
+      "map50",
+      "map50_95",
+      "mean_confidence",
+      "fppi"
+    ],
+    "report": "overall AND erosion-specific",
+    "label": "POC_DEMO_METRICS_NOT_PRODUCTION",
+    "verdict_rule": {
+      "GAN_BENEFIT_INDICATED": "overall precision up AND erosion metrics up AND mAP up AND false positives not materially worse AND recall stable or up",
+      "otherwise": "NO_CLEAR_GAN_BENEFIT",
+      "mean_confidence_alone": "never sufficient",
+      "materially_worse": "NOT DEFINED YET: needs your number before Phase 2 (proposal: more than 10% relative increase or more than 2 extra false positives)"
+    }
+  },
+  "erosion_sufficiency_proposed": {
+    "train_frames_with_erosion": 6,
+    "train_erosion_boxes": 10,
+    "eval_frames_with_erosion": 3,
+    "eval_erosion_boxes": 5,
+    "status": "PROPOSED_NEEDS_USER_APPROVAL",
+    "on_failure": "INSUFFICIENT_EROSION_FOR_AB_COMPARISON"
+  },
+  "estimates_not_measured": {
+    "tiles_per_epoch_A": "72-96 (depends on how many tiles contain your boxes)",
+    "tiles_per_epoch_B": "A + up to 13",
+    "evaluation_tiles": 96,
+    "cpu_seconds_per_1024_tile_step": "3-6 (4 cores, no CUDA GPU, YOLOv8s-size)",
+    "per_model_hours": "about 2-5",
+    "both_models_hours": "about 4-10",
+    "gpu": "none available (Intel UHD only)",
+    "calibrate": "a 1-epoch timing run before the real run, as done for the CycleGAN"
+  },
+  "files_created_in_phase_2": [
+    "tiles/",
+    "dataset_A_REAL_ONLY/",
+    "dataset_B_REAL_PLUS_GAN/",
+    "model_A/",
+    "model_B/",
+    "eval/"
+  ]
+}

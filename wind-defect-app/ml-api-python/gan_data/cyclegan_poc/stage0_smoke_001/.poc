@@ -1,0 +1,9 @@
+{
+  "poc": true,
+  "stage": "STAGE_0_SMOKE_PREP",
+  "run_id": "stage0_smoke_001",
+  "derived_from_real_frames": true,
+  "not_ground_truth": true,
+  "not_training_data": true,
+  "not_evaluation_data": true
+}

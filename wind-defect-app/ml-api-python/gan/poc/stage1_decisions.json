@@ -1,0 +1,100 @@
+{
+  "schema": 3,
+  "recorded_on": "2026-11-12",
+  "status": "PROPOSED_DECISIONS_ONLY",
+  "stage1_installation_approved": false,
+  "stage1_blocked": true,
+  "approval_state": "Management support in principle only. Explicit approval to install Python 3.11, clone the third-party repository and install the listed packages has NOT been provided. No approval evidence exists, and none is recorded here.",
+  "generator_approvals_json_modified": false,
+  "downloads_or_installs_performed": {
+    "python": false,
+    "repository": false,
+    "packages": false,
+    "weights": false
+  },
+  "training_or_inference_performed": false,
+  "firewall_change_requested": false,
+  "decisions": {
+    "wandb": {
+      "decision": "Use a local fail-closed wandb stub inside the isolated sandbox. The real package is not installed. Any actual wandb use raises an error.",
+      "evidence": "util/visualizer.py line 6 does an unconditional 'import wandb'; train.py and test.py both import that module. wandb is only used when --use_wandb is passed (default off).",
+      "status": "PROPOSED"
+    },
+    "pyyaml": {
+      "decision": "Exclude PyYAML.",
+      "evidence": "Import inspection of all 28 Python files at pinned commit 2a7afba2895d52556dd5dfe07e8555ef657ced6f found no yaml import or mention; it is not in environment.yml.",
+      "status": "PROPOSED"
+    },
+    "dominate": {
+      "decision": "Do not install dominate (LGPL-3.0-or-newer; OSS/legal review is not complete). Use a fail-closed importable stand-in so util/visualizer.py can import.",
+      "finding": "util/html.py imports dominate unconditionally and is imported by util/visualizer.py (train.py) and test.py, so HTML cannot be disabled at import level. Training with --no_html never creates an HTML object. The official test.py always builds and saves an HTML page, so it cannot run without a working dominate.",
+      "status": "PROPOSED"
+    },
+    "training_html": {
+      "decision": "Training must be run with --no_html (Visualizer.use_html = isTrain and not no_html), together with --display_id 0 and without --use_wandb.",
+      "status": "PROPOSED"
+    },
+    "inference": {
+      "decision": "Propose a minimal custom inference driver that bypasses the official test.py, util/visualizer.py, util/html.py, wandb and dominate. NOT IMPLEMENTED. NOT APPROVED. No inference is run.",
+      "proposed_design": [
+        "runs only inside the isolated sandbox environment, never in the application environment",
+        "imports only the repository's models.networks (define_G), data.base_dataset (get_transform) and util.util (tensor2im); none of these imports dominate or wandb",
+        "loads one explicitly named generator checkpoint (.pth) from a local path; refuses any download and any checkpoint without a recorded SHA-256",
+        "reads input images with Pillow, applies the repository's transform, runs the generator on CPU under torch.no_grad() with a fixed recorded seed, writes PNG with Pillow",
+        "writes outputs only under gan_data/cyclegan_poc/<run_id>/ and a provenance JSON per output: checkpoint SHA-256, repository commit, source image SHA-256, seed, options, environment record reference",
+        "outputs are classified POC_SYNTHETIC_WORKING_DATA with label_source none, training_eligible false, evaluation_eligible false, production_use_allowed false, license_gate_status NOT_APPROVED",
+        "must be checked against the official model.test() code path (cycle_gan_model / test_model) by code reading before any use, because it departs from the official script"
+      ],
+      "gates": [
+        "Stage 1 installation approval",
+        "Stage 2 approval for training or inference",
+        "a checkpoint produced under an approved run"
+      ],
+      "status": "PROPOSED_NOT_IMPLEMENTED"
+    },
+    "python": {
+      "decision": "Proposed Windows interpreter: CPython 3.11.9 x64, python-3.11.9-amd64.exe from python.org. This replaces the earlier wording (organization-approved distribution only). Python-3.11.18.tar.xz is a source archive, is NOT used, and is not opened, hashed or built.",
+      "artifact": {
+        "file": "python-3.11.9-amd64.exe",
+        "url": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe",
+        "size_bytes": 26216840,
+        "md5_published": "e8dcd502e34932eebcaf1be056d5cbcd",
+        "sha256": "not published by python.org; computed and recorded at download",
+        "sigstore_bundle": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe.sigstore",
+        "sigstore_identity": "pablogsal@python.org",
+        "sigstore_issuer": "https://accounts.google.com",
+        "pgp_signature": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe.asc"
+      },
+      "pre_install_gates": [
+        "G1 name and exact size 26216840",
+        "G2 MD5 equals e8dcd502e34932eebcaf1be056d5cbcd",
+        "G3 SHA-256 computed and recorded",
+        "G4 Authenticode Valid, subject starts CN=Python Software Foundation, O=Python Software Foundation, timestamp present, issuer recorded",
+        "G5 installer ProductVersion begins 3.11.9",
+        "G6 optional sigstore verification if the organization provides a client",
+        "G7 installer PE machine recorded, informational only"
+      ],
+      "post_install_pre_venv_gates": [
+        "G8 python.exe signature Valid and PSF subject",
+        "G9 version 3.11.9",
+        "G10 architecture: PE Machine 0x8664, platform.machine AMD64, 64-bit pointers, win-amd64",
+        "G11 isolation from C:\\\\Python314 and user site",
+        "G12 cp311-cp311-win_amd64 tag accepted",
+        "G13 C:\\\\Python314 and its pip list unchanged"
+      ],
+      "organization_approval_evidence": "NOT SUPPLIED",
+      "executed": false,
+      "status": "PROPOSED"
+    },
+    "pillow": {
+      "decision": "Keep Pillow==11.3.0 as the proposed pin.",
+      "status": "PROPOSED"
+    },
+    "firewall": {
+      "decision": "Do not request an admin firewall rule yet. Use offline, hash-verified installation (--no-index) and fail-closed network tests; revisit if those prove insufficient.",
+      "limit": "A user-space network guard is weaker than a firewall rule and can be bypassed by native code. It reduces accidental network use only.",
+      "status": "PROPOSED"
+    }
+  },
+  "next_gate": "Explicit written approval of the exact Stage 1 download and installation list, with evidence, recorded by the project owner."
+}

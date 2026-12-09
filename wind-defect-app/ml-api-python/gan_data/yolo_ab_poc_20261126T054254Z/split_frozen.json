@@ -1,0 +1,341 @@
+{
+  "schema": 1,
+  "status": "FROZEN",
+  "purpose": "POC_DEMO_NOT_PRODUCTION",
+  "frozen_at": "2026-11-30T05:23:24+00:00",
+  "evaluation": [
+    {
+      "frame": "vlcsnap-2025-09-30-16h39m25s311.png",
+      "sha256": "637689066f4f5a7cb711971ca7e2a9bfbb91e50e95134265103ca21e09f1a2df",
+      "t": 0.0
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h39m31s264.png",
+      "sha256": "4545ff3b0043e7d519bd68c53c36d11dcd9d8a0835ef981788bc906d19ad6155",
+      "t": 5.953
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h39m37s036.png",
+      "sha256": "75b46dd75942df967c0402c3d97a13c2b337a29c4d0fd67695ffd0f7f559ad14",
+      "t": 11.725
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h39m41s006.png",
+      "sha256": "721368643654ae87df455dd72fee97fff30ebceb7ead4ff4db3c2ed114b35754",
+      "t": 15.695
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h39m43s493.png",
+      "sha256": "212f65366a6d6c75f749a92a51641574e494ea793794cd5aecddb154bc924a0b",
+      "t": 18.182
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h39m45s545.png",
+      "sha256": "ab725d8af17522735171f603b2858270d5c4f1b6e27b2eca6347ed1484bc58a8",
+      "t": 20.234
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h39m49s936.png",
+      "sha256": "f5247276e94330aff124030faa93d99110561905bd90713b7794ccac2ec61d73",
+      "t": 24.625
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m22s700.png",
+      "sha256": "89fe730381377c78c2dd2aa85e671894541eaa0ac0f0b8401dda8007941e91f8",
+      "t": 57.389
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m24s812.png",
+      "sha256": "705e5d5a240cda83a69292168b8f81e0d0b61eef3a624b8d1fd21770218f81c5",
+      "t": 59.501
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m27s139.png",
+      "sha256": "b751dcfdc9d6e3e95aa2742ce3c72e16ea676eef863f0b9fa96fa4b485b09d02",
+      "t": 61.828
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m28s370.png",
+      "sha256": "dd5a681b2d135fcd0a42f806a5aac7f45bd9c2f9dbbecac8cb4e0b838518b660",
+      "t": 63.059
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h41m20s850.png",
+      "sha256": "8adb0873594e0d0deee910c04da9865332ba7ef4245915d8308f4df3a8aeadfa",
+      "t": 115.539
+    }
+  ],
+  "training": [
+    {
+      "frame": "vlcsnap-2025-09-30-16h39m55s375.png",
+      "sha256": "3b1566abd1764d70f81c5744aab435779267ead03d93d70781b8aa7af377bc2e",
+      "t": 30.064
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h39m56s681.png",
+      "sha256": "a622657cba724eaeb9cda3ae236be5751ce898a8a20fe3927cb5f1ad511f5e6c",
+      "t": 31.37
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h39m58s783.png",
+      "sha256": "7d4b4486e401052e3a27c1836b75b0fc032fe66ed656db06227d366f0ed0d24b",
+      "t": 33.472
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h39m59s924.png",
+      "sha256": "06dadd1b8ed6167de5ab0bac85316392638c6613a50e2a2c3cb0fb42100db7f2",
+      "t": 34.613
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m01s080.png",
+      "sha256": "cda8321e286abb1f5c0f21a9d31a0fd79610d604fcbc92946534d8b59ea98fee",
+      "t": 35.769
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m02s446.png",
+      "sha256": "5e7d99b333e9b111e397ff9a10116f751adbc32dffb0d57e9a0e6a6f52611275",
+      "t": 37.135
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m07s920.png",
+      "sha256": "a746e12ec14048c5ea219f30861b5b271c36853276662f31b643df08217a9caa",
+      "t": 42.609
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m11s615.png",
+      "sha256": "0911735d6f1288da8554ce8a10acdf6ec820fb01d21c4110ddd64fc18538d398",
+      "t": 46.304
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m14s922.png",
+      "sha256": "76e82a707a5fe52f107ac202935dc75f2c0f3dd81eacb8ede2bb7a05b86fd6fb",
+      "t": 49.611
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m17s160.png",
+      "sha256": "6924aedae6f111d628f2f9b5a65b383465135d4b92286738803925a7314eda92",
+      "t": 51.849
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m34s496.png",
+      "sha256": "7b9e6ee66743dadab9ca1d2dda7465afd9f141e1b8a84c142d5e304e34612ef1",
+      "t": 69.185
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m36s929.png",
+      "sha256": "94630d4145a09536cec4e92630078bbfd58ac6c2e742aefaf6b1e785e1ec0051",
+      "t": 71.618
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m38s052.png",
+      "sha256": "ca7969861362dac962b7bff4dd9cc8fed9f509e7fe3de8048e0afea911dd96b5",
+      "t": 72.741
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m39s064.png",
+      "sha256": "7b8eca4339b135ea5cf9c576f765807bfebba7f03f7405ed7834137dd4c416c0",
+      "t": 73.753
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m40s967.png",
+      "sha256": "74a687ba61e83a5a1360fb0bf6e2c106709cac612d045f8039a7377a97d3c0c1",
+      "t": 75.656
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m42s018.png",
+      "sha256": "9c6d00e130dbab696011b8312b22ac335bfc6dc82e51084dcf81a47a66e5470a",
+      "t": 76.707
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m44s036.png",
+      "sha256": "b673ed348ea79c81bf902413e0d845709de7bc7a1ae52fb4d714dc49ab7d8774",
+      "t": 78.725
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m45s564.png",
+      "sha256": "0e3c95ed5711324530e4c9977290db3c5829381a2382b95ac7e8b02dc875f89f",
+      "t": 80.253
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m47s126.png",
+      "sha256": "b0b504150470da3703e9faadfa5b99a743f80df3369818ccf07ce0d90375f7a0",
+      "t": 81.815
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m58s931.png",
+      "sha256": "0f82af9220b3903c5f731145100f7700bbc3c53265696659e26f4c08cd9e50f5",
+      "t": 93.62
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h41m01s384.png",
+      "sha256": "5e11d917f8c80ee6f36c0363ab21aba9f49300b9a73b2dfe7cb5229a40a98faf",
+      "t": 96.073
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h41m04s017.png",
+      "sha256": "6f3e9d064aad4aa31a4c0559d2c29af91385fe794c1e290537384a2d2759cca8",
+      "t": 98.706
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h41m05s628.png",
+      "sha256": "238d2f7f34b997d015689c9f3fb14d80bd0356ec08f06537e3c0f74000f286b1",
+      "t": 100.317
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h41m08s241.png",
+      "sha256": "a8f470ea2fe35cd8ad5083ebd35ab345af80b3698ec1defb42aa18874537d7cd",
+      "t": 102.93
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m15s669.png",
+      "sha256": "5183b95aec6dc73d8b34bd1aec369984ed0354c048c1802cd83fba82c3d30e70",
+      "t": 50.358
+    },
+    {
+      "frame": "vlcsnap-2025-09-30-16h40m39s940.png",
+      "sha256": "2ab3689f5683f701afb60b633f761b1f2cf1c38b5225c258ad20520ab4f028f8",
+      "t": 74.629
+    }
+  ],
+  "sufficiency": {
+    "status": "SUFFICIENT",
+    "thresholds": {
+      "train_frames_with_erosion": 6,
+      "train_erosion_boxes": 10,
+      "eval_frames_with_erosion": 3,
+      "eval_erosion_boxes": 5
+    },
+    "eval": {
+      "frames_with_erosion": 12,
+      "erosion_boxes": 85
+    },
+    "train": {
+      "frames_with_erosion": 26,
+      "erosion_boxes": 124
+    },
+    "failures": []
+  },
+  "leakage": {
+    "overall": "PASS",
+    "gap_s": 5.0,
+    "n_train": 26,
+    "n_eval": 12,
+    "checks": [
+      {
+        "id": "L1",
+        "name": "no frame in both train and evaluation",
+        "status": "PASS",
+        "kind": "HARD",
+        "detail": {
+          "overlap": []
+        }
+      },
+      {
+        "id": "L2",
+        "name": "no byte-identical frame across the two sets",
+        "status": "PASS",
+        "kind": "HARD",
+        "detail": {
+          "duplicates": []
+        }
+      },
+      {
+        "id": "L3",
+        "name": "train<->evaluation time gap >= 5.0 s",
+        "status": "PASS",
+        "kind": "HARD",
+        "detail": {
+          "min_gap_s": 5.439
+        }
+      },
+      {
+        "id": "L4",
+        "name": "no evaluation frame is a GAN source frame",
+        "status": "PASS",
+        "kind": "HARD",
+        "detail": {
+          "offenders": []
+        }
+      },
+      {
+        "id": "L5",
+        "name": "evaluation frames >= 5.0 s from every GAN source frame",
+        "status": "PASS",
+        "kind": "HARD",
+        "detail": {
+          "min_gap_s": 5.197
+        }
+      },
+      {
+        "id": "L6",
+        "name": "no evaluation frame supplied a CycleGAN training or inference crop",
+        "status": "PASS",
+        "kind": "HARD",
+        "detail": {
+          "offenders": []
+        }
+      },
+      {
+        "id": "L7",
+        "name": "evaluation frames >= 5.0 s from every CycleGAN erosion-crop frame (the generator learned erosion from those)",
+        "status": "PASS",
+        "kind": "HARD",
+        "detail": {
+          "min_gap_s": 5.439
+        }
+      },
+      {
+        "id": "L8",
+        "name": "no GAN source frame in the real training set (keeps the real portion independent of the GAN inputs)",
+        "status": "PASS",
+        "kind": "HARD",
+        "detail": {
+          "offenders": []
+        }
+      },
+      {
+        "id": "L9",
+        "name": "no selected real frame is a known synthetic image (exact SHA-256)",
+        "status": "PASS",
+        "kind": "HARD",
+        "detail": {
+          "offenders": []
+        }
+      },
+      {
+        "id": "L10",
+        "name": "no GAN / synthetic image can be in the evaluation set (the evaluation set is built from original frames only)",
+        "status": "PASS",
+        "kind": "HARD",
+        "detail": {
+          "evaluation_source": "original full-resolution frames"
+        }
+      },
+      {
+        "id": "L12",
+        "name": "model suggestions / the 79 model-generated YOLO files are not used",
+        "status": "PASS",
+        "kind": "HARD",
+        "detail": {
+          "suggestions_read": false,
+          "suggestion_label_files_read": false,
+          "blade_prior": "derived from the existence of a crop-review candidate (placement used model blade hints); a visibility prior for frame choice ONLY, never a label"
+        }
+      }
+    ],
+    "caveats": [
+      "All frames come from ONE turbine and ONE 134.5 s clip: independence is temporal, not across turbines.",
+      "The CycleGAN was trained on crops from frames between 4.0 s and 102.9 s: the generator has seen (unlabelled) content from the training half of the clip. Evaluation frames avoid every frame that supplied a crop.",
+      "Neighbouring video frames are about 1.4 s apart and nearly identical; the 5 s rule is a proxy for independence."
+    ]
+  },
+  "params_proposed_sha256": "beee25099a60834b407afaf6401887742b146db6b8ba3d05866c1d937a5be173",
+  "class_names": [
+    "crack",
+    "damage",
+    "erosion",
+    "corrosion",
+    "shoe mark"
+  ],
+  "gan_images_in_evaluation": 0
+}

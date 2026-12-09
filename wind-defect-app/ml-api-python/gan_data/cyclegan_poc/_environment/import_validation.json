@@ -1,0 +1,90 @@
+{
+  "python": "3.11.9",
+  "machine": "AMD64",
+  "executable": "C:\\Users\\sravani.goddalla\\gan_envs\\cyclegan-poc\\Scripts\\python.exe",
+  "torch": "2.4.0+cpu",
+  "torchvision": "0.19.0+cpu",
+  "numpy": "1.24.3",
+  "pillow": "11.3.0",
+  "torch_cuda_version": null,
+  "cuda_available": false,
+  "default_device": "cpu",
+  "torch_threads": 1,
+  "mps_available": false,
+  "wandb_is_stub": true,
+  "dominate_is_stub": true,
+  "imported_modules": [
+    {
+      "module": "util",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\util\\__init__.py"
+    },
+    {
+      "module": "util.util",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\util\\util.py"
+    },
+    {
+      "module": "util.image_pool",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\util\\image_pool.py"
+    },
+    {
+      "module": "util.html",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\util\\html.py"
+    },
+    {
+      "module": "util.visualizer",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\util\\visualizer.py"
+    },
+    {
+      "module": "options",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\options\\__init__.py"
+    },
+    {
+      "module": "options.base_options",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\options\\base_options.py"
+    },
+    {
+      "module": "options.train_options",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\options\\train_options.py"
+    },
+    {
+      "module": "options.test_options",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\options\\test_options.py"
+    },
+    {
+      "module": "data",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\data\\__init__.py"
+    },
+    {
+      "module": "data.base_dataset",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\data\\base_dataset.py"
+    },
+    {
+      "module": "data.image_folder",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\data\\image_folder.py"
+    },
+    {
+      "module": "data.unaligned_dataset",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\data\\unaligned_dataset.py"
+    },
+    {
+      "module": "models",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\models\\__init__.py"
+    },
+    {
+      "module": "models.base_model",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\models\\base_model.py"
+    },
+    {
+      "module": "models.networks",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\models\\networks.py"
+    },
+    {
+      "module": "models.cycle_gan_model",
+      "file": "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix\\models\\cycle_gan_model.py"
+    }
+  ],
+  "import_failure": null,
+  "cpu_only_ok": true,
+  "modules_outside_repo": [],
+  "all_ok": true
+}

@@ -1,0 +1,17 @@
+{
+  "names": [
+    "crack",
+    "damage",
+    "erosion",
+    "corrosion",
+    "shoe mark"
+  ],
+  "mapping_hash": "2063e04f19b894615622501e7488cdd450d606ceaa7914ac5a28cae2c4ae8711",
+  "approved_by": "Sravani Goddalla",
+  "approved_at": "2026-11-10T07:33:10+00:00",
+  "resolved_from": {
+    "type": "model_checkpoint",
+    "path": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\best_data_patch_v8s.pt",
+    "authoritative": false
+  }
+}

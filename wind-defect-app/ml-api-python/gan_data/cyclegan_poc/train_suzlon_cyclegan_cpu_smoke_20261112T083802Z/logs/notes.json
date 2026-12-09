@@ -1,0 +1,5 @@
+﻿[
+    "Official options --gpu_ids and --display_id do not exist at pinned commit 2a7afba2 (visdom and multi-GPU ids were removed); they were omitted. The device is chosen by util.init_ddp(): CPU, because the installed torch is the +cpu build and CUDA_VISIBLE_DEVICES=-1.",
+    "--save_epoch_freq 1 and --print_freq 1 were added so a checkpoint is written and every iteration loss is logged (defaults are 5 and 100).",
+    "A first attempt (train_suzlon_cyclegan_cpu_smoke_20261112T075916Z) failed at argument parsing before any training because of --gpu_ids; it is kept as evidence."
+]

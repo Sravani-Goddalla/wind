@@ -1,0 +1,1 @@
+﻿{"poc": true, "data_classification": "POC_SYNTHETIC_WORKING_DATA", "stage": "STAGE_2_TRAIN_SMOKE_CPU", "status": "POC_ONLY", "not_ground_truth": true, "not_training_data": true, "not_evaluation_data": true}

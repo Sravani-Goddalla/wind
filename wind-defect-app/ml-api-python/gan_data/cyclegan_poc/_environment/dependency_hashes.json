@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "created_at": "2026-11-12T08:47:13+00:00",
+  "lock_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan\\poc\\requirements-cyclegan.txt",
+  "lock_file_sha256": "72e2c760877baffbe162a99493e5cfdd30fe656dcd76bd9ba0d2a75f70398608",
+  "lock_entries": {
+    "torch": {
+      "name": "torch",
+      "version": "2.4.0",
+      "sha256": "97730014da4c57ffacb3c09298c6ce05400606e890bd7a05008d13dd086e46b1"
+    },
+    "torchvision": {
+      "name": "torchvision",
+      "version": "0.19.0",
+      "sha256": "6b1bce2e4c003d890a18f14ff289528707d918e38539ff890ef02aa31dae1b56"
+    },
+    "numpy": {
+      "name": "numpy",
+      "version": "1.24.3",
+      "sha256": "5342cf6aad47943286afa6f1609cad9b4266a05e7f2ec408e2cf7aea7ff69d80"
+    },
+    "Pillow": {
+      "name": "Pillow",
+      "version": "11.3.0",
+      "sha256": "1a992e86b0dd7aeb1f053cd506508c0999d710a8f07b4c791c63843fc6a807ac"
+    },
+    "filelock": {
+      "name": "filelock",
+      "version": "3.29.7",
+      "sha256": "987db6f789a3a2a59f55081801b2b3697cb97e2a736b5f1a9e99b559285fbc51"
+    },
+    "typing-extensions": {
+      "name": "typing-extensions",
+      "version": "4.15.0",
+      "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548"
+    },
+    "sympy": {
+      "name": "sympy",
+      "version": "1.13.1",
+      "sha256": "db36cdc64bf61b9b24578b6f7bab1ecdd2452cf008f34faa33776680c26d66f8"
+    },
+    "mpmath": {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
+    },
+    "networkx": {
+      "name": "networkx",
+      "version": "3.4.2",
+      "sha256": "df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f"
+    },
+    "Jinja2": {
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+    },
+    "MarkupSafe": {
+      "name": "MarkupSafe",
+      "version": "3.0.3",
+      "sha256": "de8a88e63464af587c950061a5e6a67d3632e36df62b986892331d4620a35c01"
+    },
+    "fsspec": {
+      "name": "fsspec",
+      "version": "2025.12.0",
+      "sha256": "8bf1fe301b7d8acfa6e8571e3b1c3d158f909666642431cc78a1b7b4dbc5ec5b"
+    }
+  },
+  "wheel_files": {
+    "filelock-3.29.7-py3-none-any.whl": {
+      "size": 46036,
+      "sha256": "987db6f789a3a2a59f55081801b2b3697cb97e2a736b5f1a9e99b559285fbc51"
+    },
+    "fsspec-2025.12.0-py3-none-any.whl": {
+      "size": 201422,
+      "sha256": "8bf1fe301b7d8acfa6e8571e3b1c3d158f909666642431cc78a1b7b4dbc5ec5b"
+    },
+    "jinja2-3.1.6-py3-none-any.whl": {
+      "size": 134899,
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+    },
+    "markupsafe-3.0.3-cp311-cp311-win_amd64.whl": {
+      "size": 15077,
+      "sha256": "de8a88e63464af587c950061a5e6a67d3632e36df62b986892331d4620a35c01"
+    },
+    "mpmath-1.3.0-py3-none-any.whl": {
+      "size": 536198,
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
+    },
+    "networkx-3.4.2-py3-none-any.whl": {
+      "size": 1723263,
+      "sha256": "df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f"
+    },
+    "numpy-1.24.3-cp311-cp311-win_amd64.whl": {
+      "size": 14833773,
+      "sha256": "5342cf6aad47943286afa6f1609cad9b4266a05e7f2ec408e2cf7aea7ff69d80"
+    },
+    "pillow-11.3.0-cp311-cp311-win_amd64.whl": {
+      "size": 6986055,
+      "sha256": "1a992e86b0dd7aeb1f053cd506508c0999d710a8f07b4c791c63843fc6a807ac"
+    },
+    "sympy-1.13.1-py3-none-any.whl": {
+      "size": 6189177,
+      "sha256": "db36cdc64bf61b9b24578b6f7bab1ecdd2452cf008f34faa33776680c26d66f8"
+    },
+    "torch-2.4.0-cp311-cp311-win_amd64.whl": {
+      "size": 197860580,
+      "sha256": "97730014da4c57ffacb3c09298c6ce05400606e890bd7a05008d13dd086e46b1"
+    },
+    "torchvision-0.19.0-1-cp311-cp311-win_amd64.whl": {
+      "size": 1288348,
+      "sha256": "6b1bce2e4c003d890a18f14ff289528707d918e38539ff890ef02aa31dae1b56"
+    },
+    "typing_extensions-4.15.0-py3-none-any.whl": {
+      "size": 44614,
+      "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548"
+    }
+  },
+  "wheel_hash_check": {
+    "torch": {
+      "wheel": "torch-2.4.0-cp311-cp311-win_amd64.whl",
+      "lock_sha256": "97730014da4c57ffacb3c09298c6ce05400606e890bd7a05008d13dd086e46b1",
+      "computed_sha256": "97730014da4c57ffacb3c09298c6ce05400606e890bd7a05008d13dd086e46b1",
+      "match": true
+    },
+    "torchvision": {
+      "wheel": "torchvision-0.19.0-1-cp311-cp311-win_amd64.whl",
+      "lock_sha256": "6b1bce2e4c003d890a18f14ff289528707d918e38539ff890ef02aa31dae1b56",
+      "computed_sha256": "6b1bce2e4c003d890a18f14ff289528707d918e38539ff890ef02aa31dae1b56",
+      "match": true
+    },
+    "numpy": {
+      "wheel": "numpy-1.24.3-cp311-cp311-win_amd64.whl",
+      "lock_sha256": "5342cf6aad47943286afa6f1609cad9b4266a05e7f2ec408e2cf7aea7ff69d80",
+      "computed_sha256": "5342cf6aad47943286afa6f1609cad9b4266a05e7f2ec408e2cf7aea7ff69d80",
+      "match": true
+    },
+    "Pillow": {
+      "wheel": "pillow-11.3.0-cp311-cp311-win_amd64.whl",
+      "lock_sha256": "1a992e86b0dd7aeb1f053cd506508c0999d710a8f07b4c791c63843fc6a807ac",
+      "computed_sha256": "1a992e86b0dd7aeb1f053cd506508c0999d710a8f07b4c791c63843fc6a807ac",
+      "match": true
+    },
+    "filelock": {
+      "wheel": "filelock-3.29.7-py3-none-any.whl",
+      "lock_sha256": "987db6f789a3a2a59f55081801b2b3697cb97e2a736b5f1a9e99b559285fbc51",
+      "computed_sha256": "987db6f789a3a2a59f55081801b2b3697cb97e2a736b5f1a9e99b559285fbc51",
+      "match": true
+    },
+    "typing-extensions": {
+      "wheel": "typing_extensions-4.15.0-py3-none-any.whl",
+      "lock_sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+      "computed_sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+      "match": true
+    },
+    "sympy": {
+      "wheel": "sympy-1.13.1-py3-none-any.whl",
+      "lock_sha256": "db36cdc64bf61b9b24578b6f7bab1ecdd2452cf008f34faa33776680c26d66f8",
+      "computed_sha256": "db36cdc64bf61b9b24578b6f7bab1ecdd2452cf008f34faa33776680c26d66f8",
+      "match": true
+    },
+    "mpmath": {
+      "wheel": "mpmath-1.3.0-py3-none-any.whl",
+      "lock_sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "computed_sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "match": true
+    },
+    "networkx": {
+      "wheel": "networkx-3.4.2-py3-none-any.whl",
+      "lock_sha256": "df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f",
+      "computed_sha256": "df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f",
+      "match": true
+    },
+    "Jinja2": {
+      "wheel": "jinja2-3.1.6-py3-none-any.whl",
+      "lock_sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+      "computed_sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+      "match": true
+    },
+    "MarkupSafe": {
+      "wheel": "markupsafe-3.0.3-cp311-cp311-win_amd64.whl",
+      "lock_sha256": "de8a88e63464af587c950061a5e6a67d3632e36df62b986892331d4620a35c01",
+      "computed_sha256": "de8a88e63464af587c950061a5e6a67d3632e36df62b986892331d4620a35c01",
+      "match": true
+    },
+    "fsspec": {
+      "wheel": "fsspec-2025.12.0-py3-none-any.whl",
+      "lock_sha256": "8bf1fe301b7d8acfa6e8571e3b1c3d158f909666642431cc78a1b7b4dbc5ec5b",
+      "computed_sha256": "8bf1fe301b7d8acfa6e8571e3b1c3d158f909666642431cc78a1b7b4dbc5ec5b",
+      "match": true
+    }
+  },
+  "all_wheel_hashes_match": true,
+  "repository": {
+    "url": "https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix",
+    "commit": "2a7afba2895d52556dd5dfe07e8555ef657ced6f",
+    "tree": "072eab94094fbd978fc22171c8cd5c237a419ed1",
+    "license_blob": "d75f0ee8466f00cf04da906a6fca115c7910399f",
+    "license_sha256": "5474d910fc756107f149fb5ea08e557364d1607acda4e79a03b8e8f7a6279593",
+    "core_autocrlf": "false",
+    "working_tree_clean": true,
+    "tracked_file_sha256": {
+      ".gitignore": "c5e96cc7b874b59f42bbe920e1d5241ed8f5e9654f3a4f112edcc054c88d03f1",
+      ".replit": "a68f9bb04d7e7e063a1c30aa33e7e757dc3b717cf6197093403f4a7eb6ba4737",
+      "CycleGAN.ipynb": "9bdd5603e3d945aa67f70416b86b2ce09cdef96cd64196c07f59bedc60810025",
+      "LICENSE": "5474d910fc756107f149fb5ea08e557364d1607acda4e79a03b8e8f7a6279593",
+      "README.md": "cac0247153ef3bbcaea17c1707d774a124359a98e9c9f1b4f2a8a7be4051fc7b",
+      "data/__init__.py": "421ba96689575a8416473366a0cdf6d8dd6505464d1d42bf530c445dbc6ef1bc",
+      "data/aligned_dataset.py": "51dcae5d1bc6ec3ff064fb8b58d440056835b6d35e580a37bc855945ba4a26e2",
+      "data/base_dataset.py": "2b551fc36990b00c42f251fcfa1cb038f3c5c66209e8ae999004d7381b0e8877",
+      "data/colorization_dataset.py": "30b89cd9d9a991df9c3137c944b774daf1a502f52f2b310c8315ba2c80eca64f",
+      "data/image_folder.py": "cedb9e233f62c7b2181ccc7939e39b11a5144985b59bc3f69bef9513e4b13dc6",
+      "data/single_dataset.py": "59c184676fd9c5cb9cc47274328aca843369b74477422ed69691e58073190cbd",
+      "data/template_dataset.py": "d516d017218257d92e8e83036041fae6ba88bb1ad0e0601b941b15b2f7947ac4",
+      "data/unaligned_dataset.py": "a26c0944dbb83e0b68d5c88d1e40e8d10d6bd5f82cb890048f6ce915e983ec39",
+      "datasets/bibtex/cityscapes.tex": "be65eaaa96e1b5e466594c8bc797934ec70ed62de5bfa6f1d264923f9c29fac9",
+      "datasets/bibtex/facades.tex": "cd6de3214057144ccd060a791ce5dd063218f3bd5ccdc6de709503eeff5ba5c0",
+      "datasets/bibtex/handbags.tex": "910e743a38ffc3966836eec43d771d54eb70f5d3c94455879419fc717f5e4cb1",
+      "datasets/bibtex/shoes.tex": "cd9a0ec6d207349351b751f3a3cff53d5a267482e7e061614db29baaad062735",
+      "datasets/bibtex/transattr.tex": "575449fc2ac942f094eb3195a5bd5a8d4cff05071f663a1ad1d17451bb481459",
+      "datasets/combine_A_and_B.py": "04626f2b680e474cbb335c9f7cfc561b60224b262be8f8a35cd7b2798e641c38",
+      "datasets/download_cyclegan_dataset.sh": "799652764c19db8499247ae797139d1de3edbc01d3f787e97b68c52b0b9eb32b",
+      "datasets/download_pix2pix_dataset.sh": "8393c78b8fc4c5946dea8cabf9ea5775bbb28f7ac3dfcdb8c26e9425d553b739",
+      "datasets/make_dataset_aligned.py": "06085930c5e6d4983d93915bdb569228d4509e907f9cad1cb33a39693f9c658a",
+      "datasets/prepare_cityscapes_dataset.py": "740f72591b4b04384aa7903c63e3e91d4f1863034c466f6b787b5d815cd31921",
+      "docs/Dockerfile": "537475e3d043affd4effe31c89d76bc577fb7d0861c958a5b0abbf0f53f61db1",
+      "docs/README_es.md": "d0554b3c0fccea0859affcc68721d8741c157dc1015011d214c2865e87346866",
+      "docs/datasets.md": "db092f39f9ee55d25f2059fa8fceee0fee1c92b9828d1331b2d1ad011eeb5c36",
+      "docs/docker.md": "bbac66c6bf4b9e7730cd6b79efe3d24f0565be8a5ec825ae7150609869c6f088",
+      "docs/overview.md": "a0da431c616736be565fe31464e3ee0fca2f242242d5d1bcaaee445aa25e1857",
+      "docs/qa.md": "c33128fec917714af86427b74dda55a4d95611c0b1fac9acb1de6810a4b56b72",
+      "docs/tips.md": "6276ab05fc2be92f8c02d4472e01f56773e15f1f53e2950fde33d08924684307",
+      "environment.yml": "15b76f35c00819fa318aedd68910a75cc4c31548baa1df0a8f429f17bfe4a192",
+      "imgs/edges2cats.jpg": "2685d55b6a1a23883322d0251163b5b72cf5e28d5bacb6a05cc566c29a4100f2",
+      "imgs/horse2zebra.gif": "16a76adedd309c46ba6ed63f89b14130c4a671fd6febc26fb0372a1ccf16c7aa",
+      "models/__init__.py": "eb0d9965b9de8625a242c786ed20f528f10bc412398bd0c7151b60206f2a682a",
+      "models/base_model.py": "9140f4a33c1fd432fc341f86d717e939df6dc38651a71ae16839f6eff0e50c20",
+      "models/colorization_model.py": "4ecbeaba8f10dbb6c53cd6ab9c37ea990fe717667fc737076e2fba33799dcd45",
+      "models/cycle_gan_model.py": "9d21fe213927a7965b57d3a0e29f2633f490ba8d8de57ab839975510a8cf08dd",
+      "models/networks.py": "2bfcb7adb19f7b7ff6fd8dd76e313200acf000e96784b920658a62e1a11fc04f",
+      "models/pix2pix_model.py": "04bed37fc35cf45200028f9935a0601fa4942cca3f7a8042a533bf3edaeab16e",
+      "models/template_model.py": "1a666d8e018d64fe9c65309a59b19b87c01768efe3701f14cb134063d5c7779f",
+      "models/test_model.py": "5390b14d6ae733bba7f97c9b191cad8d68c68e18a27ee8ae007a8c68ed45a9f6",
+      "options/__init__.py": "33af04c0bc4fc7ba81e73f1c866a832fba44d22df28f138c58a6f39dcab904b4",
+      "options/base_options.py": "525cc8aacbadc99ee20f08342aeadabfb4b5e7d9b13233879c3da8296bb7925b",
+      "options/test_options.py": "7ac7b0a2fcaca96a03fa93171625c7c915b619281820dae28b70aeba9d553231",
+      "options/train_options.py": "69d6b70a262722e97e4f2cd0e13eac130dbc2e46927b0ad8b7986736c00f0ca5",
+      "pix2pix.ipynb": "540a6f81540b482278da62a048d475805cc23a0cca4c19d6cbb1566106247dc6",
+      "scripts/conda_deps.sh": "3a06593ab30b398b38e5a91d31bfbb8ff2fea60a764a8b0dfae651be673f1610",
+      "scripts/download_cyclegan_model.sh": "fe04a6b82a7895a5d14305e0feb419b36e50f50277945186b91be03ad8e6aa60",
+      "scripts/download_pix2pix_model.sh": "3a56e4691a96cc83b80d8e96a57b7a036343e6496b76babca4325a036d161b9d",
+      "scripts/edges/PostprocessHED.m": "e4d2464a470f4c564f135d1f3e9125270b621b394dec749e0b6c49b51ad8d6d7",
+      "scripts/edges/batch_hed.py": "9c766322568d8af5fa511e9e2a7a2be1344f94363b108c7dc15a83e77873ad53",
+      "scripts/eval_cityscapes/caffemodel/deploy.prototxt": "d7465afced2092d79f5d432e73a306db9e23f8cd0c165f48f4c7bd856b6b1280",
+      "scripts/eval_cityscapes/cityscapes.py": "66a798e85f1b555cb7a4a9f8da6f9e2e1cac17e032dc2fe8b4ad5f8563f7530d",
+      "scripts/eval_cityscapes/download_fcn8s.sh": "0748922d4717af95b0ce1a7d0a963ded66e02bc4a539b5e928153021cb5962f8",
+      "scripts/eval_cityscapes/evaluate.py": "e922064cf81b3ff5a590b816cc7b71519b4d562d34a5d58162a4646e6d1f4713",
+      "scripts/eval_cityscapes/util.py": "de287e7cc61a4424e3000e4cd9a33643b48c5458c0a9031797be8a1bf14eb662",
+      "scripts/install_deps.sh": "1d7dc52b4c3d53b10728838b46a8d7ad70449b6d6b09eb153c9a01a9617a8260",
+      "scripts/test_before_push.py": "230f27dc1807ac6b89dcec98e18b8d4df5cf8a5fe19e732360b47c1434fa3158",
+      "scripts/test_colorization.sh": "f43f19fffe07413eeb942714b3b4ea6bb9939ca1768d65b428a6eeaf2b0a895f",
+      "scripts/test_cyclegan.sh": "d8186d2d1f3b6baf3307a7905c4006568f40035074bec9ba18033bdd086164c7",
+      "scripts/test_pix2pix.sh": "7d9b3768a354f89003a785c0551423f19ada3710087ca89035a00f771d7f7cab",
+      "scripts/test_single.sh": "ebc755cdb63b625580b40312dba2fa44c43be92b6f6260611718c09e560b791f",
+      "scripts/train_colorization.sh": "85a713f6d47dc6a61967001b46a775cfb836b9e295d59abac19b02b3fcd60774",
+      "scripts/train_cyclegan.sh": "4b3c2ce76c464a73d19b438d526a89175a8dc09d60ddfeee3d1789391e617870",
+      "scripts/train_pix2pix.sh": "a77610f42df0fa1b3f3be0a6a3a5bb9dc62958f137b5d9ebdb00d87994376226",
+      "test.py": "9838501829bc2662df163f08a934861309bc1a0caf90da88bde9a44a54fb4928",
+      "train.py": "eca062ee2062326687049dc0a17373e0c84c4eca273ce5b43a6efd1650b0ca70",
+      "util/__init__.py": "7611916cc78ddba4f45651069b6d51a57878b0ce249ad6cffc9e75d62ac23106",
+      "util/get_data.py": "5918243223652b084108880c675ac5a7601b2052a4606879557421d82f8ba6bd",
+      "util/html.py": "2d9838159c5cabe312e8bbf34b6bf3d0614fc6d74ab69347247b6c9aa5378ec7",
+      "util/image_pool.py": "0219754319015302acee507d6e7d5122aeb6420fc88420d94ec41ea4e992ad4f",
+      "util/util.py": "588a7076d7a597f4584f20f438001695d78ba08eed7b5c24e285ea695e2951ff",
+      "util/visualizer.py": "f5a029c138a6dcdcfd9bd37365f749e99ce91210bec89079c0b773f132b9c986"
+    },
+    "pretrained_weights_fetched": false
+  },
+  "stand_in_files_sha256": {
+    "check_imports.py": "4eb8464258588709d98eb25d36f9c6d701fe050be6510cfec39e3e1e17fe552a",
+    "check_sandbox.py": "95818df0276004bc05bbbe52a675195ecc454e585f1f20ca89f2f15bfdb34e1f",
+    "sitecustomize.py": "85eb4607d860dccea4beb6269b66145899d41bb5a0819ca881d81adc4ae4ca6f",
+    "dominate/tags.py": "383e95e57111b92b5e1428be5fe45652d7cf4dcb413637586d0b539d4bbc77c4",
+    "dominate/__init__.py": "771370f147b91f85cc67aeb9a89d7cf025b6ba08f6e1196a8af1f494cf55598b",
+    "wandb/__init__.py": "b1c0f05ac268250982b9ad7843fec73f6bb085f203339d4ab037d42dae954fd4"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "synthetic_id": "syn_b_20261111_060441_8399db_0002",
+  "batch_id": "b_20261111_060441_8399db",
+  "sample_index": 2,
+  "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m38s400.png",
+  "source_frame_sha256": "6f2a736d383abf86a1190128fdf947c1382173939eba4ec7fd34100e148efac2",
+  "source_frame_size": [
+    3840,
+    2160
+  ],
+  "target_class": "erosion",
+  "class_id": 2,
+  "component": "blade",
+  "component_source": "model_predicted_hint",
+  "component_hint": {
+    "source": "annotation_suggestions",
+    "class": "blade",
+    "confidence": 0.935,
+    "bbox_xyxy": [
+      1517.4927978515625,
+      30.20576286315918,
+      2641.17626953125,
+      2160.0
+    ],
+    "hint_file": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\suggestions\\vlcsnap-2025-09-30-16h41m38s400.json",
+    "hint_file_sha256": "c23b2ed077e230bbe61e8e208539502a71e7b0c38ebadd8ed1b363bf04c28ac5",
+    "note": "model-predicted placement hint; not ground truth"
+  },
+  "generator_name": "procedural",
+  "generator_version": "v2",
+  "generation_mode": "MASK_GUIDED_SYNTHESIS",
+  "generation_technique": "PROCEDURAL_RENDERING",
+  "generation_parameters": {
+    "field_conditions": [],
+    "label": {
+      "alpha_threshold": 0.1,
+      "box_xyxy_in_crop": [
+        454,
+        469,
+        568,
+        559
+      ],
+      "min_mask_pixels": 20,
+      "source": "generation_mask"
+    },
+    "limits": {
+      "avoid_predicted_defects": true,
+      "other_component_overlap_max": 0.2,
+      "surface_tries": 150,
+      "surface_window": 200
+    },
+    "placement": {
+      "avoided_other_component_boxes": 1,
+      "avoided_predicted_defect_boxes": 8,
+      "base_color_bgr": [
+        152.75369262695312,
+        145.67039489746094,
+        150.51441955566406
+      ],
+      "component_hint_bbox_xyxy": [
+        1517.4927978515625,
+        30.20576286315918,
+        2641.17626953125,
+        2160.0
+      ],
+      "crop_origin_xy": [
+        1868,
+        508
+      ],
+      "crop_size": 1024,
+      "patch_origin_in_crop_xy": [
+        312,
+        312
+      ],
+      "patch_size": 400,
+      "surface_point_xy": [
+        2380,
+        1020
+      ],
+      "surface_search": {
+        "early_accept": true,
+        "score": 11.437828063964844,
+        "tries_used": 4
+      }
+    },
+    "recipe": {
+      "alpha_max": 0.8,
+      "name": "erosion",
+      "rx": 65,
+      "ry": 53
+    }
+  },
+  "batch_seed": 42,
+  "image_seed": 8972869205954839931,
+  "seed_derivation": "sha256(canonical_json{batch_seed, sample_index, target_class, component, source_frame_sha256, generator, purpose='image_seed'})[:8] & 0x7FFFFFFFFFFFFFFF",
+  "source_attempt_number": 2,
+  "created_at": "2026-11-11T06:04:47+00:00",
+  "image_file": "images/syn_b_20261111_060441_8399db_0002.png",
+  "mask_file": "masks/syn_b_20261111_060441_8399db_0002.png",
+  "label_file": "labels/syn_b_20261111_060441_8399db_0002.txt",
+  "image_sha256": "6e9368f8fe660b961c37de0e394e25cf0d81aa933404c95566b812a579f2431c",
+  "mask_sha256": "77211950829193ea8a9c809da7a7766588505c6999867c67a1b4f8b41ef5f36f",
+  "image_pixel_sha256": "1767c0ee281fd217e7b595ac27e74c88c1862a174bd74f6b5765bf5b46a2430d",
+  "mask_pixel_sha256": "cf802ca532c9ecb22f032aad03feea6fca6477368e428604639771edc6be7d00",
+  "label_source": "generation_mask",
+  "label_box_xyxy": [
+    454,
+    469,
+    568,
+    559
+  ],
+  "license_gate_status": "DEVELOPMENT_ONLY",
+  "development_only": true,
+  "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+  "class_source": {
+    "type": "approved_class_mapping",
+    "path": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\annotation\\class_mapping.json",
+    "authoritative": true
+  },
+  "training_eligible": false,
+  "evaluation_eligible": false,
+  "purpose": "DETERMINISM_CHECK"
+}

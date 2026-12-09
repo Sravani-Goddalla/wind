@@ -1,0 +1,38 @@
+{
+ "BASE": {
+  "agnostic_conf0.1_iou0.1": 0.83,
+  "agnostic_conf0.1_iou0.5": 0.34,
+  "agnostic_conf0.25_iou0.1": 0.575,
+  "agnostic_conf0.25_iou0.5": 0.264,
+  "recall_conf0.05_iou0.5_small<90": "0/32",
+  "recall_conf0.05_iou0.5_medium90-250": "2/53",
+  "recall_conf0.05_iou0.5_large>=250": "0/21",
+  "recall_conf0.25_iou0.5_small<90": "0/32",
+  "recall_conf0.25_iou0.5_medium90-250": "1/53",
+  "recall_conf0.25_iou0.5_large>=250": "0/21"
+ },
+ "A": {
+  "agnostic_conf0.1_iou0.1": 0.481,
+  "agnostic_conf0.1_iou0.5": 0.236,
+  "agnostic_conf0.25_iou0.1": 0.142,
+  "agnostic_conf0.25_iou0.5": 0.075,
+  "recall_conf0.05_iou0.5_small<90": "4/32",
+  "recall_conf0.05_iou0.5_medium90-250": "29/53",
+  "recall_conf0.05_iou0.5_large>=250": "6/21",
+  "recall_conf0.25_iou0.5_small<90": "1/32",
+  "recall_conf0.25_iou0.5_medium90-250": "7/53",
+  "recall_conf0.25_iou0.5_large>=250": "0/21"
+ },
+ "B": {
+  "agnostic_conf0.1_iou0.1": 0.528,
+  "agnostic_conf0.1_iou0.5": 0.255,
+  "agnostic_conf0.25_iou0.1": 0.113,
+  "agnostic_conf0.25_iou0.5": 0.066,
+  "recall_conf0.05_iou0.5_small<90": "3/32",
+  "recall_conf0.05_iou0.5_medium90-250": "25/53",
+  "recall_conf0.05_iou0.5_large>=250": "7/21",
+  "recall_conf0.25_iou0.5_small<90": "2/32",
+  "recall_conf0.25_iou0.5_medium90-250": "5/53",
+  "recall_conf0.25_iou0.5_large>=250": "0/21"
+ }
+}

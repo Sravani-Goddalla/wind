@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "stage": "STAGE_2_TRAIN_SMOKE_CPU",
+  "run_id": "train_suzlon_cyclegan_cpu_smoke_20261112T083802Z",
+  "created_at": "2026-11-12T08:41:51+00:00",
+  "run_dir": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\cyclegan_poc\\train_suzlon_cyclegan_cpu_smoke_20261112T083802Z",
+  "experiment_name": "suzlon_cyclegan_cpu_smoke",
+  "purpose": "SOFTWARE VALIDATION ONLY. The A/B domains are arbitrary software-execution partitions (UNVERIFIED_NONE); nothing here shows a healthy-to-defect translation.",
+  "execution_status": "COMPLETED",
+  "device": "CPU",
+  "command": [
+    "C:\\Users\\sravani.goddalla\\gan_envs\\cyclegan-poc\\Scripts\\python.exe",
+    "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan\\poc\\cyclegan_runner.py",
+    "train",
+    "--repo",
+    "C:\\Users\\sravani.goddalla\\gan_envs\\pytorch-CycleGAN-and-pix2pix",
+    "--seed",
+    "1234",
+    "--",
+    "--dataroot",
+    "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\cyclegan_poc\\stage0_smoke_001\\dataset",
+    "--name",
+    "suzlon_cyclegan_cpu_smoke",
+    "--model",
+    "cycle_gan",
+    "--checkpoints_dir",
+    "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\cyclegan_poc\\train_suzlon_cyclegan_cpu_smoke_20261112T083802Z\\checkpoints",
+    "--batch_size",
+    "1",
+    "--load_size",
+    "144",
+    "--crop_size",
+    "128",
+    "--ngf",
+    "16",
+    "--ndf",
+    "16",
+    "--netG",
+    "resnet_6blocks",
+    "--n_epochs",
+    "1",
+    "--n_epochs_decay",
+    "1",
+    "--max_dataset_size",
+    "4",
+    "--no_html",
+    "--num_threads",
+    "0",
+    "--print_freq",
+    "1",
+    "--save_epoch_freq",
+    "1"
+  ],
+  "seed": 1234,
+  "repository": {
+    "url": "https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix",
+    "commit": "2a7afba2895d52556dd5dfe07e8555ef657ced6f",
+    "matches_pinned_commit": true
+  },
+  "environment": {
+    "python": "3.11.9",
+    "machine": "AMD64",
+    "packages": {
+      "torch": "2.4.0",
+      "torchvision": "0.19.0",
+      "numpy": "1.24.3",
+      "Pillow": "11.3.0"
+    },
+    "network_guard": true
+  },
+  "timing": {
+    "start": "2026-11-12T08:38:02.5802293Z",
+    "end": "2026-11-12T08:38:34.2265731Z",
+    "elapsed_seconds": 31.637,
+    "cpu_seconds": 17.953,
+    "peak_working_set_bytes": 429506560
+  },
+  "dataset": {
+    "root": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\cyclegan_poc\\stage0_smoke_001\\dataset",
+    "stage0_manifest_sha256": "6f22d8ce7fdc80851d6a6de12d561973b97116ab5ac167b2c165e6afa93d046b",
+    "note": "arbitrary technical partitions from Stage 0; trainA/trainB are NOT healthy/defect"
+  },
+  "loss_records": [
+    {
+      "epoch": 1,
+      "iters": 1,
+      "time_per_sample_s": 1.916,
+      "data_time_s": 0.198,
+      "losses": {
+        "D_A": 0.657,
+        "G_A": 0.864,
+        "cycle_A": 4.967,
+        "idt_A": 2.208,
+        "D_B": 1.103,
+        "G_B": 1.957,
+        "cycle_B": 4.372,
+        "idt_B": 2.519
+      }
+    },
+    {
+      "epoch": 1,
+      "iters": 2,
+      "time_per_sample_s": 1.675,
+      "data_time_s": 0.088,
+      "losses": {
+        "D_A": 0.548,
+        "G_A": 0.692,
+        "cycle_A": 3.958,
+        "idt_A": 2.93,
+        "D_B": 0.644,
+        "G_B": 1.322,
+        "cycle_B": 5.874,
+        "idt_B": 2.023
+      }
+    },
+    {
+      "epoch": 2,
+      "iters": 1,
+      "time_per_sample_s": 1.375,
+      "data_time_s": 0.012,
+      "losses": {
+        "D_A": 0.391,
+        "G_A": 0.56,
+        "cycle_A": 4.153,
+        "idt_A": 2.72,
+        "D_B": 0.531,
+        "G_B": 1.169,
+        "cycle_B": 5.445,
+        "idt_B": 2.095
+      }
+    },
+    {
+      "epoch": 2,
+      "iters": 2,
+      "time_per_sample_s": 1.279,
+      "data_time_s": 0.012,
+      "losses": {
+        "D_A": 0.404,
+        "G_A": 0.576,
+        "cycle_A": 3.292,
+        "idt_A": 2.598,
+        "D_B": 0.375,
+        "G_B": 0.887,
+        "cycle_B": 5.148,
+        "idt_B": 1.692
+      }
+    }
+  ],
+  "loss_names": [
+    "D_A",
+    "D_B",
+    "G_A",
+    "G_B",
+    "cycle_A",
+    "cycle_B",
+    "idt_A",
+    "idt_B"
+  ],
+  "losses_finite": true,
+  "checkpoints": [
+    {
+      "file": "suzlon_cyclegan_cpu_smoke/1_net_D_A.pth",
+      "size": 704340,
+      "sha256": "ae49aa0882a065a557102bcd6cdd7bf1c106f7823494edeeef95375b45bfaa39"
+    },
+    {
+      "file": "suzlon_cyclegan_cpu_smoke/1_net_D_B.pth",
+      "size": 704340,
+      "sha256": "cd26e06937bb2e4c63a171d8c9a93af6948e2d9cb7f530eb068fe92dcdd90dcb"
+    },
+    {
+      "file": "suzlon_cyclegan_cpu_smoke/1_net_G_A.pth",
+      "size": 1990458,
+      "sha256": "34b4bdd06bb33af3c53ee3b447156c66df090ce73bf18d4d97e1b385fb5c548c"
+    },
+    {
+      "file": "suzlon_cyclegan_cpu_smoke/1_net_G_B.pth",
+      "size": 1990458,
+      "sha256": "808c1a3494c46a9ebf6314ea53d805352298642f08ba22c19cb0365b7aa5cfe4"
+    },
+    {
+      "file": "suzlon_cyclegan_cpu_smoke/2_net_D_A.pth",
+      "size": 704340,
+      "sha256": "8a646026e41276fb6b1b5c0e7c477e564c5b60485ab7eca8289f2cabcd4819c1"
+    },
+    {
+      "file": "suzlon_cyclegan_cpu_smoke/2_net_D_B.pth",
+      "size": 704340,
+      "sha256": "67f924adac8fc34e177dfe413f158a84a733f81a87620c6546be99f32dd56841"
+    },
+    {
+      "file": "suzlon_cyclegan_cpu_smoke/2_net_G_A.pth",
+      "size": 1990458,
+      "sha256": "25484557b011829cca7781d3d62e40e4936284d0e718f65e66871c07f5a45922"
+    },
+    {
+      "file": "suzlon_cyclegan_cpu_smoke/2_net_G_B.pth",
+      "size": 1990458,
+      "sha256": "9330ca5f7aa54358e79adb119918c4a9800c3b918c6d39c30c20a0a8bbef86bf"
+    },
+    {
+      "file": "suzlon_cyclegan_cpu_smoke/latest_net_D_A.pth",
+      "size": 704410,
+      "sha256": "b7eaf9fa53df0a1fed84fce344c71831a9c6f0da609907d8a9cc4cd75fa578ff"
+    },
+    {
+      "file": "suzlon_cyclegan_cpu_smoke/latest_net_D_B.pth",
+      "size": 704410,
+      "sha256": "47c1c7d78a15114149be9eca9dee993c93072faf9b7fe2d587aae1fab269c4d6"
+    },
+    {
+      "file": "suzlon_cyclegan_cpu_smoke/latest_net_G_A.pth",
+      "size": 1990658,
+      "sha256": "7fe2b88c13947e8e5ddf59782945295c0075ec0c8409084a64fb4bb8f199b31a"
+    },
+    {
+      "file": "suzlon_cyclegan_cpu_smoke/latest_net_G_B.pth",
+      "size": 1990658,
+      "sha256": "73b032b405014b7f1a2ff482c59a22ece6b3f44a26b07a542826489eb5aa8f87"
+    }
+  ],
+  "pass_criteria": {
+    "training_started": true,
+    "forward_backward_ran_and_losses_recorded": true,
+    "losses_finite": true,
+    "checkpoint_produced": true,
+    "original_images_unchanged": true
+  },
+  "software_poc_success": true,
+  "meaningful_healthy_to_defect_training_validated": false,
+  "stderr_tail": "",
+  "notes": [
+    "Official options --gpu_ids and --display_id do not exist at pinned commit 2a7afba2 (visdom and multi-GPU ids were removed); they were omitted. The device is chosen by util.init_ddp(): CPU, because the installed torch is the +cpu build and CUDA_VISIBLE_DEVICES=-1.",
+    "--save_epoch_freq 1 and --print_freq 1 were added so a checkpoint is written and every iteration loss is logged (defaults are 5 and 100).",
+    "A first attempt (train_suzlon_cyclegan_cpu_smoke_20261112T075916Z) failed at argument parsing before any training because of --gpu_ids; it is kept as evidence."
+  ],
+  "synthetic": true,
+  "generator": "CycleGAN",
+  "status": "POC_ONLY",
+  "license_gate_status": "NOT_APPROVED",
+  "domain_semantics": "UNVERIFIED_NONE",
+  "split_status": "UNVERIFIED_SPLIT_SMOKE_ONLY",
+  "label_source": "none",
+  "training_eligible": false,
+  "evaluation_eligible": false,
+  "production_use_allowed": false,
+  "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+  "data_classification": "POC_SYNTHETIC_WORKING_DATA"
+}

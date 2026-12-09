@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "experiment_id": "20261126T054254Z",
+  "created_at": "2026-11-26T05:42:54+00:00",
+  "experiment": "AB_POC_REAL_ONLY_VS_REAL_PLUS_GAN",
+  "purpose": "POC_DEMO_NOT_PRODUCTION",
+  "production_validated": false,
+  "production_use_allowed": false,
+  "authoritative": false,
+  "ground_truth": false,
+  "synthetic_in_evaluation": false,
+  "phase": "PHASE_2_COMPLETE_EVALUATED_NOT_PROMOTED",
+  "class_names": [
+    "crack",
+    "damage",
+    "erosion",
+    "corrosion",
+    "shoe mark"
+  ],
+  "class_mapping_hash": "2063e04f19b894615622501e7488cdd450d606ceaa7914ac5a28cae2c4ae8711",
+  "base_model": {
+    "version_id": "anomaly-c9337dbfa5f2",
+    "weights_file": "best_data_patch_v8s.pt",
+    "weights_sha256": "c9337dbfa5f229f51f2a81689681428113a78de930bd084a7968db43cf488a47",
+    "provenance": "UNKNOWN (no training provenance, data rights or licence recorded)",
+    "both_arms_start_from_this_exact_file": true,
+    "never_overwritten": true,
+    "checkpoint_train_args": {
+      "imgsz": 1024,
+      "epochs": 200,
+      "batch": 16,
+      "optimizer": "auto",
+      "lr0": 0.01,
+      "lrf": 0.01,
+      "momentum": 0.937,
+      "weight_decay": 0.0005,
+      "warmup_epochs": 3.0,
+      "seed": 0,
+      "mosaic": 1.0,
+      "close_mosaic": 10,
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.7,
+      "hsv_v": 0.4,
+      "scale": 0.5,
+      "translate": 0.1,
+      "degrees": 0.0,
+      "freeze": null,
+      "cos_lr": false,
+      "amp": true,
+      "task": "detect",
+      "names": {
+        "0": "crack",
+        "1": "damage",
+        "2": "erosion",
+        "3": "corrosion",
+        "4": "shoe mark"
+      }
+    }
+  },
+  "gan_review": {
+    "page": "gan_review/index.html",
+    "count": 13,
+    "manifest_sha256": "8bd72c155c6ceb8ce27a33f2fe8a72d6cce01b9f3e9337947295a6e2bc235e15"
+  },
+  "annotation_pages": {
+    "eval": {
+      "path": "annotate_eval/index.html",
+      "manifest_sha256": "79b689b3bdd5a457caf6853541281348510c888222a455fcf3285c12957290dd",
+      "frames": 19
+    },
+    "train": {
+      "path": "annotate_train/index.html",
+      "manifest_sha256": "dbb3b2ac54f5cdbf061971990a17ad5932582073028d066df49937c714bdad9e",
+      "frames": 26
+    }
+  },
+  "counts": {
+    "eval": 12,
+    "eval_reserve": 7,
+    "train": 24,
+    "train_reserve": 2
+  },
+  "leakage_overall": "PASS",
+  "sources_unchanged_verified": true,
+  "labels": {
+    "real": [
+      "POC_HUMAN_LABEL",
+      "POC_DEMO_NOT_PRODUCTION"
+    ],
+    "gan": [
+      "POC_HUMAN_REVIEWED",
+      "POC_DEMO_NOT_GROUND_TRUTH"
+    ]
+  },
+  "model_suggestions_used": false,
+  "yolo_training_started": true,
+  "phase2": {
+    "datasets_built": "phase2_datasets.json",
+    "calibration_runs": [
+      "calibration_A_1epoch"
+    ],
+    "failed_attempts": [
+      "calibration_A_1epoch__FAILED_relative_dataset_path (no training happened: dataset path error)",
+      "model_B__INTERRUPTED_after_epoch5_not_used (killed externally during epoch 6; not evaluated)"
+    ],
+    "ab_full_training_started": true,
+    "model_A": "model_A/run_record.json",
+    "model_B": "model_B/run_record.json",
+    "stop_reason": null,
+    "promoted": false,
+    "registered": false,
+    "runtime_adjustment": "params_runtime_adjustment.json (POC_RUNTIME_ADJUSTMENT: epochs 30 -> 20, both arms)",
+    "comparison": "eval/ab_comparison.json",
+    "report": "report/AB_POC_REPORT.md",
+    "verdict": "NO_CLEAR_GAN_BENEFIT"
+  }
+}

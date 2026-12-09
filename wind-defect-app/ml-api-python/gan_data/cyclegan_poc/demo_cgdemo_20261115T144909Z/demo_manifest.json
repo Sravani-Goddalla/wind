@@ -1,0 +1,1102 @@
+{
+  "schema": 1,
+  "stage": "CYCLEGAN_CLIENT_DEMO",
+  "run_id": "cgdemo_20261115T144909Z",
+  "created_at": "2026-11-15T14:49:18+00:00",
+  "demo_dir": "C:\\Users\\sravani.goddalla\\Downloads\\wind-defect-app\\wind-defect-app\\ml-api-python\\gan_data\\cyclegan_poc\\demo_cgdemo_20261115T144909Z",
+  "candidate_set_id": "cset_6ec0b49164e3",
+  "candidate_manifest_sha256": "3bde18632a8aaab77459661a61e726670301ddb8663d24503899e1bbf3992e24",
+  "crop_review_log_sha256": "62c414f18b740d309b0356e5ebe8b39265dd9712c686685e30a5c85fb3c5a967",
+  "guideline": {
+    "version": "BLADE_EROSION_REVIEW_V1",
+    "status": "PROJECT_REVIEW_REQUIRED"
+  },
+  "domain_labels": "PILOT_NOT_VERIFIED",
+  "split": {
+    "trainA_groups": [
+      "G0eb32bb5b3d2",
+      "G61f6ebe154e6",
+      "G0fce9b82048b",
+      "G212f65366a6d",
+      "G3b1566abd176",
+      "G7d4b4486e401",
+      "G06dadd1b8ed6",
+      "Gcda8321e286a",
+      "Ga746e12ec140",
+      "G0911735d6f12",
+      "G238d2f7f34b9",
+      "Ga8f470ea2fe3"
+    ],
+    "trainB_groups": [
+      "G3b1566abd176",
+      "Gcda8321e286a",
+      "G5e7d99b333e9",
+      "G0729d3c43f97",
+      "Gca7969861362",
+      "G2ab3689f5683",
+      "G74a687ba61e8",
+      "Gb673ed348ea7",
+      "G0e3c95ed5711",
+      "Gb0b504150470",
+      "Ga8f470ea2fe3"
+    ],
+    "inference_A_groups": [
+      "G448713f336a1",
+      "G07999bd68f52",
+      "G586f75a50cf9"
+    ],
+    "inference_B_groups": [
+      "G5183b95aec6d",
+      "G0f82af9220b3",
+      "G5e11d917f8c8"
+    ],
+    "excluded_crops": [
+      "CRP-52a0e0b31f0b4848"
+    ]
+  },
+  "checks": {
+    "group_overlap_train_vs_inference": [],
+    "frame_overlap_train_vs_inference": [],
+    "excluded_crops_used": [],
+    "counts": {
+      "trainA": 19,
+      "trainB": 16,
+      "inputs_A": 13,
+      "inputs_B": 7
+    },
+    "counts_match_plan": true
+  },
+  "counts": {
+    "trainA": 19,
+    "trainB": 16,
+    "inputs_A": 13,
+    "inputs_B": 7
+  },
+  "dataset_sha256": "9f6f543c30558675c1a5bf19c465671606c4a92dabda9a3a205f2270a2cdb944",
+  "items": [
+    {
+      "file": "dataset/trainA/CRP-d16b825b0d73bc9d.png",
+      "sha256": "d8aba17052e66a3e8454d5f64514b76fb1caf1e0493de1cc2545fd93ebf3309a",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-d16b825b0d73bc9d",
+      "visual_group_id": "G0eb32bb5b3d2",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m29s298.png",
+      "source_frame_sha256": "f1b107165a753f4258b6574eda5368ca508998458f936a7307c071b5fc7730c9",
+      "crop_xyxy": [
+        1527,
+        71,
+        2039,
+        583
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-5d16ce702d5e83b4.png",
+      "sha256": "c7a86c35bec7bd75edfb9bb468af68bad2920186b2bcfefc6c20fb6f47d2d947",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-5d16ce702d5e83b4",
+      "visual_group_id": "G0eb32bb5b3d2",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m30s176.png",
+      "source_frame_sha256": "0eb32bb5b3d2ebd73ad6fad1abcfee992a82464b4229a75ce517bcb51f51fb9b",
+      "crop_xyxy": [
+        1464,
+        1087,
+        1976,
+        1599
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-d9b4db73e9e95d48.png",
+      "sha256": "575052a95d489edfdd21757e20330bcb82ff483a2acd6be9a7c87b92d2c0a2e1",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-d9b4db73e9e95d48",
+      "visual_group_id": "G61f6ebe154e6",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m32s581.png",
+      "source_frame_sha256": "61f6ebe154e6a2e5f7d97925b15730a28b34f11fbe1f3833c16fd824eaecbc86",
+      "crop_xyxy": [
+        1685,
+        66,
+        2197,
+        578
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-67a7135af1a3c84a.png",
+      "sha256": "d4c06782910d10c38456a1135779fe3b612c9c0f80184f15b5394ef0a3729b3e",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-67a7135af1a3c84a",
+      "visual_group_id": "G0fce9b82048b",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m34s823.png",
+      "source_frame_sha256": "0fce9b82048b747daae7c186634ce949cb56468894ae791ccc4b9a0131d1362f",
+      "crop_xyxy": [
+        1951,
+        74,
+        2463,
+        586
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-28bf0de231ac9a41.png",
+      "sha256": "37f9ac13b5c79bc8e78e11a8db7d2f2040a717cf9c95fce0f33cfabd6d7c8bee",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-28bf0de231ac9a41",
+      "visual_group_id": "G0fce9b82048b",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m34s823.png",
+      "source_frame_sha256": "0fce9b82048b747daae7c186634ce949cb56468894ae791ccc4b9a0131d1362f",
+      "crop_xyxy": [
+        1439,
+        74,
+        1951,
+        586
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-6e3060f19a6c1c0a.png",
+      "sha256": "25c1b64d65ff6a597e72cbfbae520f55f5cb025b831b1a229cce4350387ee729",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-6e3060f19a6c1c0a",
+      "visual_group_id": "G212f65366a6d",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m52s478.png",
+      "source_frame_sha256": "eb19b18e97452dbc61494e19056dbfe22d1598abcc4dd147d8c19657e696e3f9",
+      "crop_xyxy": [
+        506,
+        1592,
+        1018,
+        2104
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-0298a3e087d2c437.png",
+      "sha256": "2b794922c7a8b5f700e115b8ea09f0794404af513b587bc2ee3ddcba4ad232e5",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-0298a3e087d2c437",
+      "visual_group_id": "G212f65366a6d",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m48s555.png",
+      "source_frame_sha256": "5218b383d2b4e3b6611c9c1032b70058c83852a0248c034afc338b6d4bda4a57",
+      "crop_xyxy": [
+        876,
+        55,
+        1388,
+        567
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-09f924f5768338b9.png",
+      "sha256": "fc6fe7bf6a7bee56694dc28d981a670df83f40730e50bfe28f30da0f5b16a3a6",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-09f924f5768338b9",
+      "visual_group_id": "G3b1566abd176",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m56s681.png",
+      "source_frame_sha256": "a622657cba724eaeb9cda3ae236be5751ce898a8a20fe3927cb5f1ad511f5e6c",
+      "crop_xyxy": [
+        960,
+        54,
+        1472,
+        566
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-066fc14ac6cf2ab3.png",
+      "sha256": "5e23b470badd053356084c395c79fc54f6edf78987832b58f6246cad812c76e1",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-066fc14ac6cf2ab3",
+      "visual_group_id": "G7d4b4486e401",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m58s783.png",
+      "source_frame_sha256": "7d4b4486e401052e3a27c1836b75b0fc032fe66ed656db06227d366f0ed0d24b",
+      "crop_xyxy": [
+        1061,
+        1068,
+        1573,
+        1580
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-b5cf9d8047e64274.png",
+      "sha256": "8b81046839b00561a8b13194847b73efef928cb87dd38b6a839657e100005cac",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-b5cf9d8047e64274",
+      "visual_group_id": "G06dadd1b8ed6",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m59s924.png",
+      "source_frame_sha256": "06dadd1b8ed6167de5ab0bac85316392638c6613a50e2a2c3cb0fb42100db7f2",
+      "crop_xyxy": [
+        1576,
+        1608,
+        2088,
+        2120
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-f3df30e197247fd3.png",
+      "sha256": "7b4b96dd0817354b9f7e3e9d911ee79f90b8eb0d5601242e5a37b6bbf984bc8c",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-f3df30e197247fd3",
+      "visual_group_id": "G06dadd1b8ed6",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m59s924.png",
+      "source_frame_sha256": "06dadd1b8ed6167de5ab0bac85316392638c6613a50e2a2c3cb0fb42100db7f2",
+      "crop_xyxy": [
+        1064,
+        1096,
+        1576,
+        1608
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-79b646c15e8dfd02.png",
+      "sha256": "41255b0546f7c7552042e00485bc6bfbcd4407da6e56b9a72f427b3b07f34698",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-79b646c15e8dfd02",
+      "visual_group_id": "Gcda8321e286a",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m01s080.png",
+      "source_frame_sha256": "cda8321e286abb1f5c0f21a9d31a0fd79610d604fcbc92946534d8b59ea98fee",
+      "crop_xyxy": [
+        1123,
+        1592,
+        1635,
+        2104
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-21f5ee96f9596122.png",
+      "sha256": "53f54b2b8c8c71cba878548136debdfc57a06886a25b7b82b454aae09d2f4895",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-21f5ee96f9596122",
+      "visual_group_id": "Ga746e12ec140",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m07s920.png",
+      "source_frame_sha256": "a746e12ec14048c5ea219f30861b5b271c36853276662f31b643df08217a9caa",
+      "crop_xyxy": [
+        828,
+        70,
+        1340,
+        582
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-3329a8910200a166.png",
+      "sha256": "ce7ff04f786da260f550704095b5771f58c65166aad8a9aac3b39471b54509cc",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-3329a8910200a166",
+      "visual_group_id": "Ga746e12ec140",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m07s920.png",
+      "source_frame_sha256": "a746e12ec14048c5ea219f30861b5b271c36853276662f31b643df08217a9caa",
+      "crop_xyxy": [
+        828,
+        582,
+        1340,
+        1094
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-1e4070af61b65f8c.png",
+      "sha256": "a11a4aa209400e027c7ed7facab5741c12daf7c2dd939388be04b1bccde1f69c",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-1e4070af61b65f8c",
+      "visual_group_id": "G0911735d6f12",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m11s615.png",
+      "source_frame_sha256": "0911735d6f1288da8554ce8a10acdf6ec820fb01d21c4110ddd64fc18538d398",
+      "crop_xyxy": [
+        1317,
+        1629,
+        1829,
+        2141
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-601e5507947e9d8e.png",
+      "sha256": "2cb71265996d7e0a2ee946b35d92ae4cf2b2366a950c84538bd5ea0e2f542ebb",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-601e5507947e9d8e",
+      "visual_group_id": "G0911735d6f12",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m11s615.png",
+      "source_frame_sha256": "0911735d6f1288da8554ce8a10acdf6ec820fb01d21c4110ddd64fc18538d398",
+      "crop_xyxy": [
+        1317,
+        605,
+        1829,
+        1117
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-5da30b0cf5f13f80.png",
+      "sha256": "50a088b5daf63bdebc1d334510d5083d486e9499fd33dc35ba7488db2714aaef",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-5da30b0cf5f13f80",
+      "visual_group_id": "G238d2f7f34b9",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m04s017.png",
+      "source_frame_sha256": "6f3e9d064aad4aa31a4c0559d2c29af91385fe794c1e290537384a2d2759cca8",
+      "crop_xyxy": [
+        1069,
+        149,
+        1581,
+        661
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-ba4588baebaf41d3.png",
+      "sha256": "e0107e21cbf66c14747802695a7cb0340485021a14dba2ea371373b89525dfc9",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-ba4588baebaf41d3",
+      "visual_group_id": "G238d2f7f34b9",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m05s628.png",
+      "source_frame_sha256": "238d2f7f34b997d015689c9f3fb14d80bd0356ec08f06537e3c0f74000f286b1",
+      "crop_xyxy": [
+        1173,
+        584,
+        1685,
+        1096
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainA/CRP-69128701687679b3.png",
+      "sha256": "090c9581443cc8836a0a3e887ed61df9fc46d1ee4a8112402510ca316a3540c7",
+      "role": "trainA_healthy_candidate",
+      "crop_id": "CRP-69128701687679b3",
+      "visual_group_id": "Ga8f470ea2fe3",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m08s241.png",
+      "source_frame_sha256": "a8f470ea2fe35cd8ad5083ebd35ab345af80b3698ec1defb42aa18874537d7cd",
+      "crop_xyxy": [
+        958,
+        568,
+        1470,
+        1080
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_healthy"
+    },
+    {
+      "file": "dataset/trainB/CRP-9b4866c12b80a347.png",
+      "sha256": "6a1bed7036fd95f1475e9be332729b108f394030e5528966ac48c0ec94ab79ce",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-9b4866c12b80a347",
+      "visual_group_id": "G3b1566abd176",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h39m55s375.png",
+      "source_frame_sha256": "3b1566abd1764d70f81c5744aab435779267ead03d93d70781b8aa7af377bc2e",
+      "crop_xyxy": [
+        473,
+        1586,
+        985,
+        2098
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-7d4c6aa2b24ce01b.png",
+      "sha256": "7b41d99bbc6f963072b6112dc76980f2a1032b3acc01c00aba15273d1ebaf774",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-7d4c6aa2b24ce01b",
+      "visual_group_id": "Gcda8321e286a",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m01s080.png",
+      "source_frame_sha256": "cda8321e286abb1f5c0f21a9d31a0fd79610d604fcbc92946534d8b59ea98fee",
+      "crop_xyxy": [
+        1635,
+        56,
+        2147,
+        568
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-240b4ec74b4edb50.png",
+      "sha256": "8ed97d3e72c5c49869a6822ffc68a86e7fef2c9b5b9a0d494e9a5ac9593ec021",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-240b4ec74b4edb50",
+      "visual_group_id": "G5e7d99b333e9",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m02s446.png",
+      "source_frame_sha256": "5e7d99b333e9b111e397ff9a10116f751adbc32dffb0d57e9a0e6a6f52611275",
+      "crop_xyxy": [
+        1062,
+        88,
+        1574,
+        600
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-3b9a71e9579de1c8.png",
+      "sha256": "ff170c1177da3cb0a041a3b99e0b52cd86404488d1e5773bec4a5942bd88a71e",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-3b9a71e9579de1c8",
+      "visual_group_id": "G0729d3c43f97",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m34s496.png",
+      "source_frame_sha256": "7b9e6ee66743dadab9ca1d2dda7465afd9f141e1b8a84c142d5e304e34612ef1",
+      "crop_xyxy": [
+        936,
+        1079,
+        1448,
+        1591
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-8de4934acb5a6686.png",
+      "sha256": "9b97d5de89739c4defe563479f94f2018f8999675959c3060dbd5d68f31314f5",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-8de4934acb5a6686",
+      "visual_group_id": "Gca7969861362",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m38s052.png",
+      "source_frame_sha256": "ca7969861362dac962b7bff4dd9cc8fed9f509e7fe3de8048e0afea911dd96b5",
+      "crop_xyxy": [
+        925,
+        1590,
+        1437,
+        2102
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-69ade04c6ba73444.png",
+      "sha256": "5aafdc158cbc91f31eb3a5200d0f5cdf21f9cc535c971a9f160aea2aaab60c2d",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-69ade04c6ba73444",
+      "visual_group_id": "Gca7969861362",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m38s052.png",
+      "source_frame_sha256": "ca7969861362dac962b7bff4dd9cc8fed9f509e7fe3de8048e0afea911dd96b5",
+      "crop_xyxy": [
+        925,
+        54,
+        1437,
+        566
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-c5b8048ad37b2638.png",
+      "sha256": "f2d54a373ec423761ad826a3d533ab7e43912b42026181527c04d99cb1e198cc",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-c5b8048ad37b2638",
+      "visual_group_id": "G2ab3689f5683",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m39s064.png",
+      "source_frame_sha256": "7b8eca4339b135ea5cf9c576f765807bfebba7f03f7405ed7834137dd4c416c0",
+      "crop_xyxy": [
+        904,
+        1079,
+        1416,
+        1591
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-6af7098b2da00957.png",
+      "sha256": "cecb6f4e7764faf03e61677d1692ed7b9e57ce23326211b8fac10adfa6dd5f71",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-6af7098b2da00957",
+      "visual_group_id": "G2ab3689f5683",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m39s940.png",
+      "source_frame_sha256": "2ab3689f5683f701afb60b633f761b1f2cf1c38b5225c258ad20520ab4f028f8",
+      "crop_xyxy": [
+        943,
+        1591,
+        1455,
+        2103
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-bd447653db034000.png",
+      "sha256": "52fb55f791546e1bfa4ebbf99925ccc9265b7c3092342aa2423c144adb51befa",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-bd447653db034000",
+      "visual_group_id": "G74a687ba61e8",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m42s018.png",
+      "source_frame_sha256": "9c6d00e130dbab696011b8312b22ac335bfc6dc82e51084dcf81a47a66e5470a",
+      "crop_xyxy": [
+        1280,
+        1591,
+        1792,
+        2103
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-a46c3ba934972f22.png",
+      "sha256": "57d06af5da8e1b5c755f677a67143fa5590347ebd6aa9153f7efdc1e21e76eee",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-a46c3ba934972f22",
+      "visual_group_id": "G74a687ba61e8",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m40s967.png",
+      "source_frame_sha256": "74a687ba61e83a5a1360fb0bf6e2c106709cac612d045f8039a7377a97d3c0c1",
+      "crop_xyxy": [
+        1281,
+        563,
+        1793,
+        1075
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-a5731dcfadfca385.png",
+      "sha256": "df282e55abe0e2110a673a189e385afaf0679e9fafc12d41dd2744eaf48f6245",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-a5731dcfadfca385",
+      "visual_group_id": "Gb673ed348ea7",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m44s036.png",
+      "source_frame_sha256": "b673ed348ea79c81bf902413e0d845709de7bc7a1ae52fb4d714dc49ab7d8774",
+      "crop_xyxy": [
+        1228,
+        1079,
+        1740,
+        1591
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-cc2b19a6b4407da6.png",
+      "sha256": "99260ded35cae7d48024aeaff7b440db0b7f0b6d3a71c671ac067505f9c93c21",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-cc2b19a6b4407da6",
+      "visual_group_id": "G0e3c95ed5711",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m45s564.png",
+      "source_frame_sha256": "0e3c95ed5711324530e4c9977290db3c5829381a2382b95ac7e8b02dc875f89f",
+      "crop_xyxy": [
+        746,
+        1594,
+        1258,
+        2106
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-9d9ee624e469592d.png",
+      "sha256": "e800f769df3a76bedd383ff6e03f51e9b37c2d2d35037fea7b27da1763fbb01d",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-9d9ee624e469592d",
+      "visual_group_id": "G0e3c95ed5711",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m45s564.png",
+      "source_frame_sha256": "0e3c95ed5711324530e4c9977290db3c5829381a2382b95ac7e8b02dc875f89f",
+      "crop_xyxy": [
+        746,
+        570,
+        1258,
+        1082
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-ad8a33b5772c400e.png",
+      "sha256": "63ee68b65b91c4173bc34d8a4aaab5db69141d29a338d09819224156e680779d",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-ad8a33b5772c400e",
+      "visual_group_id": "Gb0b504150470",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m47s126.png",
+      "source_frame_sha256": "b0b504150470da3703e9faadfa5b99a743f80df3369818ccf07ce0d90375f7a0",
+      "crop_xyxy": [
+        742,
+        1078,
+        1254,
+        1590
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-42a810b0a545609b.png",
+      "sha256": "8432c9b7e8cf386797ba8f50eec52e2f332521c389049e76389df5fedf9fecaf",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-42a810b0a545609b",
+      "visual_group_id": "Gb0b504150470",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m47s126.png",
+      "source_frame_sha256": "b0b504150470da3703e9faadfa5b99a743f80df3369818ccf07ce0d90375f7a0",
+      "crop_xyxy": [
+        742,
+        1590,
+        1254,
+        2102
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "dataset/trainB/CRP-e56f382121b4f8df.png",
+      "sha256": "2dc4a603cfb1e939f402710a51ba8f4ff386424b5bdb28a4ab2481d17e02302f",
+      "role": "trainB_erosion_candidate",
+      "crop_id": "CRP-e56f382121b4f8df",
+      "visual_group_id": "Ga8f470ea2fe3",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m08s241.png",
+      "source_frame_sha256": "a8f470ea2fe35cd8ad5083ebd35ab345af80b3698ec1defb42aa18874537d7cd",
+      "crop_xyxy": [
+        958,
+        1592,
+        1470,
+        2104
+      ],
+      "crop_size": 512,
+      "review_status": "agreed_erosion"
+    },
+    {
+      "file": "inputs/A/CRP-cdcc15ae4953c66a.png",
+      "sha256": "e4e0cbeab6f24e856a1d9c92e84183847ddb724c9c4c864242b01250889b55a2",
+      "role": "inference_A",
+      "crop_id": "CRP-cdcc15ae4953c66a",
+      "visual_group_id": "G448713f336a1",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m10s832.png",
+      "source_frame_sha256": "448713f336a19173b4890673c8cfe3388748ecc626e560c187eb4e101d064ced",
+      "crop_xyxy": [
+        1547,
+        1100,
+        2059,
+        1612
+      ],
+      "crop_size": 512,
+      "direction": "G_A healthy->erosion style",
+      "review_status": "agreed_healthy",
+      "min_dhash_bits_to_training_crop": 14,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/A/CRP-3a128ea68329caf2.png",
+      "sha256": "2b179f1c3b52e3ce0b3c40b77f8486d6d66c9788bc6db48caa563ae54d671907",
+      "role": "inference_A",
+      "crop_id": "CRP-3a128ea68329caf2",
+      "visual_group_id": "G448713f336a1",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m10s832.png",
+      "source_frame_sha256": "448713f336a19173b4890673c8cfe3388748ecc626e560c187eb4e101d064ced",
+      "crop_xyxy": [
+        1547,
+        588,
+        2059,
+        1100
+      ],
+      "crop_size": 512,
+      "direction": "G_A healthy->erosion style",
+      "review_status": "unreviewed",
+      "min_dhash_bits_to_training_crop": 14,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/A/CRP-ad901263ef1f5827.png",
+      "sha256": "3a0fd377d3f8a0d3c0c422165a4250017ea46cde71da952e76ca5a6e4850731d",
+      "role": "inference_A",
+      "crop_id": "CRP-ad901263ef1f5827",
+      "visual_group_id": "G448713f336a1",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m10s832.png",
+      "source_frame_sha256": "448713f336a19173b4890673c8cfe3388748ecc626e560c187eb4e101d064ced",
+      "crop_xyxy": [
+        1547,
+        76,
+        2059,
+        588
+      ],
+      "crop_size": 512,
+      "direction": "G_A healthy->erosion style",
+      "review_status": "unreviewed",
+      "min_dhash_bits_to_training_crop": 19,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/A/CRP-8f1d5b04e76bba5b.png",
+      "sha256": "f82c9772ccbc951784f0ae78049277dc597f4af6a8c13dd1111327162f59811f",
+      "role": "inference_A",
+      "crop_id": "CRP-8f1d5b04e76bba5b",
+      "visual_group_id": "G448713f336a1",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m10s832.png",
+      "source_frame_sha256": "448713f336a19173b4890673c8cfe3388748ecc626e560c187eb4e101d064ced",
+      "crop_xyxy": [
+        1547,
+        1612,
+        2059,
+        2124
+      ],
+      "crop_size": 512,
+      "direction": "G_A healthy->erosion style",
+      "review_status": "unreviewed",
+      "min_dhash_bits_to_training_crop": 14,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/A/CRP-a4f79ffcd0a06f0c.png",
+      "sha256": "13e9f585284992535905f772283223b82798515b17e112de658bc05a45ae44da",
+      "role": "inference_A",
+      "crop_id": "CRP-a4f79ffcd0a06f0c",
+      "visual_group_id": "G07999bd68f52",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m27s683.png",
+      "source_frame_sha256": "feea9004c4a30f52359d5af692b8d8aad8a9af7cf369e148e91c755cc8043445",
+      "crop_xyxy": [
+        2336,
+        72,
+        2848,
+        584
+      ],
+      "crop_size": 512,
+      "direction": "G_A healthy->erosion style",
+      "review_status": "agreed_healthy",
+      "min_dhash_bits_to_training_crop": 23,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/A/CRP-fe9a88d8a2be5b89.png",
+      "sha256": "ddf025ad363eebcd7b9020562af9620a462d170058b880ccae6e3715c81e0731",
+      "role": "inference_A",
+      "crop_id": "CRP-fe9a88d8a2be5b89",
+      "visual_group_id": "G07999bd68f52",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m12s533.png",
+      "source_frame_sha256": "8fea456c0aa5199ca1e2c3dc10308c955846c14d1c21a6690fa772c4dac5c8cc",
+      "crop_xyxy": [
+        1540,
+        1094,
+        2052,
+        1606
+      ],
+      "crop_size": 512,
+      "direction": "G_A healthy->erosion style",
+      "review_status": "agreed_healthy",
+      "min_dhash_bits_to_training_crop": 17,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/A/CRP-a78d71a52a4e28a5.png",
+      "sha256": "b4d5cb98fff310339319e11004e877d71b380c2c9d8b6f23be3f85110569c03b",
+      "role": "inference_A",
+      "crop_id": "CRP-a78d71a52a4e28a5",
+      "visual_group_id": "G07999bd68f52",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m34s706.png",
+      "source_frame_sha256": "2c42657729994534a5867d1ac89eaa5c5d304b39ef90fea2a9288fa6d840fef9",
+      "crop_xyxy": [
+        2192,
+        1607,
+        2704,
+        2119
+      ],
+      "crop_size": 512,
+      "direction": "G_A healthy->erosion style",
+      "review_status": "unreviewed",
+      "min_dhash_bits_to_training_crop": 21,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/A/CRP-f37e4af0079c5011.png",
+      "sha256": "d5fc973b220654c253ea7e1111b4f9379428bedb88d123221be30e979c2ae660",
+      "role": "inference_A",
+      "crop_id": "CRP-f37e4af0079c5011",
+      "visual_group_id": "G07999bd68f52",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m26s047.png",
+      "source_frame_sha256": "07999bd68f52316dddeb3e7555267171f200a0423a7c4fa7871961a1c816c73b",
+      "crop_xyxy": [
+        2269,
+        586,
+        2781,
+        1098
+      ],
+      "crop_size": 512,
+      "direction": "G_A healthy->erosion style",
+      "review_status": "unreviewed",
+      "min_dhash_bits_to_training_crop": 15,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/A/CRP-921be7a63734e41a.png",
+      "sha256": "9dd6770b90c85c171b25f9f8be86915659fea682ee03fb2009f8bbc9322f5024",
+      "role": "inference_A",
+      "crop_id": "CRP-921be7a63734e41a",
+      "visual_group_id": "G586f75a50cf9",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m38s400.png",
+      "source_frame_sha256": "6f2a736d383abf86a1190128fdf947c1382173939eba4ec7fd34100e148efac2",
+      "crop_xyxy": [
+        1567,
+        1607,
+        2079,
+        2119
+      ],
+      "crop_size": 512,
+      "direction": "G_A healthy->erosion style",
+      "review_status": "agreed_healthy",
+      "min_dhash_bits_to_training_crop": 17,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/A/CRP-365fd66caedd7ee5.png",
+      "sha256": "7ec60871b4b8f9580d3ec59dc2d77a6955ef8204783491ba4a50ef1249aea9b9",
+      "role": "inference_A",
+      "crop_id": "CRP-365fd66caedd7ee5",
+      "visual_group_id": "G586f75a50cf9",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m39s801.png",
+      "source_frame_sha256": "586f75a50cf9078748dc2efbeb45d585d972a58bf158ed200e731753a4614ca2",
+      "crop_xyxy": [
+        1574,
+        593,
+        2086,
+        1105
+      ],
+      "crop_size": 512,
+      "direction": "G_A healthy->erosion style",
+      "review_status": "agreed_healthy",
+      "min_dhash_bits_to_training_crop": 16,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/A/CRP-79aa146738d60d87.png",
+      "sha256": "5b7b4a07ae5980509b563897225bfc60c9b7743826cc60c91d898f5a0d939cc2",
+      "role": "inference_A",
+      "crop_id": "CRP-79aa146738d60d87",
+      "visual_group_id": "G586f75a50cf9",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m37s124.png",
+      "source_frame_sha256": "d633a2b350302c57a0baef18aacb39963ac085ae1655f3f087b459f463ef6fcb",
+      "crop_xyxy": [
+        1602,
+        75,
+        2114,
+        587
+      ],
+      "crop_size": 512,
+      "direction": "G_A healthy->erosion style",
+      "review_status": "unreviewed",
+      "min_dhash_bits_to_training_crop": 8,
+      "coarse_similarity_to_training_crop": true
+    },
+    {
+      "file": "inputs/A/CRP-8b7a40eeefa9c671.png",
+      "sha256": "088553a2dd5a3f871caa3ba46af3428aa9597d9a6c674acea247bcc4914f344c",
+      "role": "inference_A",
+      "crop_id": "CRP-8b7a40eeefa9c671",
+      "visual_group_id": "G586f75a50cf9",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m37s124.png",
+      "source_frame_sha256": "d633a2b350302c57a0baef18aacb39963ac085ae1655f3f087b459f463ef6fcb",
+      "crop_xyxy": [
+        1602,
+        1099,
+        2114,
+        1611
+      ],
+      "crop_size": 512,
+      "direction": "G_A healthy->erosion style",
+      "review_status": "unreviewed",
+      "min_dhash_bits_to_training_crop": 12,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/A/CRP-b6d2769ee2a12f2f.png",
+      "sha256": "e3c3a9787383e638419049aeac2f366e846bd5dd3a069f705fce6aeb2ed540dd",
+      "role": "inference_A",
+      "crop_id": "CRP-b6d2769ee2a12f2f",
+      "visual_group_id": "G586f75a50cf9",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m38s400.png",
+      "source_frame_sha256": "6f2a736d383abf86a1190128fdf947c1382173939eba4ec7fd34100e148efac2",
+      "crop_xyxy": [
+        2079,
+        583,
+        2591,
+        1095
+      ],
+      "crop_size": 512,
+      "direction": "G_A healthy->erosion style",
+      "review_status": "unreviewed",
+      "min_dhash_bits_to_training_crop": 13,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/B/CRP-0e223efa7e0631dc.png",
+      "sha256": "d2867bbe18e864d5ab2c8cb5deee6fb55384a23e96cf0a7ce0dabbe12f288569",
+      "role": "inference_B",
+      "crop_id": "CRP-0e223efa7e0631dc",
+      "visual_group_id": "G5183b95aec6d",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m15s669.png",
+      "source_frame_sha256": "5183b95aec6dc73d8b34bd1aec369984ed0354c048c1802cd83fba82c3d30e70",
+      "crop_xyxy": [
+        1358,
+        1096,
+        1870,
+        1608
+      ],
+      "crop_size": 512,
+      "direction": "G_B erosion->healthy style",
+      "review_status": "agreed_erosion",
+      "min_dhash_bits_to_training_crop": 17,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/B/CRP-cdaba2ae9429a56e.png",
+      "sha256": "3d50e49d8457dae3c38de3e96f0a9a54a82f20123b46eaeabef03e634fa548cd",
+      "role": "inference_B",
+      "crop_id": "CRP-cdaba2ae9429a56e",
+      "visual_group_id": "G5183b95aec6d",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m17s160.png",
+      "source_frame_sha256": "6924aedae6f111d628f2f9b5a65b383465135d4b92286738803925a7314eda92",
+      "crop_xyxy": [
+        1466,
+        75,
+        1978,
+        587
+      ],
+      "crop_size": 512,
+      "direction": "G_B erosion->healthy style",
+      "review_status": "unreviewed",
+      "min_dhash_bits_to_training_crop": 6,
+      "coarse_similarity_to_training_crop": true
+    },
+    {
+      "file": "inputs/B/CRP-fdacbb7087b1ee48.png",
+      "sha256": "314ca4c2e9f63fdb37cc9696d236a2fb0a703b627512872e6ca36f5fae5ae84d",
+      "role": "inference_B",
+      "crop_id": "CRP-fdacbb7087b1ee48",
+      "visual_group_id": "G5183b95aec6d",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m14s922.png",
+      "source_frame_sha256": "76e82a707a5fe52f107ac202935dc75f2c0f3dd81eacb8ede2bb7a05b86fd6fb",
+      "crop_xyxy": [
+        1346,
+        1606,
+        1858,
+        2118
+      ],
+      "crop_size": 512,
+      "direction": "G_B erosion->healthy style",
+      "review_status": "agreed_erosion",
+      "min_dhash_bits_to_training_crop": 21,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/B/CRP-afc6d64529b6fa74.png",
+      "sha256": "b65ae88487efe73446cc9c69acd5e2007c49ccb12a10eb9801e50dad4e3e3d59",
+      "role": "inference_B",
+      "crop_id": "CRP-afc6d64529b6fa74",
+      "visual_group_id": "G5183b95aec6d",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m14s922.png",
+      "source_frame_sha256": "76e82a707a5fe52f107ac202935dc75f2c0f3dd81eacb8ede2bb7a05b86fd6fb",
+      "crop_xyxy": [
+        1346,
+        582,
+        1858,
+        1094
+      ],
+      "crop_size": 512,
+      "direction": "G_B erosion->healthy style",
+      "review_status": "unreviewed",
+      "min_dhash_bits_to_training_crop": 14,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/B/CRP-a42240972107f970.png",
+      "sha256": "68ffffaa5a5f5c50d0f8e2461fe1082e9edbd9f7fd0ee19a009f09db06e8e34a",
+      "role": "inference_B",
+      "crop_id": "CRP-a42240972107f970",
+      "visual_group_id": "G0f82af9220b3",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m58s931.png",
+      "source_frame_sha256": "0f82af9220b3903c5f731145100f7700bbc3c53265696659e26f4c08cd9e50f5",
+      "crop_xyxy": [
+        2238,
+        546,
+        2750,
+        1058
+      ],
+      "crop_size": 512,
+      "direction": "G_B erosion->healthy style",
+      "review_status": "agreed_erosion",
+      "min_dhash_bits_to_training_crop": 19,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/B/CRP-44754f1cb0544e1e.png",
+      "sha256": "0822fca567ff65ef5e8e30f6893c1f25ef133496dc175170a4bc961e829b2160",
+      "role": "inference_B",
+      "crop_id": "CRP-44754f1cb0544e1e",
+      "visual_group_id": "G0f82af9220b3",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h40m58s931.png",
+      "source_frame_sha256": "0f82af9220b3903c5f731145100f7700bbc3c53265696659e26f4c08cd9e50f5",
+      "crop_xyxy": [
+        2238,
+        34,
+        2750,
+        546
+      ],
+      "crop_size": 512,
+      "direction": "G_B erosion->healthy style",
+      "review_status": "unreviewed",
+      "min_dhash_bits_to_training_crop": 15,
+      "coarse_similarity_to_training_crop": false
+    },
+    {
+      "file": "inputs/B/CRP-ad4671560a30c687.png",
+      "sha256": "b864e6c7812f718f9f5acdd57c3323b7bf73abb4a1d74228d7870ae9bc1a13d8",
+      "role": "inference_B",
+      "crop_id": "CRP-ad4671560a30c687",
+      "visual_group_id": "G5e11d917f8c8",
+      "source_frame": "C:\\Users\\sravani.goddalla\\Downloads\\Images\\Images\\BN_10592\\vlcsnap-2025-09-30-16h41m01s384.png",
+      "source_frame_sha256": "5e11d917f8c80ee6f36c0363ab21aba9f49300b9a73b2dfe7cb5229a40a98faf",
+      "crop_xyxy": [
+        1054,
+        207,
+        1566,
+        719
+      ],
+      "crop_size": 512,
+      "direction": "G_B erosion->healthy style",
+      "review_status": "agreed_erosion",
+      "min_dhash_bits_to_training_crop": 18,
+      "coarse_similarity_to_training_crop": false
+    }
+  ],
+  "flagged_similar_inputs": [
+    "CRP-79aa146738d60d87",
+    "CRP-cdaba2ae9429a56e"
+  ],
+  "limitations": [
+    "Domain labels are PILOT_NOT_VERIFIED: two reviewers agreed, but under a guideline that is PROJECT_REVIEW_REQUIRED.",
+    "Guideline BLADE_EROSION_REVIEW_V1 is PROJECT_REVIEW_REQUIRED (no project approval).",
+    "One turbine and one video clip only (BN_10592, 134.5 s).",
+    "Timestamp / viewpoint confound: held-out healthy inputs come from 105-134 s, most erosion crops from 49-96 s; the model may learn viewpoint or exposure instead of erosion.",
+    "Only 35 training crops (19 healthy candidates, 16 erosion candidates).",
+    "512 x 512 crops are resized to 256 x 256.",
+    "11 of the 20 inference crops have no review verdict at all.",
+    "Two inference crops have coarse similarity (crop dHash <= 10 bits) to a training crop; they are flagged.",
+    "This is NOT evidence of real erosion generation and NOT a production training domain."
+  ],
+  "synthetic": true,
+  "generator": "CycleGAN",
+  "status": "POC_ONLY",
+  "license_gate_status": "NOT_APPROVED",
+  "domain_semantics": "PILOT_NOT_VERIFIED_HEALTHY_VS_EROSION_CANDIDATES",
+  "split_status": "GROUP_SAFE_PILOT_SPLIT_NOT_PRODUCTION",
+  "label_source": "none",
+  "training_eligible": false,
+  "evaluation_eligible": false,
+  "production_use_allowed": false,
+  "holdout_validation_status": "HOLDOUT_NOT_AVAILABLE",
+  "data_classification": "POC_SYNTHETIC_WORKING_DATA",
+  "purpose": "DEMO_EXPERIMENT_ONLY",
+  "production_validated": false
+}

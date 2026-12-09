@@ -1,0 +1,132 @@
+{
+  "package_id": "pkg_cset_6ec0b49164e3_r2_0a6bef8f",
+  "allowed_verdicts": [
+    "healthy_blade_verified",
+    "erosion_blade_verified",
+    "other_defect",
+    "uncertain_unusable",
+    "not_blade"
+  ],
+  "items": [
+    {
+      "crop_id": "CRP-ad4671560a30c687",
+      "crop_image": "crops/CRP-ad4671560a30c687.png",
+      "context_image": "context/CRP-ad4671560a30c687.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-79b646c15e8dfd02",
+      "crop_image": "crops/CRP-79b646c15e8dfd02.png",
+      "context_image": "context/CRP-79b646c15e8dfd02.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-921be7a63734e41a",
+      "crop_image": "crops/CRP-921be7a63734e41a.png",
+      "context_image": "context/CRP-921be7a63734e41a.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-6e3060f19a6c1c0a",
+      "crop_image": "crops/CRP-6e3060f19a6c1c0a.png",
+      "context_image": "context/CRP-6e3060f19a6c1c0a.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-ad8a33b5772c400e",
+      "crop_image": "crops/CRP-ad8a33b5772c400e.png",
+      "context_image": "context/CRP-ad8a33b5772c400e.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-09f924f5768338b9",
+      "crop_image": "crops/CRP-09f924f5768338b9.png",
+      "context_image": "context/CRP-09f924f5768338b9.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-c5b8048ad37b2638",
+      "crop_image": "crops/CRP-c5b8048ad37b2638.png",
+      "context_image": "context/CRP-c5b8048ad37b2638.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-8de4934acb5a6686",
+      "crop_image": "crops/CRP-8de4934acb5a6686.png",
+      "context_image": "context/CRP-8de4934acb5a6686.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-d16b825b0d73bc9d",
+      "crop_image": "crops/CRP-d16b825b0d73bc9d.png",
+      "context_image": "context/CRP-d16b825b0d73bc9d.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-e56f382121b4f8df",
+      "crop_image": "crops/CRP-e56f382121b4f8df.png",
+      "context_image": "context/CRP-e56f382121b4f8df.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-bd447653db034000",
+      "crop_image": "crops/CRP-bd447653db034000.png",
+      "context_image": "context/CRP-bd447653db034000.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-67a7135af1a3c84a",
+      "crop_image": "crops/CRP-67a7135af1a3c84a.png",
+      "context_image": "context/CRP-67a7135af1a3c84a.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-a4f79ffcd0a06f0c",
+      "crop_image": "crops/CRP-a4f79ffcd0a06f0c.png",
+      "context_image": "context/CRP-a4f79ffcd0a06f0c.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-0e223efa7e0631dc",
+      "crop_image": "crops/CRP-0e223efa7e0631dc.png",
+      "context_image": "context/CRP-0e223efa7e0631dc.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-b5cf9d8047e64274",
+      "crop_image": "crops/CRP-b5cf9d8047e64274.png",
+      "context_image": "context/CRP-b5cf9d8047e64274.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-cc2b19a6b4407da6",
+      "crop_image": "crops/CRP-cc2b19a6b4407da6.png",
+      "context_image": "context/CRP-cc2b19a6b4407da6.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-52a0e0b31f0b4848",
+      "crop_image": "crops/CRP-52a0e0b31f0b4848.png",
+      "context_image": "context/CRP-52a0e0b31f0b4848.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-21f5ee96f9596122",
+      "crop_image": "crops/CRP-21f5ee96f9596122.png",
+      "context_image": "context/CRP-21f5ee96f9596122.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-1e4070af61b65f8c",
+      "crop_image": "crops/CRP-1e4070af61b65f8c.png",
+      "context_image": "context/CRP-1e4070af61b65f8c.jpg",
+      "crop_size": 512
+    },
+    {
+      "crop_id": "CRP-5da30b0cf5f13f80",
+      "crop_image": "crops/CRP-5da30b0cf5f13f80.png",
+      "context_image": "context/CRP-5da30b0cf5f13f80.jpg",
+      "crop_size": 512
+    }
+  ]
+}

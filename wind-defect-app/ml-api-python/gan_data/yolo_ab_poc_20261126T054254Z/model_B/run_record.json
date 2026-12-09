@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "arm": "B",
+  "dataset": "dataset_B_REAL_PLUS_GAN",
+  "tag": null,
+  "markers": [
+    "POC_DEMO_NOT_PRODUCTION",
+    "CANDIDATE_NOT_PROMOTED"
+  ],
+  "experiment": "AB_POC_REAL_ONLY_VS_REAL_PLUS_GAN",
+  "purpose": "POC_DEMO_NOT_PRODUCTION",
+  "production_validated": false,
+  "production_use_allowed": false,
+  "authoritative": false,
+  "ground_truth": false,
+  "synthetic_in_evaluation": false,
+  "registered": false,
+  "activated": false,
+  "record_note": "reconstructed from the run's own files: all 20 epochs completed and last.pt was saved (21:09:05); the process was then killed externally during Ultralytics' automatic final validation on the TRAINING tiles (not used by the A/B evaluation), before the trainer wrote this record. args.yaml equals Model A's except data/project/save_dir. An earlier Model B attempt was killed during epoch 6 and is kept, unused, as model_B__INTERRUPTED_after_epoch5_not_used.",
+  "started_from": {
+    "version_id": "anomaly-c9337dbfa5f2",
+    "file": "base_weights/best_data_patch_v8s__COPY.pt",
+    "sha256": "c9337dbfa5f229f51f2a81689681428113a78de930bd084a7968db43cf488a47",
+    "production_file_sha256_after": "c9337dbfa5f229f51f2a81689681428113a78de930bd084a7968db43cf488a47"
+  },
+  "dataset_sha256": "5adf5c90287bf4c49fc296eba09ecc1b657077882849cef390f17237318b05c9",
+  "training_images": 144,
+  "params_proposed_sha256": "98ef6442c8dd1ddb5a93948ab496114c23c24cb40eafe5eb1196ddc77e73f906",
+  "train_kwargs": {
+    "imgsz": 1024,
+    "epochs": 20,
+    "batch": 4,
+    "device": "cpu",
+    "workers": 0,
+    "optimizer": "AdamW",
+    "lr0": 0.0005,
+    "lrf": 0.1,
+    "momentum": 0.937,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 1.0,
+    "cos_lr": false,
+    "freeze": 10,
+    "patience": 0,
+    "amp": false,
+    "val": false,
+    "seed": 0,
+    "deterministic": true,
+    "close_mosaic": 0,
+    "rect": false,
+    "cache": false,
+    "single_cls": false,
+    "plots": false,
+    "save_period": -1,
+    "pretrained": true,
+    "fraction": 1.0,
+    "exist_ok": false,
+    "verbose": true,
+    "hsv_h": 0.0,
+    "hsv_s": 0.0,
+    "hsv_v": 0.0,
+    "degrees": 0.0,
+    "translate": 0.0,
+    "scale": 0.0,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "flipud": 0.0,
+    "fliplr": 0.0,
+    "mosaic": 0.0,
+    "mixup": 0.0,
+    "copy_paste": 0.0,
+    "bgr": 0.0,
+    "cutmix": 0.0
+  },
+  "train_kwargs_sha256": "1c5e8c54869b93b8414ae59ba31b4ba478d607a61400ee9231d2b8f65ee5bc07",
+  "seed": 0,
+  "torch_threads": null,
+  "wall_clock_s": 7841.4,
+  "epochs_run": 20,
+  "losses": [
+    {
+      "train/box_loss": 2.85593,
+      "train/cls_loss": 3.80181,
+      "train/dfl_loss": 2.7916,
+      "epoch": 1,
+      "time": 536.463
+    },
+    {
+      "train/box_loss": 2.52523,
+      "train/cls_loss": 2.99802,
+      "train/dfl_loss": 2.52736,
+      "epoch": 2,
+      "time": 954.197
+    },
+    {
+      "train/box_loss": 2.41428,
+      "train/cls_loss": 2.78847,
+      "train/dfl_loss": 2.3873,
+      "epoch": 3,
+      "time": 1525.07
+    },
+    {
+      "train/box_loss": 2.34996,
+      "train/cls_loss": 2.71148,
+      "train/dfl_loss": 2.26666,
+      "epoch": 4,
+      "time": 1940.48
+    },
+    {
+      "train/box_loss": 2.22265,
+      "train/cls_loss": 2.60354,
+      "train/dfl_loss": 2.24795,
+      "epoch": 5,
+      "time": 2321.46
+    },
+    {
+      "train/box_loss": 2.08191,
+      "train/cls_loss": 2.5487,
+      "train/dfl_loss": 2.17691,
+      "epoch": 6,
+      "time": 2684.64
+    },
+    {
+      "train/box_loss": 2.0762,
+      "train/cls_loss": 2.45381,
+      "train/dfl_loss": 2.16204,
+      "epoch": 7,
+      "time": 3058.63
+    },
+    {
+      "train/box_loss": 1.90324,
+      "train/cls_loss": 2.36249,
+      "train/dfl_loss": 2.00541,
+      "epoch": 8,
+      "time": 3426.57
+    },
+    {
+      "train/box_loss": 1.88549,
+      "train/cls_loss": 2.2829,
+      "train/dfl_loss": 2.02211,
+      "epoch": 9,
+      "time": 3788.58
+    },
+    {
+      "train/box_loss": 1.95239,
+      "train/cls_loss": 2.26431,
+      "train/dfl_loss": 2.14689,
+      "epoch": 10,
+      "time": 4168.25
+    },
+    {
+      "train/box_loss": 1.90042,
+      "train/cls_loss": 2.21039,
+      "train/dfl_loss": 2.01882,
+      "epoch": 11,
+      "time": 4542.89
+    },
+    {
+      "train/box_loss": 1.74495,
+      "train/cls_loss": 2.16312,
+      "train/dfl_loss": 2.00074,
+      "epoch": 12,
+      "time": 4953.27
+    },
+    {
+      "train/box_loss": 1.76693,
+      "train/cls_loss": 2.15139,
+      "train/dfl_loss": 2.0009,
+      "epoch": 13,
+      "time": 5330.32
+    },
+    {
+      "train/box_loss": 1.73523,
+      "train/cls_loss": 2.01717,
+      "train/dfl_loss": 2.00406,
+      "epoch": 14,
+      "time": 5642.92
+    },
+    {
+      "train/box_loss": 1.65034,
+      "train/cls_loss": 1.98308,
+      "train/dfl_loss": 1.92134,
+      "epoch": 15,
+      "time": 5986.36
+    },
+    {
+      "train/box_loss": 1.68211,
+      "train/cls_loss": 2.04454,
+      "train/dfl_loss": 1.98035,
+      "epoch": 16,
+      "time": 6306.46
+    },
+    {
+      "train/box_loss": 1.60896,
+      "train/cls_loss": 1.93547,
+      "train/dfl_loss": 1.8506,
+      "epoch": 17,
+      "time": 6722.47
+    },
+    {
+      "train/box_loss": 1.6747,
+      "train/cls_loss": 2.00855,
+      "train/dfl_loss": 1.99945,
+      "epoch": 18,
+      "time": 7067.89
+    },
+    {
+      "train/box_loss": 1.67685,
+      "train/cls_loss": 1.98047,
+      "train/dfl_loss": 1.90977,
+      "epoch": 19,
+      "time": 7364.81
+    },
+    {
+      "train/box_loss": 1.69646,
+      "train/cls_loss": 1.97831,
+      "train/dfl_loss": 1.94424,
+      "epoch": 20,
+      "time": 7824.42
+    }
+  ],
+  "losses_finite": true,
+  "final_losses": {
+    "train/box_loss": 1.69646,
+    "train/cls_loss": 1.97831,
+    "train/dfl_loss": 1.94424,
+    "epoch": 20,
+    "time": 7824.42
+  },
+  "best_losses": {
+    "train/box_loss": 1.60896,
+    "train/cls_loss": 1.93547,
+    "train/dfl_loss": 1.8506
+  },
+  "checkpoint": "model_B\\train\\weights\\last.pt",
+  "checkpoint_sha256": "9ea7f7f4f235f063019c5372610f575e5012801e35240e204a503b0191a226fc",
+  "error": null,
+  "finished_at": "2026-12-01T05:53:18+00:00"
+}

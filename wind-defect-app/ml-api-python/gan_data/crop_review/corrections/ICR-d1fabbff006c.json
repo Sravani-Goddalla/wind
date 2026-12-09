@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "type": "guideline_version_correction",
+  "correction_id": "ICR-d1fabbff006c",
+  "created_at": "2026-11-14T09:43:25+00:00",
+  "package_id": "pkg_cset_6ec0b49164e3_r2_0a6bef8f",
+  "original_file_name": "crop_decisions_Ram.json",
+  "original_file_sha256": "d1fabbff006cc9dd5c50ae2d68395e926437b78f1881450b31fba858a47b95d0",
+  "original_guideline_version": "PROJECT_REVIEW_REQUIRED",
+  "corrected_guideline_version": "BLADE_EROSION_REVIEW_V1",
+  "corrected_guideline_status": "PROJECT_REVIEW_REQUIRED",
+  "corrected_guideline_sha256": "54f566271c20fb6e8e2f42fa373c249aa98a736762ee62ebe88a48a50141cad1",
+  "reason": "exported status value instead of guideline version",
+  "reviewer": "Ram",
+  "operator": "Sravani Goddalla",
+  "decisions_in_file": 20,
+  "original_file_modified": false,
+  "effect": "only the guideline_version label used when recording changes; no decision value is altered; evidence level stays PILOT_NOT_VERIFIED",
+  "record_sha256": "92ca349fe397753e02fc72a90e4e8b9a685538003aeb723689bf25548f83c46a"
+}

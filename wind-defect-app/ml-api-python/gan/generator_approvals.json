@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "note": "US-GAN-09 approval register. A record may be APPROVED only with approved_by, approved_at and evidence. Nothing here is APPROVED: no approval evidence exists in the repository.",
+  "generators": {
+    "procedural-v2": {
+      "license_status": "INTERNAL_CODE_PENDING_PROJECT_APPROVAL",
+      "development_only_allowed": true,
+      "approved_by": null,
+      "approved_at": null,
+      "evidence": null,
+      "notes": "In-repo procedural renderer (no learned model, no third-party generator). Needs project owner approval and a project license decision before production use."
+    },
+    "procedural-v1": {
+      "license_status": "NOT_APPROVED",
+      "development_only_allowed": false,
+      "approved_by": null,
+      "approved_at": null,
+      "evidence": null,
+      "notes": "Legacy gan_synth.py output. QUARANTINED_LEGACY: dev, regression, smoke and clearly-marked demo use only."
+    },
+    "translation-v0": {
+      "license_status": "UNKNOWN",
+      "development_only_allowed": false,
+      "approved_by": null,
+      "approved_at": null,
+      "evidence": null,
+      "notes": "HEALTHY_TO_DEFECT_TRANSLATION (CycleGAN / pix2pix class). Disabled declaration. Code, weights, training-data and output licenses all unreviewed."
+    },
+    "inpainting-v0": {
+      "license_status": "UNKNOWN",
+      "development_only_allowed": false,
+      "approved_by": null,
+      "approved_at": null,
+      "evidence": null,
+      "notes": "Mask-guided diffusion inpainting. Disabled declaration. Code, weights, training-data and output licenses all unreviewed."
+    }
+  },
+  "tools": {
+    "cyclegan": {"license_status": "UNKNOWN", "notes": "Not installed, not chosen."},
+    "pix2pix": {"license_status": "UNKNOWN", "notes": "Not installed, not chosen."},
+    "diffusion": {"license_status": "UNKNOWN", "notes": "Not installed, not chosen. Weights often carry separate terms."},
+    "ultralytics": {
+      "license_status": "UNKNOWN",
+      "observed_license": "AGPL-3.0 (installed package metadata, 8.4.57)",
+      "notes": "Observed license is not an approval. Needs legal review for how it is used and served. The gan/ package does not import it."
+    },
+    "model_weights": {
+      "license_status": "UNKNOWN",
+      "notes": "parts_model.pt and best_data_patch_v8s.pt have no recorded provenance, training-data rights or license."
+    },
+    "real_source_images": {
+      "license_status": "UNKNOWN",
+      "notes": "Rights to create derived synthetic data from the 79 real frames are not recorded."
+    }
+  }
+}
